@@ -26,6 +26,8 @@ export const techStack: TechGroup[] = [
       L("Computer Vision (YOLOv8)", "Bilgisayarlı Görü (YOLOv8)"),
       L("Dialogflow CX", "Dialogflow CX"),
       L("AI Agents in ERP", "ERP süreçlerinde AI Agents"),
+      L("AI Agents & MCP", "AI Agents ve MCP"),
+      L("Local models (Ollama, vLLM)", "Yerel modeller (Ollama, vLLM)"),
     ],
   },
   {

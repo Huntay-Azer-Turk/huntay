@@ -62,14 +62,14 @@ const highlights: Record<Lang, string[]> = {
     "Help desk workload and response times improved by 30–70% across projects",
     "Technical service and help desk assistants for manufacturers with dealer and service networks",
     "Customer satisfaction up 15–40%; costs and sales improved by 10–30%",
-    "13+ years in software architecture",
+    "14+ years in software architecture",
     "English & Turkish",
   ],
   tr: [
     "Help desk iş yükü ve yanıt sürelerinde projelere göre %30–70 iyileşme",
     "Bayi ve servis ağı olan üreticiler için teknik servis ve help desk asistanları",
     "Müşteri memnuniyetinde %15–40, maliyet ve satışta %10–30 iyileşme",
-    "13+ yıl yazılım mimarisi",
+    "14+ yıl yazılım mimarisi",
     "Türkçe ve İngilizce",
   ],
 };

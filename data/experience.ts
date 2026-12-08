@@ -24,6 +24,10 @@ export const experience: TimelineEntry[] = [
         tr: "Yangın güvenliği operasyonlarındaki tüm IoT ve backend altyapısının liderliğini yapıyorum—ölçeklenebilirlik, güvenilirlik ve yeni pazarlara açılım odaklı.",
       },
       {
+        en: "I lead a team of five engineers and own the software roadmap.",
+        tr: "Beş kişilik mühendis ekibini yönetiyor, yazılım yol haritasının sorumluluğunu taşıyorum.",
+      },
+      {
         en: "Architected an 'Agentic' support system using LangChain and LangGraph for complex chain-of-thought reasoning, looping, and branching, powered by Python vector databases (RAG).",
         tr: "Karmaşık karar verme süreçleri (chain of thought, looping, branching) için LangChain ve LangGraph kullanarak 'Agentic' bir destek sistemi tasarladım; Python tabanlı vektör veritabanlarıyla (RAG) güçlendirdim."
       },
@@ -99,6 +103,20 @@ export const experience: TimelineEntry[] = [
       {
         en: "Built a one-click sandbox/debug architecture so any faulty device or user could be redirected to a safe environment without disrupting the 10,000+ devices in production.",
         tr: "Production'daki 10.000+ cihazı kesintiye uğratmadan, arıza yapan tek bir cihazı veya kullanıcıyı tek tıkla sandbox/debug ortamına yönlendiren bir mimari kurdum.",
+      },
+    ],
+  },
+  {
+    // 8 Aralık 2026: öz geçmişle (2 sayfalık CV) aynı giriş; yan girişim, Teknim'deki görevle aynı dönemde.
+    id: "kassara",
+    org: { en: "Kassara", tr: "Kassara" },
+    role: { en: "Founder & Lead Architect", tr: "Kurucu ve Baş Mimar" },
+    period: { en: "2023 – 2025", tr: "2023 – 2025" },
+    location: { en: "Istanbul, Turkey", tr: "İstanbul, Türkiye" },
+    highlights: [
+      {
+        en: "Launched a consumer product built on computer vision and behavioral profiling, leading six developers from MVP to live release.",
+        tr: "Bilgisayarlı görü ve davranış profillemesine dayanan bir tüketici ürününü, altı kişilik geliştirme ekibiyle MVP'den canlı sürüme taşıdım.",
       },
     ],
   },
@@ -263,7 +281,7 @@ export const experience: TimelineEntry[] = [
  * Sitede gösterilmeyen girişler (11 Kasım 2026, tek odak): yan projeler, startup danışmanlığı ve 2009–2013 erken işler.
  * Profesyonel iş geçmişi kalır. Veriler silinmedi; MCP get_profile ve search dizin onayına kadar aynı.
  */
-const SITE_HIDDEN_EXPERIENCE_IDS = new Set(["independent-bci", "startup-advisory", "early-clinical", "early-cyber", "early-ai"]);
+const SITE_HIDDEN_EXPERIENCE_IDS = new Set(["independent-bci", "startup-advisory", "kassara", "early-clinical", "early-cyber", "early-ai"]);
 /** 12 Kasım 2026: öz geçmiş kipinde bütün kariyer; yalnız startup danışmanlığı yok (Huntay: "iş kuran" izleniminden çıkalım). */
 const CV_HIDDEN_EXPERIENCE_IDS = new Set(["startup-advisory"]);
 export const siteExperience: TimelineEntry[] = experience.filter(

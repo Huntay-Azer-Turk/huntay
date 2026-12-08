@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Huntay AzerTürk — Yazılım Mimarı",
-    "description": "Huntay AzerTürk: backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 13 yılı aşkın deneyime sahip yazılım mimarı. Mikroservisler, bulut ve IoT platformları, RAG ve ajan tabanlı sistemler."
+    "description": "Huntay AzerTürk: backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 14 yılı aşkın deneyime sahip yazılım mimarı. Mikroservisler, bulut ve IoT platformları, RAG ve ajan tabanlı sistemler."
   },
   "Nav": {
     "about": "Hakkında",
@@ -23,7 +23,7 @@
   "Hero": {
     "eyebrow": "İstanbul, Türkiye",
     "role": "Yazılım Mimarı",
-    "valueProp": "Backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 13 yılı aşkın deneyim.",
+    "valueProp": "Backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 14 yılı aşkın deneyim.",
     "ctaBook": "Ön değerlendirme görüşmesi planla",
     "ctaPackages": "Paketler ve fiyatlar",
     "linkChatgpt": "ChatGPT'de aç",
@@ -350,8 +350,8 @@
   },
   "AboutPage": {
     "title": "Hakkımda",
-    "intro": "Huntay AzerTürk, 13 yılı aşkın deneyime sahip bir yazılım mimarı. Bu sayfada yaklaşımım, öne çıkan projeler, teknolojiler, deneyimim ve yazılarım var.",
+    "intro": "Huntay AzerTürk, 14 yılı aşkın deneyime sahip bir yazılım mimarı. Bu sayfada yaklaşımım, öne çıkan projeler, teknolojiler, deneyimim ve yazılarım var.",
     "metaTitle": "Hakkımda — Huntay AzerTürk, Yazılım Mimarı",
-    "metaDescription": "Huntay AzerTürk: backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 13 yılı aşkın deneyime sahip yazılım mimarı. Projeler, deneyim, eğitim ve yazılar."
+    "metaDescription": "Huntay AzerTürk: backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 14 yılı aşkın deneyime sahip yazılım mimarı. Projeler, deneyim, eğitim ve yazılar."
   }
 }

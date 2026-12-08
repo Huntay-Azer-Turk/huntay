@@ -30,12 +30,12 @@ export const ogKeys = ["home", "services", "book", ...services.map((s) => `servi
 const cvHome = {
   en: {
     subtitle: "Software Architect",
-    tagline: "13+ years · Backend platforms, distributed systems & applied AI · Istanbul",
+    tagline: "14+ years · Backend platforms, distributed systems & applied AI · Istanbul",
     chips: ["Architecture & microservices", "Cloud & IoT platforms", "RAG & agent-based AI"],
   },
   tr: {
     subtitle: "Yazılım Mimarı",
-    tagline: "13+ yıl · Backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ · İstanbul",
+    tagline: "14+ yıl · Backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ · İstanbul",
     chips: ["Mimari ve mikroservisler", "Bulut ve IoT platformları", "RAG ve ajan tabanlı yapay zekâ"],
   },
 } as const;

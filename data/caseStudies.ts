@@ -119,6 +119,45 @@ export const caseStudies: CaseStudy[] = [
       tr: "Production debug · A/B yönlendirme · Sıfır kesinti",
     },
   },
+  {
+    // 8 Aralık 2026: kişisel projeler (öz geçmişteki "Own projects" ile aynı). Satış kipinde görünmez (SITE_CASE_IDS).
+    id: "lead-radar",
+    title: {
+      en: "Lead Radar: a research pipeline that proves what it finds",
+      tr: "Lead Radar: bulduğunu kanıtlayan araştırma hattı",
+    },
+    action: {
+      en: "A personal project. I built a pipeline driven by campaign files: it finds companies or products that match a brief, reads the sources and lets a local model extract the facts. Filtering, verification and scoring are plain code and configuration; the model only reads.",
+      tr: "Kişisel bir proje. Kampanya dosyalarıyla yönetilen bir hat kurdum: tarife uyan firmaları ya da ürünleri bulur, kaynakları okur ve bilgiyi yerel bir modele çıkarttırır. Eleme, doğrulama ve puanlama düz kod ve ayardır; model yalnızca okur.",
+    },
+    result: {
+      en: "A fact is kept only if its quote is found on the source page. Thirteen packages in one repository, every outside service behind an interface, PostgreSQL and RabbitMQ on Docker, and a local model on my own GPU machine.",
+      tr: "Bir bilgi ancak alıntısı kaynak sayfada bulunuyorsa tutulur. Tek depoda on üç paket, her dış servis bir arayüzün arkasında; Docker üzerinde PostgreSQL ve RabbitMQ, kendi GPU makinemde yerel model.",
+    },
+    tags: {
+      en: "Own project · Python · FastAPI · PostgreSQL · RabbitMQ · Ollama",
+      tr: "Kişisel proje · Python · FastAPI · PostgreSQL · RabbitMQ · Ollama",
+    },
+  },
+  {
+    id: "linkedin-agent",
+    title: {
+      en: "LinkedIn Agent: a browser agent that looks at the screen",
+      tr: "LinkedIn Agent: ekrana bakarak çalışan tarayıcı ajanı",
+    },
+    action: {
+      en: "A personal project. Instead of scripting the page, a vision model drives a real browser through browser-use and a second model writes the text. Tasks run from a queue behind a FastAPI service with a small React admin panel.",
+      tr: "Kişisel bir proje. Sayfayı betiklemek yerine, görsel bir model browser-use üzerinden gerçek bir tarayıcıyı yönetir; metni ikinci bir model yazar. Görevler FastAPI servisinin arkasındaki bir kuyruktan çalışır; küçük bir React yönetim paneli vardır.",
+    },
+    result: {
+      en: "A hexagonal design with eight ports (browser, database, two model roles, network, notifications, worker, scheduler). Each provider is a plugin that can be swapped from configuration without touching the business code.",
+      tr: "Sekiz portlu Hexagonal bir tasarım (tarayıcı, veritabanı, iki model rolü, ağ, bildirim, işçi, zamanlayıcı). Her sağlayıcı, iş koduna dokunmadan ayardan değiştirilebilen bir eklentidir.",
+    },
+    tags: {
+      en: "Own project · Python · FastAPI · browser-use · Qwen-VL · Gemini",
+      tr: "Kişisel proje · Python · FastAPI · browser-use · Qwen-VL · Gemini",
+    },
+  },
 ];
 
 /**

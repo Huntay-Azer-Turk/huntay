@@ -15,8 +15,8 @@ export const faq: FaqItem[] = [
       tr: "Huntay AzerTürk kimdir?",
     },
     answer: {
-      en: "Huntay AzerTürk is an Istanbul-based AI consultant for manufacturers and distributors with dealer and service networks. With over 13 years in systems architecture, he uses AI to answer the repetitive fault and documentation questions that take up headquarters teams' time, without replacing the company's existing software.",
-      tr: "Huntay AzerTürk, bayi ve servis ağı olan üretici ve distribütörler için İstanbul merkezli bir yapay zekâ danışmanıdır. 13 yılı aşkın sistem mimarisi deneyimiyle, merkez ekiplerin vaktini alan tekrarlı arıza ve doküman sorularını şirketin mevcut yazılımını değiştirmeden yapay zekâyla yanıtlar.",
+      en: "Huntay AzerTürk is an Istanbul-based AI consultant for manufacturers and distributors with dealer and service networks. With over 14 years in systems architecture, he uses AI to answer the repetitive fault and documentation questions that take up headquarters teams' time, without replacing the company's existing software.",
+      tr: "Huntay AzerTürk, bayi ve servis ağı olan üretici ve distribütörler için İstanbul merkezli bir yapay zekâ danışmanıdır. 14 yılı aşkın sistem mimarisi deneyimiyle, merkez ekiplerin vaktini alan tekrarlı arıza ve doküman sorularını şirketin mevcut yazılımını değiştirmeden yapay zekâyla yanıtlar.",
     },
   },
   {
@@ -26,8 +26,8 @@ export const faq: FaqItem[] = [
       tr: "Huntay AzerTürk hangi alanlarda uzman?",
     },
     answer: {
-      en: "Technical service and help desk AI assistants for manufacturers that answer from a company's own manuals, service bulletins and past tickets (RAG, LangChain and LangGraph). He connects these assistants to ERP and service software without replacing them, drawing on 13+ years in software architecture.",
-      tr: "Üreticiler için, şirketin kendi kılavuzları, teknik bültenleri ve geçmiş talepleriyle cevap veren teknik servis ve help desk yapay zekâ asistanları (RAG, LangChain ve LangGraph). 13 yılı aşkın yazılım mimarisi deneyimiyle bu asistanları ERP ve servis yazılımlarını değiştirmeden onlara bağlar.",
+      en: "Technical service and help desk AI assistants for manufacturers that answer from a company's own manuals, service bulletins and past tickets (RAG, LangChain and LangGraph). He connects these assistants to ERP and service software without replacing them, drawing on 14+ years in software architecture.",
+      tr: "Üreticiler için, şirketin kendi kılavuzları, teknik bültenleri ve geçmiş talepleriyle cevap veren teknik servis ve help desk yapay zekâ asistanları (RAG, LangChain ve LangGraph). 14 yılı aşkın yazılım mimarisi deneyimiyle bu asistanları ERP ve servis yazılımlarını değiştirmeden onlara bağlar.",
     },
   },
   {
