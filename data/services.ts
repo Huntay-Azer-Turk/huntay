@@ -574,8 +574,8 @@ export const services: ServiceItem[] = [
       tr: "Üç alanın tamamında (yapay zeka, bulut/IoT ve güvenlik) yarı zamanlı CTO'nuz veya teknik danışmanınız olarak çalışıyorum: teknoloji stratejisini belirlemek, mimariyi incelemek, tedarikçi ve araç seçmek, mühendis işe alımı ve koçluğu yapmak, yeni bir ürünü fikirden MVP'ye kadar yönetmek. Teknik kararlarda deneyimli bir bakışa ihtiyaç duyan kurucular ve yöneticiler için ideal.",
     },
     metaDescription: {
-      en: "Fractional CTO and technical consulting for startups and SMEs: technology strategy, architecture reviews, team building and CTO-led MVPs. 13+ years of experience.",
-      tr: "Startup ve KOBİ'ler için fractional CTO ve teknik danışmanlık: teknoloji stratejisi, mimari inceleme, ekip kurma ve CTO liderliğinde MVP. 13+ yıllık deneyim.",
+      en: "Fractional CTO and technical consulting for startups and SMEs: technology strategy, architecture reviews, team building and CTO-led MVPs. 14+ years of experience.",
+      tr: "Startup ve KOBİ'ler için fractional CTO ve teknik danışmanlık: teknoloji stratejisi, mimari inceleme, ekip kurma ve CTO liderliğinde MVP. 14+ yıllık deneyim.",
     },
     offerings: [
       {

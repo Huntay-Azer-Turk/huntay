@@ -48,7 +48,7 @@ export const metrics: MetricItem[] = [
   },
   {
     id: "years",
-    value: 13,
+    value: 14,
     suffix: "+",
     label: {
       en: "Years in systems architecture and engineering leadership",
