@@ -1,5 +1,6 @@
 "use client";
 
+import { BrandMark } from "@/components/layout/brand-mark";
 import { Link, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/lib/site";
@@ -41,11 +42,11 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-6xl min-w-0 items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6">
         <Link
           href="/"
-          className="shrink-0 font-mono text-sm font-semibold tracking-tight text-foreground"
+          className="flex shrink-0 items-center gap-2 text-lg font-semibold tracking-tight text-foreground"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         >
+          <BrandMark className="h-6 w-auto" />
           {siteConfig.name.split(" ")[0]}
-          <span className="text-accent">.</span>
         </Link>
 
         {/* lg altı: bağlantılar + dil seçici + tema + "Görüşme planla" tek satıra sığmıyor; hamburger menü. */}
