@@ -59,6 +59,6 @@ The server is listed in both directories. Tool names, descriptions and input sch
 
 - `software-architecture` is not in the reviewed `get_service` enum. `mcpSlugFor()` therefore announces it as `microservices-modernization`, and `resolveMcpService()` maps that and every other hidden slug to a visible service.
 - `get_service` appends the current packages and prices from D1 (`packageLines()` in `lib/packages.ts`).
-- Directory links live in `lib/site.ts` (`chatgptAppUrl`, `claudeAppUrl`) and are shown by `components/assistant-links.tsx` on the home page (`#assistants`), `/book` and `/assistant`. On phones the Claude button opens the Claude app's add-connector screen (`lib/claude-app-link.ts`), because the app does not open directory pages.
+- Directory links live in `lib/site.ts` (`chatgptAppUrl`, `claudeAppUrl`) and are shown by `components/assistant-links.tsx` on the home page (`#assistants`), `/book` and `/assistant`. Text only, no logos: OpenAI asks plugin owners to use words instead of its logo, and Anthropic requires permission.
 - The directory listings themselves (description, screenshots, example prompts) are not read from the server. ChatGPT: bump `version` in `integrations/chatgpt-plugin/plugin.json`, upload a new ZIP and submit it for review. Claude: edit the listing at claude.ai/directory/manage; the live listing stays up while the edit is reviewed.
 - To change a tool name, description or schema: update the enum, drop the alias, test with the MCP inspector and re-submit to both directories.
