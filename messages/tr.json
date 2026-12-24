@@ -100,7 +100,7 @@
     "requestSubject": "Tanışma görüşmesi talebi",
     "otherTitle": "Diğer iletişim yolları",
     "aiTitle": "ChatGPT, Claude veya Gemini üzerinden randevu alın",
-    "aiText": "Asistanım yapay zekâ sohbetlerinde de çalışıyor. Aşağıdaki adresi özel bağlayıcı (connector) olarak ekleyin, sonra sadece isteyin; örneğin: “Huntay ile gelecek hafta tanışma görüşmesi ayarla.” Boş saatlerimi sohbetin içinde gösterir ve randevuyu sizin için oluşturur.",
+    "aiText": "Asistanımız yapay zekâ sohbetlerinde de çalışıyor. Aşağıdaki adresi özel bağlayıcı (connector) olarak ekleyin, sonra sadece isteyin; örneğin: “Huntay ile gelecek hafta tanışma görüşmesi ayarla.” Boş saatleri sohbetin içinde gösterir ve randevuyu sizin için oluşturur.",
     "aiUrlLabel": "Bağlayıcı (MCP sunucusu) adresi",
     "aiStepsTitle": "Nereye eklenir?",
     "aiClaude": "Claude: Settings → Connectors → Add custom connector",
@@ -136,7 +136,8 @@
     "offeringsModel": "Neler yapıyoruz",
     "offeringPackage": "Paket ve fiyat",
     "offeringMore": "Ayrıntılı sayfa",
-    "partOf": "Bu konu {name} alanının parçasıdır."
+    "partOf": "Bu konu {name} alanının parçasıdır.",
+    "guides": "Bu konuda rehberler"
   },
   "ServicesPage": {
     "metaTitle": "Yapay Zekâ Dönüşümü ve Yazılım Mimarisi | Huntay AzerTürk",
@@ -165,7 +166,8 @@
     "privacy": "Gizlilik politikası",
     "terms": "Kullanım koşulları",
     "assistant": "Yapay zekâ asistanları (MCP)",
-    "packages": "Paketler"
+    "packages": "Paketler",
+    "guides": "Rehberler"
   },
   "Contact": {
     "title": "İletişim",
@@ -173,10 +175,8 @@
     "book": "Görüşme planla",
     "linkedin": "LinkedIn",
     "medium": "Medium",
-    "instagram": "Instagram",
     "email": "E-posta",
-    "whatsapp": "WhatsApp",
-    "youtube": "YouTube"
+    "whatsapp": "WhatsApp"
   },
   "Footer": {
     "rights": "Tüm hakları saklıdır.",
@@ -189,7 +189,8 @@
     "navLabel": "Alt menü",
     "cookies": "Çerez ayarları",
     "packages": "Paketler ve fiyatlar",
-    "about": "Hakkımda"
+    "about": "Hakkımda",
+    "guides": "Rehberler"
   },
   "Theme": {
     "bareMetal": "Bare Metal",
@@ -218,7 +219,7 @@
     "metaDescription": "Huntay AzerTürk'ün MCP sunucusunu ChatGPT, Claude veya Gemini'ye bağlayın: sohbetten çıkmadan boş saatleri görün, 30 dakikalık tanışma görüşmesi planlayın ve hizmetlere göz atın.",
     "eyebrow": "MCP sunucusu",
     "title": "ChatGPT, Claude veya Gemini'den randevu alın",
-    "intro": "Bu uzak MCP sunucusu, yapay zekâ asistanlarının boş saatlerimi görmesini, 30 dakikalık tanışma görüşmesi oluşturmasını ve hizmetlerime, vaka çalışmalarıma ve SSS'ye sohbetin içinden bakmasını sağlar.",
+    "intro": "Bu uzak MCP sunucusu, yapay zekâ asistanlarının boş saatleri görmesini, 30 dakikalık tanışma görüşmesi oluşturmasını ve hizmetlere, vaka çalışmalarına ve SSS'ye sohbetin içinden bakmasını sağlar.",
     "serverUrl": "Sunucu adresi",
     "transport": "Streamable HTTP · Kayıt veya API anahtarı gerekmez",
     "setupTitle": "Kurulum",
@@ -238,7 +239,7 @@
   },
   "Consent": {
     "title": "Çerez tercihleri",
-    "body": "Siteyi geliştirmek ve hangi kanaldan gelindiğini ölçmek için, yalnızca izin verirsen analitik çerezler kullanıyorum. Reddedersen site aynı şekilde çalışır.",
+    "body": "Siteyi geliştirmek ve ziyaretçilerin nereden geldiğini görmek için, izin verirseniz analitik çerez kullanıyoruz. Reddederseniz site aynı şekilde çalışır.",
     "policy": "Ayrıntılar",
     "necessary": "Gerekli",
     "necessaryDesc": "Tema ve bu tercihin kaydı. Her zaman açık; ölçüm yapmaz.",
@@ -261,7 +262,7 @@
     "choose": "Bu paketi seç",
     "empty": "Paketler şu an güncelleniyor. Görüşme planlayarak ihtiyacınıza uygun teklif alabilirsiniz.",
     "noteCustom": "Paketlere uymayan işler için ücretsiz 30 dakikalık görüşmeden sonra yazılı teklif hazırlıyoruz.",
-    "noteTerms": "Fiyatlara vergiler dahil değildir. Kapsam, başlamadan önce yazılı olarak netleştirilir.",
+    "noteTerms": "Fiyatlara KDV dahil değildir. Kapsam, başlamadan önce yazılı olarak netleştirilir.",
     "serviceTitle": "Bu hizmetin paketleri",
     "serviceSubtitle": "Net kapsam ve fiyatla hemen başlayın.",
     "allPackages": "Tüm paketler",
@@ -362,5 +363,16 @@
       "title": "Müşteri aramayı yapay zekâya bırakın",
       "text": "Hedefinize uyan firmaları bulan, karar vericiyi araştıran ve ilk mesajı onayınıza hazırlayan yapay zekâ asistanı."
     }
+  },
+  "GuidesPage": {
+    "metaTitle": "Yapay Zekâ ve Yazılım Mimarisi Rehberleri | Huntay AzerTürk",
+    "metaDescription": "Firma sahipleri için sade rehberler: yapay zekâ dönüşümü nedir, ne kadar tutar, yarı zamanlı yazılım mimarı ne zaman gerekir.",
+    "title": "Rehberler",
+    "intro": "Firma sahiplerinin en çok sorduğu sorulara kısa ve sade cevaplar.",
+    "writtenBy": "Yazan:",
+    "updated": "Güncelleme:",
+    "faq": "Sık sorulan sorular",
+    "relatedService": "{name} hizmetini inceleyin",
+    "other": "Diğer rehberler"
   }
 }

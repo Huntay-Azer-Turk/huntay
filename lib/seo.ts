@@ -151,8 +151,8 @@ export function buildMetadata({
 /* JSON-LD                                                             */
 /* ------------------------------------------------------------------ */
 
-const personId = `${siteConfig.baseUrl}/#person`;
-const websiteId = `${siteConfig.baseUrl}/#website`;
+export const personId = `${siteConfig.baseUrl}/#person`;
+export const websiteId = `${siteConfig.baseUrl}/#website`;
 const businessId = `${siteConfig.baseUrl}/#business`;
 
 /** Dil bağımsız hizmet kimliği (iki dildeki sayfa aynı hizmeti anlatır). */
@@ -165,7 +165,7 @@ function cleanSkill(label: string): string {
   return label.replace(/\s*\([^)]*\)/g, "").trim();
 }
 
-function faqPageNode(locale: AppLocale, pageUrl: string, items: FaqItem[]) {
+export function faqPageNode(locale: AppLocale, pageUrl: string, items: FaqItem[]) {
   return {
     "@type": "FAQPage",
     "@id": `${pageUrl}#faq`,
@@ -181,7 +181,7 @@ function faqPageNode(locale: AppLocale, pageUrl: string, items: FaqItem[]) {
 
 type Crumb = { name: string; url: string };
 
-function breadcrumbNode(pageUrl: string, crumbs: Crumb[]) {
+export function breadcrumbNode(pageUrl: string, crumbs: Crumb[]) {
   return {
     "@type": "BreadcrumbList",
     "@id": `${pageUrl}#breadcrumb`,
@@ -194,7 +194,7 @@ function breadcrumbNode(pageUrl: string, crumbs: Crumb[]) {
   };
 }
 
-function graph(nodes: object[]) {
+export function graph(nodes: object[]) {
   return { "@context": "https://schema.org", "@graph": nodes };
 }
 
@@ -238,9 +238,10 @@ function reserveAction(locale: AppLocale) {
  */
 export function buildSiteGraph(locale: AppLocale, personDescription: string) {
   const knowsAbout = Array.from(
-    new Set(
-      techStack.flatMap((group) => group.items.map((item) => cleanSkill(item.en))),
-    ),
+    new Set([
+      ...visibleServices.map((service) => service.title[locale]),
+      ...techStack.flatMap((group) => group.items.map((item) => cleanSkill(item.en))),
+    ]),
   );
 
   return graph([
@@ -269,7 +270,7 @@ export function buildSiteGraph(locale: AppLocale, personDescription: string) {
         name: cert.en,
       })),
       knowsAbout,
-      knowsLanguage: ["en", "tr"],
+      knowsLanguage: ["tr", "en", "az", "fa"],
       // Telefon sayfada gizlendiyse (`NEXT_PUBLIC_PHONE_DISPLAY=""`) JSON-LD’de de yer almaz.
       ...(siteConfig.phoneDisplay && siteConfig.phoneTel
         ? { telephone: siteConfig.phoneTel }
@@ -277,10 +278,10 @@ export function buildSiteGraph(locale: AppLocale, personDescription: string) {
       sameAs: [
         siteConfig.linkedin,
         siteConfig.medium,
-        siteConfig.instagram,
-        siteConfig.youtube,
         siteConfig.github,
+        siteConfig.contra,
       ],
+      ...(SELLING_ENABLED ? { worksFor: { "@id": businessId } } : {}),
       ...(SELLING_ENABLED ? { hasOfferCatalog: offerCatalog(locale), potentialAction: reserveAction(locale) } : {}),
     },
     // 12 Kasım 2026: öz geçmiş kipinde iş varlığı (danışmanlık) yok; yalnız kişi ve site.
@@ -290,6 +291,7 @@ export function buildSiteGraph(locale: AppLocale, personDescription: string) {
       "@id": websiteId,
       url: localeUrl("en"),
       name: siteConfig.name,
+      alternateName: ["huntayazerturk.com", ...siteConfig.alternateNames],
       inLanguage: ["en", "tr"],
       publisher: { "@id": personId },
     },
@@ -307,18 +309,19 @@ function professionalService(locale: AppLocale) {
         ? `${siteConfig.name} — Yapay Zekâ Dönüşümü ve Yazılım Mimarisi`
         : `${siteConfig.name} — AI Transformation & Software Architecture`,
     url: localeUrl(locale, "/services"),
-    image: absoluteUrl(profileImagePath),
+    image: absoluteUrl(ogImagePath(locale, "/services")),
     description:
       locale === "tr"
         ? "Firmalar için yapay zekâ dönüşümü ve yazılım mimarisi: yavaş ve elle yürüyen süreçleri yapay zekâ ile hızlandırma, mimari ve bulut maliyeti incelemesi, eski sistemleri yenileme ve yarı zamanlı yazılım mimarı."
         : "AI transformation and software architecture for companies: speeding up slow, manual processes with AI, architecture and cloud cost reviews, legacy renewal and a part-time software architect.",
     founder: { "@id": personId },
+    sameAs: [siteConfig.linkedin, siteConfig.contra],
     address: {
       "@type": "PostalAddress",
       addressLocality: siteConfig.locality,
       addressCountry: siteConfig.countryCode,
     },
-    areaServed: "Worldwide",
+    areaServed: [{ "@type": "Country", name: "Türkiye" }, "Worldwide"],
     availableLanguage: ["en", "tr"],
     email: siteConfig.contactEmail,
     ...(siteConfig.phoneDisplay && siteConfig.phoneTel ? { telephone: siteConfig.phoneTel } : {}),
@@ -333,7 +336,7 @@ function professionalService(locale: AppLocale) {
   };
 }
 
-type PageInfo = { title: string; description: string };
+export type PageInfo = { title: string; description: string };
 
 /** Ana sayfa: ProfilePage + FAQPage (SSS sadece ana sayfada görünür). */
 export function buildHomeGraph(locale: AppLocale, page: PageInfo) {
@@ -349,7 +352,6 @@ export function buildHomeGraph(locale: AppLocale, page: PageInfo) {
       isPartOf: { "@id": websiteId },
       mainEntity: { "@id": personId },
       about: { "@id": personId },
-      primaryImageOfPage: absoluteUrl(profileImagePath),
       dateModified: siteConfig.contentUpdatedAt,
     },
     faqPageNode(locale, pageUrl, faq),
@@ -408,7 +410,8 @@ export function buildServiceGraph(
       description: service.summary[locale],
       url: pageUrl,
       provider: { "@id": personId },
-      areaServed: "Worldwide",
+      brand: { "@id": businessId },
+      areaServed: [{ "@type": "Country", name: "Türkiye" }, "Worldwide"],
       availableLanguage: ["en", "tr"],
     },
     {

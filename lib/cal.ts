@@ -14,14 +14,21 @@ export function isCalConfigured(): boolean {
   return Boolean(siteConfig.calUsername && siteConfig.calEventSlug);
 }
 
+type Lang = "en" | "tr";
+
+/** Her dilin kendi Cal.com etkinliği var; ikisi de aynı takvimi ve aynı müsaitliği kullanır. */
+function calEventSlug(lang: Lang): string {
+  return lang === "tr" ? siteConfig.calEventSlugTr : siteConfig.calEventSlug;
+}
+
 /** Cal.com gömme kodu ve linkleri için: "kullanici/randevu-tipi". */
-export function calLink(): string {
-  return `${siteConfig.calUsername}/${siteConfig.calEventSlug}`;
+export function calLink(lang: Lang): string {
+  return `${siteConfig.calUsername}/${calEventSlug(lang)}`;
 }
 
 /** Cal.com’daki herkese açık randevu sayfası. */
-export function calBookingPageUrl(): string {
-  return `https://cal.com/${calLink()}`;
+export function calBookingPageUrl(lang: Lang): string {
+  return `https://cal.com/${calLink(lang)}`;
 }
 
 export type CalSlot = { start: string; end?: string };
@@ -92,7 +99,7 @@ export async function createCalBooking(params: {
     },
     body: JSON.stringify({
       start: params.start,
-      eventTypeSlug: siteConfig.calEventSlug,
+      eventTypeSlug: calEventSlug(params.language),
       username: siteConfig.calUsername,
       attendee: {
         name: params.name,

@@ -98,9 +98,9 @@
     "requestEmail": "Request via email",
     "requestMessage": "Hello Huntay, I'd like to book an intro call. Topic: ",
     "requestSubject": "Intro call request",
-    "otherTitle": "Other ways to reach me",
+    "otherTitle": "Other ways to reach us",
     "aiTitle": "Book from ChatGPT, Claude or Gemini",
-    "aiText": "My assistant also works inside AI chats. Add the address below as a custom connector, then just ask, for example: “Book an intro call with Huntay next week.” It shows my free times right in the chat and books the call for you.",
+    "aiText": "Our assistant also works inside AI chats. Add the address below as a custom connector, then just ask, for example: “Book an intro call with Huntay next week.” It shows the free times right in the chat and books the call for you.",
     "aiUrlLabel": "Connector (MCP server) address",
     "aiStepsTitle": "Where to add it",
     "aiClaude": "Claude: Settings → Connectors → Add custom connector",
@@ -136,7 +136,8 @@
     "offeringsModel": "What we do",
     "offeringPackage": "Package & price",
     "offeringMore": "In depth",
-    "partOf": "This topic is part of {name}."
+    "partOf": "This topic is part of {name}.",
+    "guides": "Guides on this topic"
   },
   "ServicesPage": {
     "metaTitle": "AI Transformation & Software Architecture | Huntay AzerTürk",
@@ -165,18 +166,17 @@
     "privacy": "Privacy policy",
     "terms": "Terms of use",
     "assistant": "AI assistants (MCP)",
-    "packages": "Packages"
+    "packages": "Packages",
+    "guides": "Guides"
   },
   "Contact": {
     "title": "Contact",
-    "subtitle": "Which task takes the most time in your company? Write to me and let's talk about where to start.",
+    "subtitle": "Which task takes the most time in your company? Write to us and let's talk about where to start.",
     "book": "Book a call",
     "linkedin": "LinkedIn",
     "medium": "Medium",
-    "instagram": "Instagram",
     "email": "Email",
-    "whatsapp": "WhatsApp",
-    "youtube": "YouTube"
+    "whatsapp": "WhatsApp"
   },
   "Footer": {
     "rights": "All rights reserved.",
@@ -189,7 +189,8 @@
     "navLabel": "Footer",
     "cookies": "Cookie settings",
     "packages": "Packages & pricing",
-    "about": "About"
+    "about": "About",
+    "guides": "Guides"
   },
   "Theme": {
     "bareMetal": "Bare Metal",
@@ -218,7 +219,7 @@
     "metaDescription": "Connect Huntay AzerTürk's MCP server to ChatGPT, Claude or Gemini: check his availability, book a 30-minute intro call and look up his services from the chat.",
     "eyebrow": "MCP server",
     "title": "Book a call from ChatGPT, Claude or Gemini",
-    "intro": "This remote MCP server lets AI assistants check my availability, book a 30-minute intro call and look up my services, case studies and FAQ, right inside the chat.",
+    "intro": "This remote MCP server lets AI assistants check availability, book a 30-minute intro call and look up services, case studies and FAQ, right inside the chat.",
     "serverUrl": "Server address",
     "transport": "Streamable HTTP · No sign-up or API key",
     "setupTitle": "Setup",
@@ -238,7 +239,7 @@
   },
   "Consent": {
     "title": "Cookie preferences",
-    "body": "With your permission, I use analytics cookies to improve the site and see which channels bring visitors. If you decline, the site works exactly the same.",
+    "body": "With your permission, we use analytics cookies to improve the site and see which channels bring visitors. If you decline, the site works exactly the same.",
     "policy": "Details",
     "necessary": "Necessary",
     "necessaryDesc": "Your theme and this choice. Always on; no tracking.",
@@ -261,7 +262,7 @@
     "choose": "Choose this package",
     "empty": "Packages are being updated. Book a call and we'll send a proposal that fits your needs.",
     "noteCustom": "For work that doesn't fit a package, we send a written proposal after a free 30-minute call.",
-    "noteTerms": "Prices exclude taxes. Scope is agreed in writing before work starts.",
+    "noteTerms": "Prices exclude VAT. Scope is agreed in writing before work starts.",
     "serviceTitle": "Packages for this service",
     "serviceSubtitle": "Start right away with a clear scope and price.",
     "allPackages": "All packages",
@@ -362,5 +363,16 @@
       "title": "Let AI find your next customers",
       "text": "An AI agent that finds companies matching your target, researches the decision maker and drafts the first message for your approval."
     }
+  },
+  "GuidesPage": {
+    "metaTitle": "AI and Software Architecture Guides | Huntay AzerTürk",
+    "metaDescription": "Plain guides for company owners: what AI transformation is, what it costs and when a part-time software architect makes sense.",
+    "title": "Guides",
+    "intro": "Short, plain answers to the questions company owners ask most.",
+    "writtenBy": "By",
+    "updated": "Updated",
+    "faq": "Frequently asked questions",
+    "relatedService": "See the service: {name}",
+    "other": "Other guides"
   }
 }

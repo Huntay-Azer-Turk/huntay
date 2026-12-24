@@ -1,5 +1,6 @@
 import { assessments } from "@/data/assessments";
 import { isHiddenService, visibleServices } from "@/data/catalog";
+import { guides } from "@/data/guides";
 import { hreflangAlternates, localeUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 import { isHiddenSalesPath } from "@/lib/site-mode";
@@ -15,6 +16,8 @@ const pages: { path: string; priority: number; changeFrequency: "monthly" | "yea
     priority: 0.8,
     changeFrequency: "monthly" as const,
   })),
+  { path: "/guides", priority: 0.7, changeFrequency: "monthly" },
+  ...guides.map((guide) => ({ path: `/guides/${guide.slug}`, priority: 0.8, changeFrequency: "monthly" as const })),
   { path: "/about", priority: 0.6, changeFrequency: "monthly" },
   { path: "/assessment", priority: 0.8, changeFrequency: "monthly" },
   ...assessments.filter((item) => !isHiddenService(item.serviceSlug)).map((item) => ({

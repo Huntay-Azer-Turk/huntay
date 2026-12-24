@@ -3,13 +3,12 @@ export const siteConfig = {
   givenName: "Huntay",
   familyName: "AzerTürk",
   /** Arama motorları / AI asistanları için yazım varyantları (ASCII vb.). */
-  alternateNames: ["Huntay AzerTurk"],
+  alternateNames: ["Huntay AzerTurk", "Huntay Azertürk", "Huntay Azerturk"],
   handle: "huntay",
   linkedin: "https://www.linkedin.com/in/huntay/",
   medium: "https://medium.com/@Huntay.AzerTurk",
-  instagram: "https://www.instagram.com/huntay.azerturk/",
-  youtube: "https://www.youtube.com/@huntayazerturk",
   github: "https://github.com/Huntay-Azer-Turk",
+  contra: "https://contra.com/huntay_azer_turk_qw65unzn",
   /** JSON-LD `address` için (şehir + ISO ülke kodu). */
   locality: "Istanbul",
   countryCode: "TR",
@@ -18,7 +17,7 @@ export const siteConfig = {
    * Saat ve saat dilimiyle tam ISO 8601 olmalı (Google ProfilePage yalnızca tarihi "geçersiz" sayıyor).
    * (Her build'de "şimdi" vermek arama motorlarının bu sinyale güvenmemesine yol açar.)
    */
-  contentUpdatedAt: "2026-12-24T13:00:00+03:00",
+  contentUpdatedAt: "2026-12-24T15:00:00+03:00",
   /**
    * Randevu takvimi: Cal.com (https://cal.com/huntay/intro-call — 30 dk, hafta içi 10:00–18:00 İstanbul,
    * Google Meet, Google Takvim’e bağlı). /book sayfası bu takvimi gömer; AI asistanları (MCP: /mcp)
@@ -28,6 +27,8 @@ export const siteConfig = {
    */
   calUsername: process.env.NEXT_PUBLIC_CAL_USERNAME ?? "huntay",
   calEventSlug: process.env.NEXT_PUBLIC_CAL_EVENT_SLUG ?? "intro-call",
+  /** Aynı görüşmenin Türkçe etkinliği: adı, açıklaması ve arayüzü Türkçe, saat dilimi İstanbul'a kilitli (Cal.com'da ayarlı). */
+  calEventSlugTr: process.env.NEXT_PUBLIC_CAL_EVENT_SLUG_TR ?? "tanisma-gorusmesi",
   /**
    * Cal.com kullanılmıyorsa:
    * - bookingEmbedUrl: sayfaya iframe olarak gömülecek takvim

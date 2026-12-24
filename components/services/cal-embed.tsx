@@ -69,9 +69,11 @@ function getCal(): CalFn {
 type Props = {
   /** "kullanici/randevu-tipi", ör. "huntay/intro-call" */
   calLink: string;
+  /** Takvimin açılacağı saat dilimi; verilmezse ziyaretçinin kendi dilimi. */
+  timeZone?: string;
 };
 
-export function CalEmbed({ calLink }: Props) {
+export function CalEmbed({ calLink, timeZone }: Props) {
   const { resolvedTheme } = useTheme();
   const t = useTranslations("BookPage");
   const namespace = calLink.split("/").pop() || "booking";
@@ -95,6 +97,7 @@ export function CalEmbed({ calLink }: Props) {
         config: {
           layout: "month_view",
           theme,
+          ...(timeZone ? { "cal.tz": timeZone } : {}),
           ...(pkg ? { notes: `${t("packageNotePrefix")}: ${pkg}` } : {}),
         },
       });
@@ -114,7 +117,7 @@ export function CalEmbed({ calLink }: Props) {
       hideEventTypeDetails: false,
       layout: "month_view",
     });
-  }, [resolvedTheme, theme, calLink, namespace, containerId, t]);
+  }, [resolvedTheme, theme, calLink, timeZone, namespace, containerId, t]);
 
   useEffect(() => {
     const pkg = (new URLSearchParams(window.location.search).get("package") ?? "").slice(0, 80);

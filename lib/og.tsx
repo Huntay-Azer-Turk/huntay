@@ -1,11 +1,10 @@
 import { ImageResponse } from "next/og";
 import { ogBackdropDataUri } from "./og-backdrop";
-import { ogPhotoDataUri } from "./og-photo";
 
 /**
  * Paylaşım görselleri (1200×630) için ortak çizici — ana sayfa, /services, hizmet sayfaları ve /book.
  * Font: next/og içindeki Geist (Türkçe karakterleri kapsar). Renkler: "Bare Metal" teması (app/globals.css).
- * Fotoğraf koda gömülü (lib/og-photo.ts): Cloudflare Workers’ta dosya sisteminden okuma yapılamıyor.
+ * Arka plan koda gömülü (lib/og-backdrop.ts): Cloudflare Workers’ta dosya sisteminden okuma yapılamıyor.
  */
 export const ogSize = { width: 1200, height: 630 };
 export const ogContentType = "image/png";
@@ -30,9 +29,8 @@ export type OgCard = {
 };
 
 export async function renderOgCard({ kicker, title, subtitle, tagline, chips = [] }: OgCard) {
-  const photoSrc = ogPhotoDataUri;
   // Uzun hizmet başlıkları iki satıra sığsın diye font boyutu başlık uzunluğuna göre küçülür.
-  const titleSize = title.length <= 18 ? 80 : title.length <= 34 ? 60 : 50;
+  const titleSize = title.length <= 18 ? 92 : title.length <= 40 ? 70 : 60;
 
   const image = new ImageResponse(
     (
@@ -49,15 +47,7 @@ export async function renderOgCard({ kicker, title, subtitle, tagline, chips = [
           color: colors.fg,
         }}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element -- next/og (Satori) yalnızca <img> destekler */}
-        <img
-          src={photoSrc}
-          width={300}
-          height={300}
-          alt=""
-          style={{ borderRadius: 9999, border: `2px solid ${colors.border}`, objectFit: "cover" }}
-        />
-        <div style={{ display: "flex", flexDirection: "column", marginLeft: 64, flex: 1 }}>
+        <div style={{ display: "flex", flexDirection: "column", maxWidth: 860 }}>
           <div style={{ fontSize: 24, letterSpacing: 4, color: colors.muted }}>{kicker}</div>
           <div style={{ fontSize: titleSize, lineHeight: 1.08, marginTop: 18 }}>{title}</div>
           <div style={{ fontSize: 34, marginTop: 22, color: colors.accent }}>{subtitle}</div>

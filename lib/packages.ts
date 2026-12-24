@@ -1,7 +1,7 @@
-import { resolveServiceSlug } from "@/data/catalog";
 import { archivedPackages } from "@/data/packages/archive";
 import { PACKAGE_RELEASE, currentPackages } from "@/data/packages/current";
 import type { PackageRow, PackageSeed } from "@/data/packages/types";
+import { formatPrice, priceText, toView, type PackageView } from "@/lib/package-view";
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 
 /** D1'in burada kullanılan kısmı (tam tipler için @cloudflare/workers-types gerekmez). */
@@ -21,23 +21,7 @@ type D1Database = {
  * Tablo yoksa ilk okumada oluşturulur ve data/packages'taki paketlerle doldurulur.
  */
 export type { PackageRow };
-
-export type PackageView = {
-  id: string;
-  serviceSlug: string;
-  featured: boolean;
-  name: string;
-  summary: string;
-  includes: string[];
-  duration: string;
-  price: number;
-  currency: "TRY" | "USD";
-  priceFrom: boolean;
-  /** Fiyat girilmemiş (0): sitede "teklifle" yazar. */
-  onRequest: boolean;
-  unit: string;
-  perk: string;
-};
+export { formatPrice, type PackageView };
 
 const COLUMNS = [
   "id", "service_slug", "sort", "active", "featured",
@@ -140,35 +124,6 @@ export async function getPackages(lang: "en" | "tr"): Promise<PackageView[]> {
   }
 }
 
-export function toView(row: PackageRow, lang: "en" | "tr"): PackageView {
-  const tr = lang === "tr";
-  const price = tr ? row.price_try : row.price_usd;
-  return {
-    id: row.id,
-    // Eski hizmet slug'ları (ör. "startup-product-development") katalog katmanında güncel hizmete çevrilir.
-    serviceSlug: resolveServiceSlug(row.service_slug) ?? "",
-    featured: Boolean(row.featured),
-    name: tr ? row.name_tr : row.name_en,
-    summary: tr ? row.summary_tr : row.summary_en,
-    includes: (tr ? row.includes_tr : row.includes_en).split("\n").map((s) => s.trim()).filter(Boolean),
-    duration: tr ? row.duration_tr : row.duration_en,
-    price,
-    currency: tr ? "TRY" : "USD",
-    priceFrom: Boolean(row.price_from),
-    onRequest: price <= 0,
-    unit: tr ? row.unit_tr : row.unit_en,
-    perk: tr ? row.perk_tr : row.perk_en,
-  };
-}
-
-export function formatPrice(pkg: PackageView, lang: "en" | "tr"): string {
-  return new Intl.NumberFormat(lang === "tr" ? "tr-TR" : "en-US", {
-    style: "currency",
-    currency: pkg.currency,
-    maximumFractionDigits: 0,
-  }).format(pkg.price);
-}
-
 /** Bir hizmetin güncel paketleri düz metin olarak (MCP get_service). Paket yoksa boş dizi. */
 export async function packageLines(serviceSlug: string, lang: "en" | "tr"): Promise<string[]> {
   const packages = (await getPackages(lang)).filter((pkg) => pkg.serviceSlug === serviceSlug);
@@ -176,12 +131,12 @@ export async function packageLines(serviceSlug: string, lang: "en" | "tr"): Prom
   const tr = lang === "tr";
   const price = (pkg: PackageView) => {
     if (pkg.onRequest) return tr ? "teklifle" : "on request";
-    const amount = `${formatPrice(pkg, lang)}${pkg.unit}`;
+    const amount = priceText(pkg, lang);
     if (!pkg.priceFrom) return amount;
     return tr ? `başlangıç ${amount}` : `from ${amount}`;
   };
   return [
-    tr ? "Paketler ve fiyatlar (vergiler hariç):" : "Packages and prices (taxes excluded):",
+    tr ? "Paketler ve fiyatlar (KDV hariç):" : "Packages and prices (VAT excluded):",
     ...packages.map((pkg) => `- ${pkg.name}: ${price(pkg)} · ${pkg.duration}. ${pkg.summary}`),
   ];
 }

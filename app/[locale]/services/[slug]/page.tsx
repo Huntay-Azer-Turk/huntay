@@ -1,3 +1,5 @@
+import { GuideLinks } from "@/components/guides/guide-links";
+import { guidesForService } from "@/data/guides";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Breadcrumbs } from "@/components/services/breadcrumbs";
@@ -71,6 +73,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   const tp = await getTranslations({ locale, namespace: "ServicesPage" });
 
   const related = caseStudies.filter((item) => service.relatedCases.includes(item.id));
+  const relatedGuides = guidesForService(service.slug);
   const others = primaryServices.filter((item) => item.slug !== service.slug);
   const parent = service.role === "deep-dive" && service.parent ? getService(service.parent) : undefined;
   const packageById = new Map(allPackages.map((pkg) => [pkg.id, pkg]));
@@ -299,6 +302,17 @@ export default async function ServiceDetailPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {relatedGuides.length ? (
+        <section className={sectionClass}>
+          <div className={containerClass}>
+            <h2 className={h2Class}>{t("guides")}</h2>
+            <div className="mt-8">
+              <GuideLinks items={relatedGuides} locale={locale} />
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className={sectionClass}>
         <div className={containerClass}>

@@ -9,6 +9,7 @@ import { caseStudies, siteCaseStudies } from "@/data/caseStudies";
 import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { siteFeatured } from "@/data/featured";
+import { getGuide, guides } from "@/data/guides";
 import { privacySections, privacyUpdatedAt } from "@/data/privacy";
 import { termsSections, termsUpdatedAt } from "@/data/terms";
 import type { LegalSection } from "@/data/types";
@@ -22,6 +23,7 @@ import { deepDivesOf, primaryServices, resolveService, visibleServices } from "@
 import { engagementModels, processSteps, servicesFaq } from "@/data/services";
 import type { FaqItem } from "@/data/types";
 import { serviceText, type Lang } from "@/lib/content";
+import { guideText } from "@/lib/guides";
 import { mcpEndpoint } from "@/lib/mcp/meta";
 import { localeUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -39,6 +41,7 @@ const H = {
     projects: "Projects",
     about: "About",
     services: "Services",
+    guides: "Guides",
     caseStudies: "Case studies",
     experience: "Experience",
     faq: "FAQ",
@@ -78,6 +81,7 @@ const H = {
     projects: "Projeler",
     about: "Hakkında",
     services: "Hizmetler",
+    guides: "Rehberler",
     caseStudies: "Vaka çalışmaları",
     experience: "Deneyim",
     faq: "Sık sorulan sorular",
@@ -293,6 +297,31 @@ export function serviceMarkdown(slug: string, lang: Lang): string | null {
   ].join("\n");
 }
 
+export function guidesMarkdown(lang: Lang): string {
+  return [
+    `# ${H[lang].guides} — ${siteConfig.name}`,
+    "",
+    ...guides.map(
+      (guide) => `- [${guide.title[lang]}](${localeUrl(lang, `/guides/${guide.slug}`)}): ${guide.metaDescription[lang]}`,
+    ),
+    "",
+    ...contactBlock(lang),
+  ].join("\n");
+}
+
+export function guideMarkdown(slug: string, lang: Lang): string | null {
+  const guide = getGuide(slug);
+  if (!guide) return null;
+  return [
+    `# ${guide.title[lang]}`,
+    "",
+    `${siteConfig.name} · ${localeUrl(lang, `/guides/${guide.slug}`)} · ${guide.updatedAt}`,
+    "",
+    guideText(guide, lang),
+    ...contactBlock(lang),
+  ].join("\n");
+}
+
 export function bookMarkdown(lang: Lang): string {
   const h = H[lang];
   return [
@@ -380,6 +409,8 @@ export function markdownForPath(pathname: string): string | null {
   if (path === "/") return homeMarkdown(lang);
   if (path === "/services") return servicesMarkdown(lang);
   if (path.startsWith("/services/")) return serviceMarkdown(path.slice("/services/".length), lang);
+  if (path === "/guides") return guidesMarkdown(lang);
+  if (path.startsWith("/guides/")) return guideMarkdown(path.slice("/guides/".length), lang);
   if (path === "/book") return bookMarkdown(lang);
   if (path === "/assistant") return assistantMarkdown(lang);
   if (path === "/privacy") return privacyMarkdown(lang);
@@ -396,6 +427,7 @@ export function llmsFullText(): string {
     servicesMarkdown("en"),
     // 11 Kasım 2026: gizli hizmetler (bulut, güvenlik, CTO…) llms-full.txt'e girmez; sayfaları noindex.
     ...visibleServices.map((service) => serviceMarkdown(service.slug, "en") ?? ""),
+    ...guides.map((guide) => guideMarkdown(guide.slug, "en") ?? ""),
     bookMarkdown("en"),
     assistantMarkdown("en"),
     `Turkish versions of every page: ${localeUrl("tr")}`,

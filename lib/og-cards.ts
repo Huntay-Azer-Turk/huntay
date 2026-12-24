@@ -1,3 +1,4 @@
+import { getGuide, guides } from "@/data/guides";
 import { getService, services } from "@/data/services";
 import type { OgCard } from "@/lib/og";
 import { siteConfig } from "@/lib/site";
@@ -17,6 +18,8 @@ export function ogKeyForPath(path: string): string {
   if (clean === "/book") return "book";
   const m = clean.match(/^\/services\/([^/]+)$/);
   if (m && getService(m[1])) return `service-${m[1]}`;
+  const g = clean.match(/^\/guides\/([^/]+)$/);
+  if (g && getGuide(g[1])) return `guide-${g[1]}`;
   return "home";
 }
 
@@ -24,7 +27,7 @@ export function ogImagePath(lang: OgLang, path: string): string {
   return `/og/${lang}/${ogKeyForPath(path)}.png`;
 }
 
-export const ogKeys = ["home", "services", "book", ...services.map((s) => `service-${s.slug}`)];
+export const ogKeys = ["home", "services", "book", ...services.map((s) => `service-${s.slug}`), ...guides.map((g) => `guide-${g.slug}`)];
 
 /** 12 Kasım 2026: öz geçmiş kipi (lib/site-mode.ts) — unvan, uzmanlık alanları; satış ve oran yok. */
 const cvHome = {
@@ -69,6 +72,15 @@ export function ogCardFor(key: string, lang: OgLang): OgCard {
     return {
       kicker: tr ? "HUNTAYAZERTURK.COM · GÖRÜŞME" : "HUNTAYAZERTURK.COM · BOOK A CALL",
       title: tr ? "30 dakikalık tanışma görüşmesi" : "30-minute intro call",
+      subtitle: "Huntay AzerTürk",
+      tagline: tr ? "Yazılım Mimarı · Yapay Zekâ Dönüşümü" : "Software Architect · AI Transformation",
+    };
+  }
+  if (key.startsWith("guide-")) {
+    const guide = getGuide(key.slice("guide-".length));
+    return {
+      kicker: tr ? "HUNTAYAZERTURK.COM · REHBER" : "HUNTAYAZERTURK.COM · GUIDE",
+      title: guide ? guide.title[lang] : siteConfig.name,
       subtitle: "Huntay AzerTürk",
       tagline: tr ? "Yazılım Mimarı · Yapay Zekâ Dönüşümü" : "Software Architect · AI Transformation",
     };
