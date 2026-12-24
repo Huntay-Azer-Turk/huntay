@@ -23,8 +23,8 @@ export const privacySections: LegalSection[] = [
     title: { en: "Visiting the website", tr: "Web sitesini ziyaret ettiğinizde" },
     body: [
       {
-        en: "The website has no user accounts or contact forms. Your light/dark theme choice and your cookie choice are stored only in your own browser. Analytics and advertising cookies are used only if you allow them (see Cookies and analytics below).",
-        tr: "Sitede kullanıcı hesabı veya iletişim formu yoktur. Açık/koyu tema tercihiniz ve çerez tercihiniz yalnızca kendi tarayıcınızda saklanır. Analitik ve reklam çerezleri yalnızca izin verirseniz kullanılır (aşağıda “Çerezler ve analiz”).",
+        en: "The website has no user accounts or contact forms. Your language, theme and cookie choices are stored only in your own browser. The home page opens in Turkish if you connect from Türkiye or your browser is set to Turkish; you can change the language at the top of every page. Analytics and advertising cookies are used only if you allow them (see Cookies and analytics below).",
+        tr: "Sitede kullanıcı hesabı veya iletişim formu yoktur. Dil, tema ve çerez tercihleriniz yalnızca kendi tarayıcınızda saklanır. Türkiye'den bağlanıyorsanız ya da tarayıcınız Türkçeyse ana sayfa Türkçe açılır; dili her sayfanın üstünden değiştirebilirsiniz. Analitik ve reklam çerezleri yalnızca izin verirseniz kullanılır (aşağıda “Çerezler ve analiz”).",
       },
       {
         en: "The site is hosted on Cloudflare, which processes technical data such as IP address, browser type and request logs to deliver and protect the site.",

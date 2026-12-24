@@ -6,6 +6,9 @@
   "compatibility_flags": [
     "nodejs_compat"
   ],
+  // next-themes sayfaya kendi fonksiyonunun metnini betik olarak yazar; esbuild'in eklediği `__name` çağrısı
+  // tarayıcıda tanımsız kaldığı için tema betiği hata veriyordu.
+  "keep_names": false,
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
