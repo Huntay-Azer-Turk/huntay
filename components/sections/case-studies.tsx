@@ -29,6 +29,12 @@ export async function CaseStudies({ items, showAllLink = false }: Props) {
               </h3>
               <p className="mt-1 font-mono text-xs text-accent">{c.tags[locale]}</p>
               <dl className="mt-6 space-y-4 text-sm">
+                {c.before ? (
+                  <div>
+                    <dt className="font-medium text-foreground">{t("before")}</dt>
+                    <dd className="mt-1 text-muted-foreground">{c.before[locale]}</dd>
+                  </div>
+                ) : null}
                 <div>
                   <dt className="font-medium text-foreground">{t("action")}</dt>
                   <dd className="mt-1 text-muted-foreground">{c.action[locale]}</dd>

@@ -161,33 +161,6 @@ export const experience: TimelineEntry[] = [
     ],
   },
   {
-    id: "nanomabna",
-    org: {
-      en: "Nano Mabna Iranian",
-      tr: "Nano Mabna Iranian",
-    },
-    role: {
-      en: "Senior Backend Developer & Team Lead",
-      tr: "Kıdemli Backend Geliştirici ve Takım Lideri",
-    },
-    period: { en: "2016 – 2018", tr: "2016 – 2018" },
-    location: { en: "Iran", tr: "İran" },
-    highlights: [
-      {
-        en: "Inherited a centrifuge and spectrometer control system that crashed even on i7 + 8GB RAM. Refactored it from the ground up with async pipelines.",
-        tr: "i7 işlemci ve 8GB RAM'de bile çöken bir santrifüj ve spektrometre kontrol sistemini devraldım. Asenkron iş hatlarıyla baştan yazdım.",
-      },
-      {
-        en: "True Bare Metal win: 4x throughput increase while dropping the hardware requirement to a single-core Celeron with 1GB RAM.",
-        tr: "Gerçek bir Bare Metal başarısı: Sistem hızını 4 katına çıkarırken donanım gereksinimini tek çekirdekli Celeron işlemci ve 1GB RAM seviyesine düşürdüm.",
-      },
-      {
-        en: "Wrote custom algorithms turning raw optical signals into clinical lab results.",
-        tr: "Ham optik sinyalleri klinik laboratuvar sonuçlarına dönüştüren özel algoritmalar yazdım.",
-      },
-    ],
-  },
-  {
     id: "pooyandegan",
     org: {
       en: "Pooyandegan Rah Saadat",
@@ -197,7 +170,7 @@ export const experience: TimelineEntry[] = [
       en: "Software Engineer — Real-Time Critical Care",
       tr: "Yazılım Mühendisi — Gerçek Zamanlı Kritik Bakım",
     },
-    period: { en: "2013 – 2016", tr: "2013 – 2016" },
+    period: { en: "Nov 2015 – Nov 2018", tr: "Kas 2015 – Kas 2018" },
     location: { en: "Iran", tr: "İran" },
     highlights: [
       {
@@ -211,6 +184,33 @@ export const experience: TimelineEntry[] = [
       {
         en: "Early IoT vision: streamed ambulance data directly into doctors' screens as an early warning system.",
         tr: "Erken dönem IoT vizyonu: Ambulans verisini doğrudan doktorların ekranına düşüren bir erken uyarı sistemi geliştirdim.",
+      },
+    ],
+  },
+  {
+    id: "nanomabna",
+    org: {
+      en: "Nano Mabna Iranian",
+      tr: "Nano Mabna Iranian",
+    },
+    role: {
+      en: "Senior Backend Developer & Team Lead",
+      tr: "Kıdemli Backend Geliştirici ve Takım Lideri",
+    },
+    period: { en: "Jun 2017 – Aug 2018", tr: "Haz 2017 – Ağu 2018" },
+    location: { en: "Iran", tr: "İran" },
+    highlights: [
+      {
+        en: "Inherited a centrifuge and spectrometer control system that crashed even on i7 + 8GB RAM. Refactored it from the ground up with async pipelines.",
+        tr: "i7 işlemci ve 8GB RAM'de bile çöken bir santrifüj ve spektrometre kontrol sistemini devraldım. Asenkron iş hatlarıyla baştan yazdım.",
+      },
+      {
+        en: "True Bare Metal win: 4x throughput increase while dropping the hardware requirement to a single-core Celeron with 1GB RAM.",
+        tr: "Gerçek bir Bare Metal başarısı: Sistem hızını 4 katına çıkarırken donanım gereksinimini tek çekirdekli Celeron işlemci ve 1GB RAM seviyesine düşürdüm.",
+      },
+      {
+        en: "Wrote custom algorithms turning raw optical signals into clinical lab results.",
+        tr: "Ham optik sinyalleri klinik laboratuvar sonuçlarına dönüştüren özel algoritmalar yazdım.",
       },
     ],
   },
@@ -262,7 +262,7 @@ export const experience: TimelineEntry[] = [
     highlights: [
       {
         en: "Replaced brute-force search algorithms with custom Genetic Algorithms and Ant Colony Optimization—my first real foothold in applied AI.",
-        tr: "Brute-Force arama algoritmalarını yerine sıfırdan yazdığım Genetik Algoritmalar ve Karınca Kolonisi optimizasyonu koydum—uygulamalı yapay zekaya ilk ciddi adımım.",
+        tr: "Brute-Force arama algoritmalarını yerine sıfırdan yazdığım Genetik Algoritmalar ve Karınca Kolonisi optimizasyonu koydum—uygulamalı yapay zekâya ilk ciddi adımım.",
       },
       {
         en: "Set the foundation for the resource-minimization mindset I still apply to every system I build.",
@@ -272,6 +272,9 @@ export const experience: TimelineEntry[] = [
   },
 ];
 
-/** Sitede (/about) tam kariyer; yalnız startup danışmanlığı yok (Huntay, 12 Kasım 2026). */
-const HIDDEN_EXPERIENCE_IDS = new Set(["startup-advisory"]);
+/**
+ * Sitede (/about, llms.txt, MCP) gösterilen kariyer. Satış kipinde odağı dağıtan eski işler ve yan uğraşlar
+ * gizli (24 Aralık 2026); tam liste öz geçmişte. Tarihler LinkedIn ile aynı olmalı.
+ */
+const HIDDEN_EXPERIENCE_IDS = new Set(["startup-advisory", "independent-bci", "early-clinical", "early-cyber", "early-ai"]);
 export const siteExperience: TimelineEntry[] = experience.filter((item) => !HIDDEN_EXPERIENCE_IDS.has(item.id));

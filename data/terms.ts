@@ -15,7 +15,7 @@ export const termsSections: LegalSection[] = [
     body: [
       {
         en: "These terms apply to this website (huntayazerturk.com) and to its AI assistant integration, the MCP server at https://huntayazerturk.com/mcp (the “server”). Both are run by Huntay AzerTürk, Istanbul, Türkiye. By using the website or connecting the server to an AI assistant, you accept these terms. Questions: huntay.azerturk@gmail.com.",
-        tr: "Bu koşullar bu web sitesi (huntayazerturk.com) ve sitenin yapay zeka asistanı entegrasyonu olan https://huntayazerturk.com/mcp adresindeki MCP sunucusu (“sunucu”) için geçerlidir. İkisi de Huntay AzerTürk (İstanbul, Türkiye) tarafından yürütülür. Siteyi kullanarak veya sunucuyu bir yapay zeka asistanına bağlayarak bu koşulları kabul etmiş olursunuz. Sorularınız için: huntay.azerturk@gmail.com.",
+        tr: "Bu koşullar bu web sitesi (huntayazerturk.com) ve sitenin yapay zekâ asistanı entegrasyonu olan https://huntayazerturk.com/mcp adresindeki MCP sunucusu (“sunucu”) için geçerlidir. İkisi de Huntay AzerTürk (İstanbul, Türkiye) tarafından yürütülür. Siteyi kullanarak veya sunucuyu bir yapay zekâ asistanına bağlayarak bu koşulları kabul etmiş olursunuz. Sorularınız için: huntay.azerturk@gmail.com.",
       },
     ],
   },
@@ -29,7 +29,7 @@ export const termsSections: LegalSection[] = [
       },
       {
         en: "You may link to the content and quote it with attribution. Search engines and AI assistants may index it and use it to answer questions, as described in https://huntayazerturk.com/robots.txt. Please don't republish the site or its materials as your own.",
-        tr: "İçeriğe bağlantı verebilir, kaynak göstererek alıntı yapabilirsiniz. Arama motorları ve yapay zeka asistanları içeriği https://huntayazerturk.com/robots.txt dosyasında belirtildiği şekilde dizinleyip soruları yanıtlamak için kullanabilir. Lütfen siteyi veya materyallerini kendinize aitmiş gibi yeniden yayımlamayın.",
+        tr: "İçeriğe bağlantı verebilir, kaynak göstererek alıntı yapabilirsiniz. Arama motorları ve yapay zekâ asistanları içeriği https://huntayazerturk.com/robots.txt dosyasında belirtildiği şekilde dizinleyip soruları yanıtlamak için kullanabilir. Lütfen siteyi veya materyallerini kendinize aitmiş gibi yeniden yayımlamayın.",
       },
     ],
   },
@@ -39,7 +39,7 @@ export const termsSections: LegalSection[] = [
     body: [
       {
         en: "You can book a 30-minute intro video call on the Book a call page or through a connected AI assistant. A booking is a real calendar appointment: please give your real name and email address, and use the links in the confirmation email to reschedule or cancel if your plans change.",
-        tr: "Görüşme planla sayfasından veya bağlı bir yapay zeka asistanı üzerinden 30 dakikalık tanışma görüşmesi planlayabilirsiniz. Randevu gerçek bir takvim kaydıdır: lütfen gerçek adınızı ve e-posta adresinizi verin; planınız değişirse onay e-postasındaki bağlantılarla randevuyu erteleyin veya iptal edin.",
+        tr: "Görüşme planla sayfasından veya bağlı bir yapay zekâ asistanı üzerinden 30 dakikalık tanışma görüşmesi planlayabilirsiniz. Randevu gerçek bir takvim kaydıdır: lütfen gerçek adınızı ve e-posta adresinizi verin; planınız değişirse onay e-postasındaki bağlantılarla randevuyu erteleyin veya iptal edin.",
       },
       {
         en: "An intro call creates no obligation for either side. Any paid work is agreed separately in writing (a proposal or contract) before it starts.",
@@ -53,11 +53,11 @@ export const termsSections: LegalSection[] = [
   },
   {
     id: "ai-assistants",
-    title: { en: "AI assistant integration (MCP server)", tr: "Yapay zeka asistanı entegrasyonu (MCP sunucusu)" },
+    title: { en: "AI assistant integration (MCP server)", tr: "Yapay zekâ asistanı entegrasyonu (MCP sunucusu)" },
     body: [
       {
         en: "The server is offered at no cost and without an account, so that AI assistants can show my profile, services, case studies and FAQ, check my availability and book an intro call when you ask. Answers are written by your AI assistant, which may summarize or rephrase; this website is the authoritative source, so check it or ask me directly when something matters.",
-        tr: "Sunucu, yapay zeka asistanlarının siz istediğinizde profilimi, hizmetlerimi, vaka çalışmalarımı ve SSS'yi gösterebilmesi, boş saatlerime bakabilmesi ve tanışma görüşmesi oluşturabilmesi için ücretsiz ve hesap gerektirmeden sunulur. Yanıtları yapay zeka asistanınız yazar; özetleyebilir veya farklı ifade edebilir. Esas kaynak bu web sitesidir; önemli bir konuda siteyi kontrol edin veya doğrudan bana sorun.",
+        tr: "Sunucu, yapay zekâ asistanlarının siz istediğinizde profilimi, hizmetlerimi, vaka çalışmalarımı ve SSS'yi gösterebilmesi, boş saatlerime bakabilmesi ve tanışma görüşmesi oluşturabilmesi için ücretsiz ve hesap gerektirmeden sunulur. Yanıtları yapay zekâ asistanınız yazar; özetleyebilir veya farklı ifade edebilir. Esas kaynak bu web sitesidir; önemli bir konuda siteyi kontrol edin veya doğrudan bana sorun.",
       },
       {
         en: "Use the server only for its intended purpose: don't send automated or excessive requests, try to disrupt or probe it, or create bookings for someone without their consent. Access may be limited, changed, suspended or discontinued at any time.",

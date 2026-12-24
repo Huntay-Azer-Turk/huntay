@@ -13,6 +13,8 @@ export type MetricItem = {
 export type CaseStudy = {
   id: string;
   title: Localized;
+  /** İşten önceki durum; ana sayfadaki örneklerde "Önce" satırı. */
+  before?: Localized;
   action: Localized;
   result: Localized;
   tags: Localized;

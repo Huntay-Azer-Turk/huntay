@@ -15,8 +15,8 @@ export const education: TimelineEntry[] = [
   },
 ];
 
-/** CV — Certifications & interests */
-export const credentials: { certs: Localized[]; interests: Localized } = {
+/** Sertifikalar */
+export const credentials: { certs: Localized[] } = {
   certs: [
     {
       en: "OSCP (Offensive Security Certified Professional)",
@@ -31,8 +31,4 @@ export const credentials: { certs: Localized[]; interests: Localized } = {
       tr: "Software Architectural Design",
     },
   ],
-  interests: {
-    en: "Active CrossFit athlete—high-intensity training and performance discipline.",
-    tr: "Aktif CrossFit sporcusu—yüksek yoğunluklu antrenman ve performans disiplini.",
-  },
 };

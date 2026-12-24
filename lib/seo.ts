@@ -299,7 +299,7 @@ export function buildSiteGraph(locale: AppLocale, personDescription: string) {
 /** Danışmanlık iş varlığı; yalnız satış kipinde (lib/site-mode.ts). */
 function professionalService(locale: AppLocale) {
   return {
-    // Danışmanlık işi: yerel ve "İstanbul'da yazılım/yapay zeka danışmanı" aramaları için iş varlığı.
+    // Danışmanlık işi: yerel ve "İstanbul'da yazılım/yapay zekâ danışmanı" aramaları için iş varlığı.
     "@type": "ProfessionalService",
     "@id": businessId,
     name:

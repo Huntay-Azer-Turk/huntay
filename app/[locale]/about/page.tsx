@@ -5,7 +5,7 @@ import { Featured } from "@/components/sections/featured";
 import { TechStack } from "@/components/sections/tech-stack";
 import { Timeline } from "@/components/sections/timeline";
 import { Breadcrumbs } from "@/components/services/breadcrumbs";
-import { caseStudies } from "@/data/caseStudies";
+import { siteCaseStudies } from "@/data/caseStudies";
 import { buildMetadata } from "@/lib/seo";
 import { containerClass } from "@/lib/ui";
 import type { Metadata } from "next";
@@ -47,7 +47,7 @@ export default async function AboutPage({ params }: Props) {
         </div>
       </section>
       <About />
-      <CaseStudies items={caseStudies} />
+      <CaseStudies items={siteCaseStudies} />
       <TechStack />
       <Timeline />
       <Featured />

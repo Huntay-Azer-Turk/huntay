@@ -1,4 +1,4 @@
-import { caseStudies } from "@/data/caseStudies";
+import { siteCaseStudies } from "@/data/caseStudies";
 import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { siteFeatured } from "@/data/featured";
@@ -48,7 +48,7 @@ function cvLines(): string[] {
     "",
     "## Projects",
     "",
-    ...caseStudies.map(
+    ...siteCaseStudies.map(
       (item) => `- [${item.title.en}](${localeUrl("en", "/about")}#case-${item.id}): ${item.result.en}`,
     ),
     "",
@@ -128,7 +128,7 @@ function salesLines(): string[] {
     "",
     "## Case studies",
     "",
-    ...caseStudies.map(
+    ...siteCaseStudies.map(
       (item) => `- [${item.title.en}](${localeUrl("en", "/about")}#case-${item.id}): ${item.result.en}`,
     ),
     "",

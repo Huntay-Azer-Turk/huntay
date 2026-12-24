@@ -163,5 +163,13 @@ export const aiTransformation: ServiceItem = {
         tr: "Hangi verinin kullanılacağı, nerede işleneceği ve kimin göreceği iş başlamadan yazılı olarak belirlenir. Yetkiler ve KVKK kuralları tasarımın parçasıdır. Huntay AzerTürk aynı zamanda bilgi güvenliği uzmanıdır (OSCP, CEH).",
       },
     },
+    {
+      id: "ai-pricing",
+      question: { en: "How does pricing work?", tr: "Fiyatlandırma nasıl işliyor?" },
+      answer: {
+        en: "The opportunity scan and the first process pilot have fixed prices, and the scan fee is credited toward the pilot. The production rollout has a starting price; the exact price is set after the pilot. Current prices are on the packages page, and you get a written proposal before any work starts.",
+        tr: "Fırsat taraması ve ilk süreç pilotu sabit fiyatlıdır; tarama ücreti pilottan düşülür. Canlı kurulumun başlangıç fiyatı vardır, kesin fiyat pilottan sonra belli olur. Güncel fiyatlar paketler sayfasında yazar; iş başlamadan önce yazılı teklif alırsınız.",
+      },
+    },
   ],
 };

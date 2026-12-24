@@ -405,7 +405,7 @@ export const services: ServiceItem[] = [
     },
     summary: {
       en: "I act as your part-time CTO or technical advisor across all three areas—AI, cloud/IoT and security: setting technology strategy, reviewing architecture, choosing vendors and tools, hiring and coaching engineers, and leading the build of a new product from idea to MVP. Ideal for founders and executives who need experienced judgment on technical decisions.",
-      tr: "Üç alanın tamamında (yapay zeka, bulut/IoT ve güvenlik) yarı zamanlı CTO'nuz veya teknik danışmanınız olarak çalışıyorum: teknoloji stratejisini belirlemek, mimariyi incelemek, tedarikçi ve araç seçmek, mühendis işe alımı ve koçluğu yapmak, yeni bir ürünü fikirden MVP'ye kadar yönetmek. Teknik kararlarda deneyimli bir bakışa ihtiyaç duyan kurucular ve yöneticiler için ideal.",
+      tr: "Üç alanın tamamında (yapay zekâ, bulut/IoT ve güvenlik) yarı zamanlı CTO'nuz veya teknik danışmanınız olarak çalışıyorum: teknoloji stratejisini belirlemek, mimariyi incelemek, tedarikçi ve araç seçmek, mühendis işe alımı ve koçluğu yapmak, yeni bir ürünü fikirden MVP'ye kadar yönetmek. Teknik kararlarda deneyimli bir bakışa ihtiyaç duyan kurucular ve yöneticiler için ideal.",
     },
     metaDescription: {
       en: "Fractional CTO and technical consulting for startups and SMEs: technology strategy, architecture reviews, team building and CTO-led MVPs. 14+ years of experience.",
@@ -795,7 +795,7 @@ export const engagementModels: StepItem[] = [
     title: { en: "Intro call (30 min)", tr: "Tanışma görüşmesi (30 dk)" },
     body: {
       en: "We pin down the bottleneck, what it costs you in time and money, and whether my expertise fits your need.",
-      tr: "Darboğazı, bunun size zaman ve para olarak maliyetini ve uzmanlığımın ihtiyacınıza uyup uymadığını netleştiririz.",
+      tr: "Darboğazı, bunun size zaman ve para olarak maliyetini ve uzmanlığımızın ihtiyacınıza uyup uymadığını netleştiririz.",
     },
   },
   {
@@ -822,8 +822,8 @@ export const processSteps: StepItem[] = [
     id: "talk",
     title: { en: "Intro call", tr: "Tanışma görüşmesi" },
     body: {
-      en: "We clarify the bottleneck, its impact on time and cost, and your goals—and whether my expertise is the right fit.",
-      tr: "Darboğazı, zaman ve maliyete etkisini ve hedeflerinizi netleştiririz; uzmanlığımın doğru eşleşme olup olmadığını açıkça değerlendiririz.",
+      en: "We clarify the bottleneck, its impact on time and cost, and your goals—and whether our expertise is the right fit.",
+      tr: "Darboğazı, zaman ve maliyete etkisini ve hedeflerinizi netleştiririz; uzmanlığımızın doğru eşleşme olup olmadığını açıkça söyleriz.",
     },
   },
   {
@@ -869,8 +869,8 @@ export const servicesFaq: FaqItem[] = [
       tr: "Birlikte çalışma nasıl başlar?",
     },
     answer: {
-      en: "Book a 30-minute intro call. We pin down the problem and its impact; if my expertise fits, we agree on the right first step—usually a fixed-scope review package—and you get a written proposal before any work starts.",
-      tr: "30 dakikalık bir tanışma görüşmesi planlayın. Sorunu ve etkisini netleştiririz; uzmanlığım uygunsa doğru ilk adımda (genellikle sabit kapsamlı bir inceleme paketi) anlaşırız ve herhangi bir iş başlamadan önce yazılı bir teklif alırsınız.",
+      en: "Book a 30-minute intro call. We pin down the problem and its impact; if our expertise fits, we agree on the right first step—usually a fixed-scope review package—and you get a written proposal before any work starts.",
+      tr: "30 dakikalık bir tanışma görüşmesi planlayın. Sorunu ve etkisini netleştiririz; uzmanlığımız uygunsa doğru ilk adımda (genellikle sabit kapsamlı bir inceleme paketi) anlaşırız ve herhangi bir iş başlamadan önce yazılı bir teklif alırsınız.",
     },
   },
   {

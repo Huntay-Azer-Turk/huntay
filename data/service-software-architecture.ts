@@ -12,8 +12,8 @@ export const softwareArchitecture: ServiceItem = {
     tr: "İşinizle birlikte büyüyen, kesilmeyen ve maliyeti kontrol altında olan yazılım.",
   },
   summary: {
-    en: "A system that slows down as you grow, a cloud bill that keeps rising, old software nobody wants to touch: I review what you have, show where the risk and the cost are, and plan the renewal step by step without stopping the business. If you need it regularly, I work with your team as a part-time software architect.",
-    tr: "Büyüdükçe yavaşlayan bir sistem, sürekli artan bir bulut faturası, kimsenin dokunmak istemediği eski bir yazılım: elinizdekini inceliyor, riskin ve maliyetin nerede olduğunu gösteriyor, işinizi durdurmadan adım adım yenileme planını çıkarıyorum. Düzenli ihtiyacınız varsa ekibinizle yarı zamanlı yazılım mimarı olarak çalışıyorum.",
+    en: "A system that slows down as you grow, a cloud bill that keeps rising, old software nobody wants to touch: we review what you have, show where the risk and the cost are, and plan the renewal step by step without stopping the business. If you need it regularly, a part-time software architect works with your team.",
+    tr: "Büyüdükçe yavaşlayan bir sistem, sürekli artan bir bulut faturası, kimsenin dokunmak istemediği eski bir yazılım: elinizdekini inceliyor, riskin ve maliyetin nerede olduğunu gösteriyor, işinizi durdurmadan adım adım yenileme planını çıkarıyoruz. Düzenli ihtiyacınız varsa ekibinizle yarı zamanlı bir yazılım mimarı çalışıyor.",
   },
   metaDescription: {
     en: "Software architecture consulting: architecture and cloud cost review, step-by-step legacy renewal and a part-time software architect for your team. 14+ years.",
@@ -140,6 +140,14 @@ export const softwareArchitecture: ServiceItem = {
       answer: {
         en: "AI needs access to your data and systems. If they are scattered or old, the architecture work comes first or runs alongside the first AI process.",
         tr: "Yapay zekânın verinize ve sistemlerinize erişmesi gerekir. Bunlar dağınık ya da eskiyse mimari iş önce gelir ya da ilk yapay zekâ süreciyle birlikte yürür.",
+      },
+    },
+    {
+      id: "architecture-pricing",
+      question: { en: "How does pricing work?", tr: "Fiyatlandırma nasıl işliyor?" },
+      answer: {
+        en: "The architecture and cloud cost review has a fixed price, the part-time software architect has a monthly price, and the renewal plan is quoted by scope. Current prices are on the packages page, and you get a written proposal before any work starts.",
+        tr: "Mimari ve bulut maliyeti incelemesi sabit fiyatlı, yarı zamanlı yazılım mimarı aylık ücretlidir; yenileme planı kapsama göre teklifle fiyatlanır. Güncel fiyatlar paketler sayfasında yazar; iş başlamadan önce yazılı teklif alırsınız.",
       },
     },
   ],

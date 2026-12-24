@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { ogBackdropDataUri } from "./og-backdrop";
 import { ogPhotoDataUri } from "./og-photo";
 
 /**
@@ -43,8 +44,8 @@ export async function renderOgCard({ kicker, title, subtitle, tagline, chips = [
           alignItems: "center",
           padding: "64px 72px",
           background: colors.bg,
-          backgroundImage:
-            "radial-gradient(circle at 18% 30%, rgba(34, 211, 238, 0.16), transparent 45%)",
+          backgroundImage: `linear-gradient(90deg, rgba(7, 10, 15, 0.97) 40%, rgba(7, 10, 15, 0.78) 78%, rgba(7, 10, 15, 0.1)), url(${ogBackdropDataUri})`,
+          backgroundSize: "1200px 630px",
           color: colors.fg,
         }}
       >
@@ -54,7 +55,7 @@ export async function renderOgCard({ kicker, title, subtitle, tagline, chips = [
           width={300}
           height={300}
           alt=""
-          style={{ borderRadius: 9999, border: `4px solid ${colors.accent}`, objectFit: "cover" }}
+          style={{ borderRadius: 9999, border: `2px solid ${colors.border}`, objectFit: "cover" }}
         />
         <div style={{ display: "flex", flexDirection: "column", marginLeft: 64, flex: 1 }}>
           <div style={{ fontSize: 24, letterSpacing: 4, color: colors.muted }}>{kicker}</div>

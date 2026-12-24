@@ -41,60 +41,54 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: "ai-ops",
-    title: {
-      en: "AI-supported help desk system",
-      tr: "Yapay zekâ destekli help desk sistemi",
+    title: { en: "Help desk supported by AI", tr: "Yapay zekâ destekli yardım masası" },
+    before: {
+      en: "Repeated fault and documentation questions from dealers, technicians and users waited in line at the head office.",
+      tr: "Bayi, teknisyen ve kullanıcıların tekrar eden arıza ve doküman soruları merkezde sıra bekliyordu.",
     },
     action: {
-      en: "Designed a support system based on LangChain, LangGraph and RAG that answers repetitive fault and documentation questions from dealers, technicians and users using manuals and past tickets; integrated it on GCP with Dialogflow CX, Chatwoot and WhatsApp.",
-      tr: "Bayi, teknisyen ve kullanıcılardan gelen tekrarlı arıza ve doküman sorularını kılavuzlar ve geçmiş taleplerle yanıtlayan, LangChain, LangGraph ve RAG tabanlı bir destek sistemi tasarladım; GCP üzerinde Dialogflow CX, Chatwoot ve WhatsApp ile entegre ettim.",
+      en: "An assistant now answers them from the manuals and past tickets, on WhatsApp and the web, and hands the rest over to the team.",
+      tr: "Soruları kılavuzlardan ve geçmiş taleplerden yanıtlayan, WhatsApp ve web üzerinde çalışan, kalanını ekibe devreden bir asistan kurduk.",
     },
     result: {
-      en: "Repeated questions no longer wait for the head office. In similar companies, processes improved by 30–60%.",
-      tr: "Tekrarlanan sorular artık merkezde sıra beklemiyor. Benzer firmalarda süreçler %30–60 iyileşti.",
+      en: "Help desk processes improved by 30–60%.",
+      tr: "Yardım masası süreçleri %30–60 iyileşti.",
     },
-    tags: {
-      en: "Help desk · RAG · LangGraph · Dialogflow CX",
-      tr: "Help desk · RAG · LangGraph · Dialogflow CX",
-    },
+    tags: { en: "Customer and technical support", tr: "Müşteri ve teknik destek" },
   },
   {
     id: "enmos-meta",
-    title: {
-      en: "Reports without waiting for a developer",
-      tr: "Yazılımcı beklemeden rapor",
+    title: { en: "Reports without waiting for a developer", tr: "Yazılımcı beklemeden rapor" },
+    before: {
+      en: "Every new report had to wait for a developer.",
+      tr: "Her yeni rapor için bir yazılımcının işini bitirmesi bekleniyordu.",
     },
     action: {
-      en: "Every new report needed a developer. We built an engine that lets users create, filter and schedule complex reports themselves.",
-      tr: "Her yeni rapor bir yazılımcı gerektiriyordu. Kullanıcıların karmaşık raporları kendilerinin oluşturup filtreleyebildiği ve zamanlayabildiği bir motor kurduk.",
+      en: "We built a tool that lets users create, filter and schedule complex reports themselves.",
+      tr: "Kullanıcıların karmaşık raporları kendilerinin hazırlayıp filtreleyebildiği ve zamanlayabildiği bir araç kurduk.",
     },
     result: {
-      en: "Teams create and schedule their own reports; the developer bottleneck for reporting is gone.",
-      tr: "Ekipler raporlarını kendileri hazırlayıp zamanlıyor; raporlamadaki yazılımcı darboğazı ortadan kalktı.",
+      en: "Teams prepare their own reports; the bottleneck is gone.",
+      tr: "Ekipler raporlarını kendileri hazırlıyor; darboğaz ortadan kalktı.",
     },
-    tags: {
-      en: "Reporting · ERP data · Self-service",
-      tr: "Raporlama · ERP verisi · Self-servis",
-    },
+    tags: { en: "Reporting", tr: "Raporlama" },
   },
   {
     id: "iot-cloud",
-    title: {
-      en: "10,000+ field devices on one platform",
-      tr: "10.000+ saha cihazı tek platformda",
+    title: { en: "All field devices on one platform", tr: "Bütün saha cihazları tek platformda" },
+    before: {
+      en: "Eight types of field devices were managed through an outsourced system that kept losing its connection.",
+      tr: "Sekiz farklı tipte saha cihazı, bağlantısı sürekli kopan dış kaynaklı bir sistemle yönetiliyordu.",
     },
     action: {
-      en: "Field devices of 8 types (fire panels, intruder alarms, cameras, suppression systems) were managed through an unreliable outsourced system. We replaced it with a single platform of our own, with web and mobile apps.",
-      tr: "8 farklı tipte saha cihazı (yangın panelleri, hırsız alarmları, kameralar, söndürme sistemleri) sürekli kopan dış kaynaklı bir sistemle yönetiliyordu. Yerine web ve mobil uygulamalarıyla tek bir kendi platformumuzu kurduk.",
+      en: "We replaced it with the company's own platform, with web and mobile apps.",
+      tr: "Yerine web ve mobil uygulamalarıyla firmanın kendi platformunu kurduk.",
     },
     result: {
-      en: "One platform now serves 10,000+ devices and 100,000+ users, and engineers can debug a single faulty device without disrupting the rest.",
-      tr: "Tek platform artık 10.000+ cihaza ve 100.000+ kullanıcıya hizmet veriyor; mühendisler arızalı tek bir cihazı diğerlerini kesintiye uğratmadan inceleyebiliyor.",
+      en: "Every device is on one platform, and a single faulty device can be examined without stopping the others.",
+      tr: "Bütün cihazlar tek platformda; arızalı tek bir cihaz, diğerleri durmadan incelenebiliyor.",
     },
-    tags: {
-      en: "Field devices · IoT · Mobile · Service data",
-      tr: "Saha cihazları · IoT · Mobil · Servis verisi",
-    },
+    tags: { en: "Field service", tr: "Saha ve servis" },
   },
   {
     id: "sandbox",
@@ -116,23 +110,23 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
-    // Kişisel projeler. Bu proje sitede ürün adıyla geçer (Huntay, 24 Aralık 2026: "o isimle değil").
+    // Kendi ürünü. Bu proje sitede ürün adıyla geçer (Huntay, 24 Aralık 2026: "o isimle değil").
     id: "sales-development-agent",
     title: {
       en: "AI Sales Development Agent: finds the right companies every day",
       tr: "Yapay Zekâ Müşteri Bulma Asistanı: her gün doğru firmaları bulur",
     },
     action: {
-      en: "I built a system that finds companies matching a target, reads their own sources, checks each fact and drafts a first message for approval. Targets and rules change from settings, without code.",
-      tr: "Hedefe uyan firmaları bulan, kaynaklarını okuyan, her bilgiyi doğrulayan ve ilk mesajı onaya hazırlayan bir sistem kurdum. Hedef ve kurallar kod yazmadan ayardan değişir.",
+      en: "We built a system that finds companies matching a target, reads their own sources, checks each fact and drafts a first message for approval. Targets and rules change from settings, without code.",
+      tr: "Hedefe uyan firmaları bulan, kaynaklarını okuyan, her bilgiyi doğrulayan ve ilk mesajı onaya hazırlayan bir sistem kurduk. Hedef ve kurallar kod yazmadan ayardan değişir.",
     },
     result: {
       en: "A fact is kept only if it is found on the source page. Follow-ups and replies are collected on one screen.",
       tr: "Bir bilgi ancak kaynak sayfada bulunuyorsa tutulur. Takipler ve yanıtlar tek ekranda toplanır.",
     },
     tags: {
-      en: "Own product · AI SDR · B2B sales",
-      tr: "Kendi ürünüm · AI SDR · B2B satış",
+      en: "Our own product · B2B sales",
+      tr: "Kendi ürünümüz · B2B satış",
     },
   },
   {
@@ -156,6 +150,10 @@ export const caseStudies: CaseStudy[] = [
   },
 ];
 
-/** Ana sayfadaki üç örnek: destek, raporlama ve saha platformu. Bütün projeler /about sayfasında. */
-const HOME_CASE_IDS: readonly string[] = ["ai-ops", "enmos-meta", "iot-cloud"];
-export const homeCaseStudies: CaseStudy[] = caseStudies.filter((item) => HOME_CASE_IDS.includes(item.id));
+/** Sitede gösterilen projeler; teknik yan projeler gizli (24 Aralık 2026), tam liste öz geçmiş kipinde. */
+const HIDDEN_CASE_IDS = new Set(["sandbox", "linkedin-agent"]);
+export const siteCaseStudies: CaseStudy[] = caseStudies.filter((item) => !HIDDEN_CASE_IDS.has(item.id));
+
+/** Ana sayfadaki üç örnek: önce / sonra anlatımıyla, teknik terim ve CV rakamı olmadan. */
+const HOME_CASE_IDS = new Set(["ai-ops", "enmos-meta", "iot-cloud"]);
+export const homeCaseStudies: CaseStudy[] = caseStudies.filter((item) => HOME_CASE_IDS.has(item.id));

@@ -18,7 +18,7 @@ export const techStack: TechGroup[] = [
   },
   {
     id: "ai",
-    title: L("AI & Cognitive Science", "Yapay Zeka ve Bilişsel Bilimler"),
+    title: L("AI", "Yapay Zekâ"),
     items: [
       L("LangChain & LangGraph", "LangChain & LangGraph"),
       L("RAG & Vector Databases", "RAG ve Vektör Veritabanları"),
