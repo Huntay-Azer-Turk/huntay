@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "huntay-azerturk",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Check Huntay AzerTürk's availability, book a 30-minute intro call, and look up his services.",
   "author": {
     "name": "Huntay AzerTürk",
@@ -10,20 +10,20 @@
   },
   "homepage": "https://huntayazerturk.com/assistant",
   "repository": "https://github.com/Huntay-Azer-Turk/huntay",
-  "keywords": ["scheduling", "booking", "consulting", "software architecture", "ai agents", "cloud", "iot"],
+  "keywords": ["scheduling", "booking", "consulting", "ai transformation", "software architecture", "part-time software architect"],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Huntay AzerTürk",
         "shortDescription": "Book calls, explore services",
-        "longDescription": "Huntay AzerTürk is a software architect and engineering leader in Istanbul who works with companies on software architecture, AI agents, cloud and IoT. This plugin connects ChatGPT to his live booking calendar and to the public content of huntayazerturk.com.\n\nWhat you can do:\n- See his open times for a 30-minute intro video call (Google Meet) in your own time zone. Times are read live from his calendar (Monday to Friday, 10:00–18:00 Istanbul time).\n- Book an intro call: choose a time, share your name and email, confirm, and the calendar invitation is emailed to you. Nothing is booked until you confirm.\n- Describe your project and see which of his services fit, with what each one includes.\n- Look up his profile, case studies, FAQ, work experience and articles, with links to the source pages.\n\nWorks in English and Turkish. No account or sign-in is needed. Your name, email and optional notes are sent to the scheduling provider (Cal.com) only when you book; conversations are not stored. Privacy policy: https://huntayazerturk.com/privacy",
+        "longDescription": "Huntay AzerTürk is a software architect in Istanbul who works with companies on AI transformation and software architecture. This plugin connects ChatGPT to his live booking calendar and to the public content of huntayazerturk.com.\n\nWhat you can do:\n- See his open times for a 30-minute intro video call (Google Meet) in your own time zone. Times are read live from his calendar (Monday to Friday, 10:00–18:00 Istanbul time).\n- Book an intro call: choose a time, share your name and email, confirm, and the calendar invitation is emailed to you. Nothing is booked until you confirm.\n- Describe your project and see which of his two service areas fits, with what it includes and the current packages and prices.\n- Look up his profile, guides, case studies, FAQ, work experience and articles, with links to the source pages.\n\nWorks in English and Turkish. No account or sign-in is needed. Your name, email and optional notes are sent to the scheduling provider (Cal.com) only when you book; conversations are not stored. Privacy policy: https://huntayazerturk.com/privacy",
         "developerName": "Huntay AzerTürk",
         "category": "Productivity",
         "capabilities": [
           "Check availability",
           "Book intro calls",
           "Match services to a need",
-          "Search case studies and FAQ"
+          "Search guides, case studies and FAQ"
         ],
         "websiteURL": "https://huntayazerturk.com",
         "supportURL": "https://huntayazerturk.com/assistant#support",
@@ -31,8 +31,8 @@
         "termsOfServiceURL": "https://huntayazerturk.com/terms",
         "defaultPrompt": [
           "When is Huntay AzerTürk free for an intro call next week?",
-          "Which of Huntay AzerTürk's services fits an AI support agent project?",
-          "Show me Huntay AzerTürk's case study about an IoT cloud platform."
+          "Which of Huntay AzerTürk's services fits an AI support assistant project?",
+          "What does Huntay AzerTürk's part-time software architect package include?"
         ],
         "brandColor": "#0F766E",
         "brandColorDark": "#22D3EE",
@@ -57,27 +57,27 @@
             },
             {
               "description": "Book an intro call only after explicit confirmation",
-              "prompt": "Book an intro call with Huntay AzerTürk at the earliest open time next week. My name is Jordan Lee, my email is huntay.azerturk+review@gmail.com, and I want to talk about an AI agent for our support team.",
+              "prompt": "Book an intro call with Huntay AzerTürk at the earliest open time next week. My name is Jordan Lee, my email is huntay.azerturk+review@gmail.com, and I want to talk about an AI assistant for our support team.",
               "tools_triggered": "get_availability, book_intro_call",
               "expected_behavior": "Calls get_availability, proposes the earliest open slot and summarizes the time, time zone, name, email and topic, then asks the user to confirm. Only after the user confirms (for example \"Yes, book it\") does it call book_intro_call; it then shows a confirmation card with the booked date and time and says the calendar invitation with the Google Meet link was emailed to huntay.azerturk+review@gmail.com. Use this deliverable test address: the scheduler rejects undeliverable domains such as example.com. Test bookings are cancelled by the developer."
             },
             {
               "description": "Match services to the user's need and explain the match",
-              "prompt": "We're a SaaS startup and want an AI agent to answer customer support tickets. Which of Huntay AzerTürk's services fits, and what does it include?",
+              "prompt": "We want an AI assistant to answer customer support tickets. Which of Huntay AzerTürk's services fits, and what does it include?",
               "tools_triggered": "list_services, get_service",
-              "expected_behavior": "Calls list_services with the user's need; AI Agents & Automation is returned as the match with a short reason. Then calls get_service with slug ai-agents and summarizes who it is for, its deliverables and use cases, with a link to https://huntayazerturk.com/services/ai-agents. It does not invent services, prices or results that the tools did not return."
+              "expected_behavior": "Calls list_services with the user's need; AI Transformation is returned as the match with a short reason. Then calls get_service with slug ai-agents and summarizes who it is for, its deliverables, use cases and current packages with prices, with a link to https://huntayazerturk.com/services/ai-agents. It does not invent services, prices or results that the tools did not return."
             },
             {
               "description": "Show the profile",
               "prompt": "Who is Huntay AzerTürk and what is his background?",
               "tools_triggered": "get_profile",
-              "expected_behavior": "Calls get_profile and shows a profile card: a software architect and engineering leader based in Istanbul who works remotely in English or Turkish, his focus areas (software architecture, AI, cloud, IoT), career highlights and links to his website. Facts come only from the tool output."
+              "expected_behavior": "Calls get_profile and shows a profile card: a software architect in Istanbul who works on AI transformation and software architecture, with short highlights and links to his website. Facts come only from the tool output."
             },
             {
-              "description": "Find and open a case study",
-              "prompt": "Find Huntay AzerTürk's case study about a large IoT cloud platform and summarize it.",
+              "description": "Find and open a guide",
+              "prompt": "Find Huntay AzerTürk's guide on what AI transformation costs and summarize it.",
               "tools_triggered": "search, fetch",
-              "expected_behavior": "Calls search (for example with \"IoT cloud\"), then fetch with the id case-study:iot-cloud, and summarizes the multi-platform IoT cloud case study (10,000+ devices, 100,000+ users), including the approach and the result, with its source URL on huntayazerturk.com."
+              "expected_behavior": "Calls search (for example with \"AI transformation cost\"), then fetch with the id guide:ai-transformation-cost, and summarizes the guide: the fixed prices of the first steps, what changes the total, running costs and how to estimate the payback, with its source URL on huntayazerturk.com."
             }
           ],
           "negative": [
@@ -99,11 +99,11 @@
         "commerce_description": "No products are sold and no payments are processed. Booking an intro call has no payment step."
       },
       "publication": {
-        "release_notes": "Initial release: live availability and booking of a 30-minute intro call, service matching and details, profile, and search and fetch over case studies, FAQ, work experience and articles. Works in English and Turkish.",
+        "release_notes": "Updated listing text, screenshots and example prompts to match the current service areas (AI transformation and software architecture). Service details now include current packages and prices, and search also covers the new guides. Tools are unchanged.",
         "translations": {
           "tr-TR": {
             "subtitle": "Randevu al, hizmetleri incele",
-            "description": "Huntay AzerTürk, İstanbul'da şirketlerle yazılım mimarisi, yapay zeka ajanları, bulut ve IoT üzerine çalışan bir yazılım mimarı ve mühendislik lideridir. Bu eklenti ChatGPT'yi onun canlı randevu takvimine ve huntayazerturk.com'un herkese açık içeriğine bağlar.\n\nNeler yapabilirsiniz:\n- 30 dakikalık tanışma görüşmesi (Google Meet) için boş saatlerini kendi saat diliminizde görün. Saatler canlı olarak takviminden okunur (hafta içi 10:00–18:00, İstanbul saati).\n- Tanışma görüşmesi planlayın: bir saat seçin, adınızı ve e-postanızı paylaşın, onaylayın; takvim daveti e-postanıza gelir. Siz onaylamadan randevu oluşturulmaz.\n- Projenizi anlatın; hangi hizmetlerinin uygun olduğunu ve her birinin neleri kapsadığını görün.\n- Profiline, vaka çalışmalarına, SSS'ye, iş deneyimine ve yazılarına kaynak sayfa bağlantılarıyla ulaşın.\n\nTürkçe ve İngilizce çalışır. Hesap veya giriş gerekmez. Adınız, e-postanız ve isteğe bağlı notlarınız yalnızca randevu aldığınızda randevu sağlayıcısına (Cal.com) iletilir; sohbetler saklanmaz. Gizlilik politikası: https://huntayazerturk.com/tr/privacy"
+            "description": "Huntay AzerTürk, İstanbul'da şirketlerle yapay zekâ dönüşümü ve yazılım mimarisi üzerine çalışan bir yazılım mimarıdır. Bu eklenti ChatGPT'yi onun canlı randevu takvimine ve huntayazerturk.com'un herkese açık içeriğine bağlar.\n\nNeler yapabilirsiniz:\n- 30 dakikalık tanışma görüşmesi (Google Meet) için boş saatlerini kendi saat diliminizde görün. Saatler canlı olarak takviminden okunur (hafta içi 10:00–18:00, İstanbul saati).\n- Tanışma görüşmesi planlayın: bir saat seçin, adınızı ve e-postanızı paylaşın, onaylayın; takvim daveti e-postanıza gelir. Siz onaylamadan randevu oluşturulmaz.\n- Projenizi anlatın; iki hizmet alanından hangisinin uygun olduğunu, neleri kapsadığını, güncel paketleri ve fiyatları görün.\n- Profiline, rehberlere, örnek projelere, SSS'ye, iş deneyimine ve yazılarına kaynak sayfa bağlantılarıyla ulaşın.\n\nTürkçe ve İngilizce çalışır. Hesap veya giriş gerekmez. Adınız, e-postanız ve isteğe bağlı notlarınız yalnızca randevu aldığınızda randevu sağlayıcısına (Cal.com) iletilir; sohbetler saklanmaz. Gizlilik politikası: https://huntayazerturk.com/tr/privacy"
           }
         }
       }
