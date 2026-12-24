@@ -1,5 +1,6 @@
 import { Link } from "@/i18n/navigation";
-import { formatPrice, type PackageView } from "@/lib/packages";
+import { PackagePrice } from "@/components/packages/package-price";
+import type { PackageView } from "@/lib/packages";
 import { buttonPrimary, buttonSecondary, containerClass, h2Class, sectionClass } from "@/lib/ui";
 import { Check, Clock } from "lucide-react";
 import { getTranslations } from "next-intl/server";
@@ -21,7 +22,7 @@ export async function ServicePackages({ packages, locale }: { packages: PackageV
             {t("allPackages")} →
           </Link>
         </div>
-        <ul className="mt-10 grid gap-6 md:grid-cols-2">
+        <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {packages.map((pkg) => (
             <li
               key={pkg.id}
@@ -29,11 +30,7 @@ export async function ServicePackages({ packages, locale }: { packages: PackageV
             >
               <div className="flex flex-wrap items-baseline justify-between gap-3">
                 <h3 className="text-lg font-semibold text-foreground">{pkg.name}</h3>
-                <p className="text-foreground">
-                  {pkg.priceFrom ? <span className="mr-1 text-xs text-muted-foreground">{t("from")}</span> : null}
-                  <span className="text-2xl font-semibold">{formatPrice(pkg, locale)}</span>
-                  {pkg.unit ? <span className="text-sm text-muted-foreground">{pkg.unit}</span> : null}
-                </p>
+                <PackagePrice pkg={pkg} locale={locale} />
               </div>
               {pkg.duration ? (
                 <p className="mt-2 inline-flex items-center gap-1.5 text-xs text-muted-foreground">
@@ -58,7 +55,7 @@ export async function ServicePackages({ packages, locale }: { packages: PackageV
                   href={{ pathname: "/book", query: { package: pkg.name } }}
                   className={pkg.featured ? buttonPrimary : buttonSecondary}
                 >
-                  {t("choose")}
+                  {pkg.onRequest ? t("askForQuote") : t("choose")}
                 </Link>
               </div>
             </li>

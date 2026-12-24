@@ -42,14 +42,14 @@ const cvHome = {
 
 const salesHome = {
   en: {
-    subtitle: "AI Consultant for Manufacturers",
-    tagline: "Starts with the technical service & help desk assistant · Istanbul",
-    chips: ["30–70% help desk workload & response", "15–40% customer satisfaction", "10–30% costs & sales"],
+    subtitle: "Software Architect",
+    tagline: "AI transformation and better business efficiency",
+    chips: ["AI transformation", "Software architecture", "14+ years"],
   },
   tr: {
-    subtitle: "Üreticiler için Yapay Zekâ Danışmanı",
-    tagline: "Teknik servis ve help desk asistanıyla başlar · İstanbul",
-    chips: ["Help desk iş yükü ve yanıtta %30–70", "Memnuniyette %15–40", "Maliyet ve satışta %10–30"],
+    subtitle: "Yazılım Mimarı",
+    tagline: "Yapay zekâ dönüşümü ve firmalarda verimlilik artışı",
+    chips: ["Yapay zekâ dönüşümü", "Yazılım mimarisi", "14+ yıl"],
   },
 } as const;
 
@@ -59,9 +59,9 @@ export function ogCardFor(key: string, lang: OgLang): OgCard {
   if (key === "services") {
     return {
       kicker: tr ? "HUNTAYAZERTURK.COM · HİZMETLER" : "HUNTAYAZERTURK.COM · SERVICES",
-      title: tr ? "Teknik servis ve help desk asistanı" : "Technical service & help desk assistant",
+      title: tr ? "Yapay zekâ dönüşümü ve yazılım mimarisi" : "AI transformation & software architecture",
       subtitle: "Huntay AzerTürk",
-      tagline: tr ? "Bayi ve servis ağı olan üreticiler için" : "For manufacturers with dealer and service networks",
+      tagline: tr ? "Yazılım Mimarı" : "Software Architect",
       chips: [bookChip],
     };
   }
@@ -70,7 +70,7 @@ export function ogCardFor(key: string, lang: OgLang): OgCard {
       kicker: tr ? "HUNTAYAZERTURK.COM · GÖRÜŞME" : "HUNTAYAZERTURK.COM · BOOK A CALL",
       title: tr ? "30 dakikalık tanışma görüşmesi" : "30-minute intro call",
       subtitle: "Huntay AzerTürk",
-      tagline: tr ? "Üreticiler için Yapay Zekâ Danışmanı" : "AI Consultant for Manufacturers",
+      tagline: tr ? "Yazılım Mimarı · Yapay Zekâ Dönüşümü" : "Software Architect · AI Transformation",
     };
   }
   if (key.startsWith("service-")) {
@@ -79,7 +79,7 @@ export function ogCardFor(key: string, lang: OgLang): OgCard {
       kicker: tr ? "HUNTAYAZERTURK.COM · HİZMETLER" : "HUNTAYAZERTURK.COM · SERVICES",
       title: service ? (service.metaTitle ?? service.title)[lang] : siteConfig.name,
       subtitle: "Huntay AzerTürk",
-      tagline: tr ? "Üreticiler için Yapay Zekâ Danışmanı" : "AI Consultant for Manufacturers",
+      tagline: tr ? "Yazılım Mimarı · Yapay Zekâ Dönüşümü" : "Software Architect · AI Transformation",
       chips: [bookChip],
     };
   }

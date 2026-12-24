@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: service.metaDescription[lang],
     path: `/services/${service.slug}`,
   });
-  // 11 Kasım 2026: gizli hizmetler (bulut, güvenlik, CTO…) açılır ama Google'a kapalı; MCP için silinmedi.
+  // Gizli hizmetlerin (data/catalog.ts) sayfaları eski bağlantılar için açılır ama dizine girmez.
   return isHiddenService(service.slug) ? { ...metadata, robots: { index: false, follow: true } } : metadata;
 }
 
@@ -62,7 +62,7 @@ export default async function ServiceDetailPage({ params }: Props) {
     (pkg) => pkg.serviceSlug === service.slug || (service.parent !== undefined && pkg.serviceSlug === service.parent),
   );
   // Hizmete bağlı paket yoksa en uygun fiyatlı giriş paketi (ör. Teknik Check-up) gösterilir.
-  const entry = [...allPackages].filter((pkg) => !pkg.priceFrom).sort((a, b) => a.price - b.price)[0];
+  const entry = [...allPackages].filter((pkg) => !pkg.priceFrom && !pkg.onRequest).sort((a, b) => a.price - b.price)[0];
   const servicePackages = ownPackages.length ? ownPackages : entry ? [entry] : [];
   const t = await getTranslations({ locale, namespace: "ServicePage" });
   const tb = await getTranslations({ locale, namespace: "Breadcrumbs" });
@@ -306,7 +306,6 @@ export default async function ServiceDetailPage({ params }: Props) {
         </div>
       </section>
 
-      {/* 11 Kasım 2026: görünen tek hizmet ai-agents; liste boşsa başlık da çizilmez. */}
       {others.length ? (
         <section className="py-16 sm:py-24">
           <div className={containerClass}>

@@ -5,7 +5,7 @@ import {
   setupSteps,
   troubleshooting,
 } from "@/data/assistant";
-import { caseStudies, siteCaseStudies } from "@/data/caseStudies";
+import { caseStudies } from "@/data/caseStudies";
 import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { siteFeatured } from "@/data/featured";
@@ -34,7 +34,7 @@ import { SELLING_ENABLED } from "@/lib/site-mode";
 
 const H = {
   en: {
-    headline: "AI Consultant for Manufacturers — technical service & help desk first (Istanbul, Turkey)",
+    headline: "Software Architect — AI transformation for companies (Istanbul, Turkey)",
     cvHeadline: "Software Architect (Istanbul, Turkey)",
     projects: "Projects",
     about: "About",
@@ -73,7 +73,7 @@ const H = {
     write: "write",
   },
   tr: {
-    headline: "Üreticiler için Yapay Zekâ Danışmanı — önce teknik servis ve help desk (İstanbul)",
+    headline: "Yazılım Mimarı — firmalar için yapay zekâ dönüşümü (İstanbul)",
     cvHeadline: "Yazılım Mimarı (İstanbul)",
     projects: "Projeler",
     about: "Hakkında",
@@ -156,7 +156,7 @@ function cvHomeMarkdown(lang: Lang): string {
     "",
     `## ${h.projects}`,
     "",
-    ...siteCaseStudies.flatMap((item) => [
+    ...caseStudies.flatMap((item) => [
       `### ${item.title[lang]}`,
       "",
       `${h.approach}: ${item.action[lang]}`,
@@ -205,7 +205,7 @@ function salesHomeMarkdown(lang: Lang): string {
     "",
     `## ${h.caseStudies}`,
     "",
-    ...siteCaseStudies.flatMap((item) => [
+    ...caseStudies.flatMap((item) => [
       `### ${item.title[lang]}`,
       "",
       `${h.approach}: ${item.action[lang]}`,

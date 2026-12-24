@@ -6,8 +6,10 @@ import { Faq } from "@/components/sections/faq";
 import { Featured } from "@/components/sections/featured";
 import { Hero } from "@/components/sections/hero";
 import { Metrics } from "@/components/sections/metrics";
+import { Offerings } from "@/components/sections/offerings";
 import { Timeline } from "@/components/sections/timeline";
 import { JsonLd } from "@/components/seo/json-ld";
+import { caseStudies, homeCaseStudies } from "@/data/caseStudies";
 import { buildHomeGraph, type AppLocale } from "@/lib/seo";
 import { SELLING_ENABLED } from "@/lib/site-mode";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -27,23 +29,21 @@ export default async function HomePage({ params }: Props) {
           description: t("description"),
         })}
       />
-      {/* 11 Kasım 2026: LinkedIn "Hakkında" ile aynı akış ve StoryBrand sırası — müşterinin derdi ve yol, kanıt,
-          uzmanlık ve odak alanları, vaka, sorular, tek eylem. Kişisel bölümler /about sayfasında. Aynı gün: tek odak —
-          teknik servis ve help desk asistanı; diğer birimler, IoT ve yan alanlar sitede yok. */}
+      {/* 24 Aralık 2026: sorun ve üç adım, paket grupları, rakamlar, örnekler, sorular. Tam öz geçmiş /about sayfasında. */}
       <Hero />
       {SELLING_ENABLED ? (
         <>
           <AiPath />
+          <Offerings />
           <Metrics />
-          <Expertise />
-          <CaseStudies showAllLink />
+          <CaseStudies items={homeCaseStudies} showAllLink />
           <Faq />
         </>
       ) : (
-        // 12 Kasım 2026, Huntay: "sadece normal bir öz geçmiş olsun" — uzmanlık, projeler, deneyim, yazılar, iletişim.
+        // Öz geçmiş kipi (lib/site-mode.ts)
         <>
           <Expertise />
-          <CaseStudies />
+          <CaseStudies items={caseStudies} />
           <Timeline />
           <Featured />
         </>

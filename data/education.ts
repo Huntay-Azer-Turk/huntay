@@ -19,6 +19,10 @@ export const education: TimelineEntry[] = [
 export const credentials: { certs: Localized[]; interests: Localized } = {
   certs: [
     {
+      en: "OSCP (Offensive Security Certified Professional)",
+      tr: "OSCP (Offensive Security Certified Professional)",
+    },
+    {
       en: "CEH (Certified Ethical Hacker)",
       tr: "CEH (Certified Ethical Hacker)",
     },

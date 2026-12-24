@@ -5,8 +5,8 @@ import { Featured } from "@/components/sections/featured";
 import { TechStack } from "@/components/sections/tech-stack";
 import { Timeline } from "@/components/sections/timeline";
 import { Breadcrumbs } from "@/components/services/breadcrumbs";
+import { caseStudies } from "@/data/caseStudies";
 import { buildMetadata } from "@/lib/seo";
-import { SELLING_ENABLED } from "@/lib/site-mode";
 import { containerClass } from "@/lib/ui";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -15,7 +15,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
  * Hakkımda (11 Kasım 2026). LinkedIn'de "Hakkında" müşteriye konuşur, deneyim ayrı bölümdedir; sitede de ana sayfa
  * müşterinin hikâyesini anlatır, kişisel bölümler (yaklaşım, tüm projeler, teknoloji yığını, deneyim, yazılar) burada.
  * Bölüm kimlikleri (#about, #cases, #case-<id>, #timeline, #featured) MCP, /llms.txt ve menü bağlantılarında kullanılıyor.
- * Aynı gün (tek odak): teknoloji yığını bölümü kalktı; vakalar, deneyim ve yazılar yalnız odakla ilgili olanlar.
+ * 24 Aralık 2026: İK ve işe alım yapanlar için tam öz geçmiş (projeler, teknolojiler, deneyim, sertifikalar) her zaman burada.
  */
 type Props = { params: Promise<{ locale: string }> };
 
@@ -47,9 +47,8 @@ export default async function AboutPage({ params }: Props) {
         </div>
       </section>
       <About />
-      <CaseStudies />
-      {/* 12 Kasım 2026: öz geçmiş kipinde teknoloji yığını yine görünür (lib/site-mode.ts). */}
-      {SELLING_ENABLED ? null : <TechStack />}
+      <CaseStudies items={caseStudies} />
+      <TechStack />
       <Timeline />
       <Featured />
       <ContactFooter />

@@ -1,4 +1,3 @@
-import { SELLING_ENABLED } from "@/lib/site-mode";
 import type { TimelineEntry } from "./types";
 
 /**
@@ -16,29 +15,25 @@ export const experience: TimelineEntry[] = [
       en: "Software & Digital Solutions Manager",
       tr: "Yazılım ve Dijital Çözümler Müdürü",
     },
-    period: { en: "Dec 2025 – Present", tr: "Ara 2025 – Günümüz" },
+    period: { en: "Dec 2025 – Dec 2026", tr: "Ara 2025 – Ara 2026" },
     location: { en: "Istanbul, Turkey · Hybrid", tr: "İstanbul, Türkiye · Hibrit" },
     highlights: [
       {
-        en: "Leading the entire IoT and backend infrastructure for fire safety operations—focused on scalability, reliability, and opening up new markets.",
-        tr: "Yangın güvenliği operasyonlarındaki tüm IoT ve backend altyapısının liderliğini yapıyorum—ölçeklenebilirlik, güvenilirlik ve yeni pazarlara açılım odaklı.",
+        en: "Led the entire IoT and backend infrastructure for fire safety operations—focused on scalability, reliability, and opening up new markets.",
+        tr: "Yangın güvenliği operasyonlarındaki tüm IoT ve backend altyapısının liderliğini yaptım—ölçeklenebilirlik, güvenilirlik ve yeni pazarlara açılım odaklı.",
       },
       {
-        en: "I lead a team of five engineers and own the software roadmap.",
-        tr: "Beş kişilik mühendis ekibini yönetiyor, yazılım yol haritasının sorumluluğunu taşıyorum.",
+        en: "Led a team of five engineers and owned the software roadmap.",
+        tr: "Beş kişilik mühendis ekibini yönettim, yazılım yol haritasının sorumluluğunu taşıdım.",
       },
       {
         en: "Architected an 'Agentic' support system using LangChain and LangGraph for complex chain-of-thought reasoning, looping, and branching, powered by Python vector databases (RAG).",
         tr: "Karmaşık karar verme süreçleri (chain of thought, looping, branching) için LangChain ve LangGraph kullanarak 'Agentic' bir destek sistemi tasarladım; Python tabanlı vektör veritabanlarıyla (RAG) güçlendirdim."
       },
       {
-        en: "Later integrated this autonomous architecture into GCP with Dialogflow CX, Chatwoot, and Meta WhatsApp, improving help desk workload and response times by 30–70% across different projects.",
-        tr: "Bu otonom mimariyi daha sonra GCP üzerinde Dialogflow CX, Chatwoot ve Meta WhatsApp ile entegre ederek farklı projelerde help desk iş yükünü ve yanıt sürelerini %30–70 iyileştirdim."
+        en: "Later integrated this autonomous architecture into GCP with Dialogflow CX, Chatwoot, and Meta WhatsApp, improving help desk processes by 30–60%.",
+        tr: "Bu otonom mimariyi daha sonra GCP üzerinde Dialogflow CX, Chatwoot ve Meta WhatsApp ile entegre ederek help desk süreçlerini %30–60 iyileştirdim."
       },
-      {
-        en: "Future projection: migrating ERP data to BigQuery for AI agent swarms.",
-        tr: "Gelecek vizyonu: ERP verilerini BigQuery'ye taşıyarak AI ajan sürüleri (swarm) kurmak."
-      }
     ],
   },
   {
@@ -277,13 +272,6 @@ export const experience: TimelineEntry[] = [
   },
 ];
 
-/**
- * Sitede gösterilmeyen girişler (11 Kasım 2026, tek odak): yan projeler, startup danışmanlığı ve 2009–2013 erken işler.
- * Profesyonel iş geçmişi kalır. Veriler silinmedi; MCP get_profile ve search dizin onayına kadar aynı.
- */
-const SITE_HIDDEN_EXPERIENCE_IDS = new Set(["independent-bci", "startup-advisory", "kassara", "early-clinical", "early-cyber", "early-ai"]);
-/** 12 Kasım 2026: öz geçmiş kipinde bütün kariyer; yalnız startup danışmanlığı yok (Huntay: "iş kuran" izleniminden çıkalım). */
-const CV_HIDDEN_EXPERIENCE_IDS = new Set(["startup-advisory"]);
-export const siteExperience: TimelineEntry[] = experience.filter(
-  (item) => !(SELLING_ENABLED ? SITE_HIDDEN_EXPERIENCE_IDS : CV_HIDDEN_EXPERIENCE_IDS).has(item.id),
-);
+/** Sitede (/about) tam kariyer; yalnız startup danışmanlığı yok (Huntay, 12 Kasım 2026). */
+const HIDDEN_EXPERIENCE_IDS = new Set(["startup-advisory"]);
+export const siteExperience: TimelineEntry[] = experience.filter((item) => !HIDDEN_EXPERIENCE_IDS.has(item.id));

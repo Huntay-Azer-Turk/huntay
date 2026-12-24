@@ -65,29 +65,28 @@ export const assistantTools: AssistantTool[] = [
     name: "get_profile",
     access: "read",
     description: {
-      en: "Returns Huntay AzerTürk's professional background, current role and contact links.",
-      tr: "Huntay AzerTürk'ün profesyonel geçmişini, güncel rolünü ve iletişim linklerini döndürür.",
+      en: "Returns Huntay AzerTürk's professional background, recent role and contact links.",
+      tr: "Huntay AzerTürk'ün profesyonel geçmişini, son görevini ve iletişim linklerini döndürür.",
     },
   },
 ];
 
-/** 11 Kasım 2026: örnekler yapay zekâ dönüşümüne göre (MVP ve bulut maliyeti örnekleri gizli hizmetlere gidiyordu). */
 export const examplePrompts: Localized[] = [
   {
     en: "Book a 30-minute intro call with Huntay AzerTürk next Tuesday afternoon.",
     tr: "Huntay AzerTürk ile gelecek salı öğleden sonra 30 dakikalık bir tanışma görüşmesi ayarla.",
   },
   {
-    en: "Our dealers keep calling the head office with the same fault questions. Which of Huntay AzerTürk's services fits?",
-    tr: "Bayilerimiz aynı arıza sorularıyla sürekli merkezi arıyor. Huntay AzerTürk'ün hangi hizmeti uygun?",
+    en: "Our team types order data in by hand every day. Which of Huntay AzerTürk's services fits?",
+    tr: "Ekibimiz her gün sipariş verilerini elle giriyor. Huntay AzerTürk'ün hangi hizmeti uygun?",
   },
   {
     en: "Show Huntay AzerTürk's case studies about AI support assistants.",
     tr: "Huntay AzerTürk'ün yapay zekâ destek asistanlarıyla ilgili vaka çalışmalarını göster.",
   },
   {
-    en: "What does Huntay AzerTürk's AI agents service include, and how is pricing handled?",
-    tr: "Huntay AzerTürk'ün yapay zeka ajanları hizmeti neleri kapsıyor, fiyatlandırma nasıl yapılıyor?",
+    en: "What does Huntay AzerTürk's software architecture service include, and how is pricing handled?",
+    tr: "Huntay AzerTürk'ün yazılım mimarisi hizmeti neleri kapsıyor, fiyatlandırma nasıl yapılıyor?",
   },
 ];
 

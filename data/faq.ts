@@ -4,8 +4,7 @@ import type { FaqItem } from "./types";
  * SSS — hem sayfada görünür bölüm (components/sections/faq.tsx) hem de FAQPage JSON-LD
  * ve /llms.txt bu tek kaynaktan beslenir. Cevaplar yalnızca sitede zaten yer alan bilgilere dayanır.
  * AEO: ilk cümle soruyu doğrudan cevaplar ve ismi içerir; AI asistanları bu blokları alıntılar.
- * 11 Kasım 2026: cevaplar "Üreticiler için Yapay Zekâ Danışmanı" konumuna göre yeniden yazıldı; fractional CTO sorusu
- * "nasıl başlıyor" oldu, araştırma sorusu /about sayfasındaki "Yazı ve araştırma" bloğunda kaldı.
+ * 24 Aralık 2026: cevaplar yapay zekâ dönüşümü ve yazılım mimarisi odağına göre yazıldı.
  */
 export const faq: FaqItem[] = [
   {
@@ -15,8 +14,8 @@ export const faq: FaqItem[] = [
       tr: "Huntay AzerTürk kimdir?",
     },
     answer: {
-      en: "Huntay AzerTürk is an Istanbul-based AI consultant for manufacturers and distributors with dealer and service networks. With over 14 years in systems architecture, he uses AI to answer the repetitive fault and documentation questions that take up headquarters teams' time, without replacing the company's existing software.",
-      tr: "Huntay AzerTürk, bayi ve servis ağı olan üretici ve distribütörler için İstanbul merkezli bir yapay zekâ danışmanıdır. 14 yılı aşkın sistem mimarisi deneyimiyle, merkez ekiplerin vaktini alan tekrarlı arıza ve doküman sorularını şirketin mevcut yazılımını değiştirmeden yapay zekâyla yanıtlar.",
+      en: "Huntay AzerTürk is an Istanbul-based software architect who helps companies with AI transformation. With over 14 years of experience in software, he speeds up slow and manual processes with AI, cloud and infrastructure changes, without replacing the company's existing software.",
+      tr: "Huntay AzerTürk, firmaların yapay zekâ dönüşümünde çalışan İstanbul merkezli bir yazılım mimarıdır. 14 yılı aşkın yazılım deneyimiyle yavaş ve elle yürüyen süreçleri, firmanın mevcut yazılımını değiştirmeden yapay zekâ, bulut ve altyapı değişiklikleriyle hızlandırır.",
     },
   },
   {
@@ -26,8 +25,8 @@ export const faq: FaqItem[] = [
       tr: "Huntay AzerTürk hangi alanlarda uzman?",
     },
     answer: {
-      en: "Technical service and help desk AI assistants for manufacturers that answer from a company's own manuals, service bulletins and past tickets (RAG, LangChain and LangGraph). He connects these assistants to ERP and service software without replacing them, drawing on 14+ years in software architecture.",
-      tr: "Üreticiler için, şirketin kendi kılavuzları, teknik bültenleri ve geçmiş talepleriyle cevap veren teknik servis ve help desk yapay zekâ asistanları (RAG, LangChain ve LangGraph). 14 yılı aşkın yazılım mimarisi deneyimiyle bu asistanları ERP ve servis yazılımlarını değiştirmeden onlara bağlar.",
+      en: "Two areas: AI transformation (customer service, quotes and sales, invoices, reporting, document search) and software architecture (architecture and cloud cost reviews, renewing legacy systems). He is also an information security specialist (OSCP, CEH).",
+      tr: "İki alanda: yapay zekâ dönüşümü (müşteri hizmetleri, teklif ve satış, fatura, raporlama, doküman arama) ve yazılım mimarisi (mimari ve bulut maliyeti incelemesi, eski sistemleri yenileme). Aynı zamanda bilgi güvenliği uzmanıdır (OSCP, CEH).",
     },
   },
   {
@@ -37,8 +36,8 @@ export const faq: FaqItem[] = [
       tr: "Huntay AzerTürk hangi sonuçları elde etti?",
     },
     answer: {
-      en: "At different manufacturers, the help desk systems he set up improved help desk workload and response times by 30–70%, customer satisfaction by 15–40%, and the companies' costs and sales by 10–30%.",
-      tr: "Farklı üretici firmalarda kurduğu help desk sistemleriyle iş yükü ve yanıt süreleri %30–70, müşteri memnuniyeti %15–40, firmaların maliyet ve satışları %10–30 iyileşti.",
+      en: "In similar companies, processes improved by 30–60% with AI, cloud and infrastructure changes. The result depends on the process, so every pilot is measured before and after.",
+      tr: "Benzer firmalarda süreçler yapay zekâ, bulut ve altyapı değişiklikleriyle %30–60 iyileşti. Sonuç sürece göre değişir; bu yüzden her pilot önce ve sonra ölçülür.",
     },
   },
   {
@@ -48,8 +47,8 @@ export const faq: FaqItem[] = [
       tr: "Huntay AzerTürk hangi hizmetleri sunuyor?",
     },
     answer: {
-      en: "A technical service and help desk AI assistant for manufacturers and distributors with dealer and service networks. It answers dealers', technicians' and users' repetitive fault and documentation questions from your own manuals, without replacing your software. The path: a fixed-price opportunity scan, a 3-week pilot live on one channel, then a production rollout.",
-      tr: "Bayi ve servis ağı olan üretici ve distribütörler için yapay zekâ teknik servis ve help desk asistanı. Bayilerin, teknisyenlerin ve kullanıcıların tekrarlı arıza ve doküman sorularını, yazılımınızı değiştirmeden kendi kılavuzlarınızla yanıtlar. Yol: sabit fiyatlı fırsat taraması, tek kanalda 3 haftalık pilot, ardından canlı kurulum.",
+      en: "AI transformation: an opportunity scan, a 3-week pilot in one process and a production rollout. Software architecture: an architecture and cloud cost review, a legacy renewal plan and a part-time software architect. He also offers an AI Sales Development Agent that finds potential customers for sales teams.",
+      tr: "Yapay zekâ dönüşümü: fırsat taraması, tek süreçte 3 haftalık pilot ve canlı kurulum. Yazılım mimarisi: mimari ve bulut maliyeti incelemesi, eski sistemi yenileme planı ve yarı zamanlı yazılım mimarı. Ayrıca satış ekipleri için müşteri bulan bir yapay zekâ asistanı sunar.",
     },
   },
   {
@@ -59,8 +58,8 @@ export const faq: FaqItem[] = [
       tr: "Huntay AzerTürk ile çalışma nasıl başlıyor?",
     },
     answer: {
-      en: "With a 30-minute assessment call. If there is a fit, the usual path is a fixed-price AI opportunity scan (5 business days), then a technical service and help desk assistant pilot live on one channel in 3 weeks, and a production rollout once it works. Prices are listed on the packages page; the scan comes with a refund guarantee.",
-      tr: "30 dakikalık bir ön değerlendirme görüşmesiyle. Uygunsa olağan yol sabit fiyatlı yapay zekâ fırsat taraması (5 iş günü), ardından 3 haftada tek kanalda canlıya alınan teknik servis ve help desk asistanı pilotu ve işe yarayınca canlı kurulumdur. Fiyatlar paketler sayfasında yazar; taramada ücret iadesi garantisi vardır.",
+      en: "With a 30-minute intro call. If there is a fit, the usual first step is the AI opportunity scan (5 business days) or the architecture review. Prices are on the packages page, and you get a written proposal before any work starts.",
+      tr: "30 dakikalık bir tanışma görüşmesiyle. Uygunsa olağan ilk adım yapay zekâ fırsat taraması (5 iş günü) ya da mimari incelemesidir. Fiyatlar paketler sayfasında yazar; iş başlamadan önce yazılı teklif alırsınız.",
     },
   },
   {

@@ -1,18 +1,14 @@
-import { siteCaseStudies } from "@/data/caseStudies";
+import type { CaseStudy } from "@/data/types";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 
-/**
- * Vaka çalışmaları. 11 Kasım 2026 (tek odak): sitede yalnız teknik servis ve help desk asistanını kanıtlayan vaka
- * (data/caseStudies.ts → SITE_CASE_IDS). Kimlikler (#case-<id>) MCP ve /llms.txt bağlantılarında kullanılıyor; değiştirme.
- */
-type Props = { showAllLink?: boolean };
+/** Vaka çalışmaları. Kimlikler (#case-<id>) MCP ve /llms.txt bağlantılarında kullanılıyor. */
+type Props = { items: CaseStudy[]; showAllLink?: boolean };
 
-export async function CaseStudies({ showAllLink = false }: Props = {}) {
+export async function CaseStudies({ items, showAllLink = false }: Props) {
   const locale = (await getLocale()) as "en" | "tr";
   const t = await getTranslations("Cases");
-  const items = siteCaseStudies;
 
   return (
     <section id="cases" className="border-b border-border py-20 sm:py-28">

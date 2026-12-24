@@ -4,8 +4,9 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 const base = (process.argv[2] ?? "http://localhost:3000").replace(/\/$/, "");
-const servicesSource = await readFile(new URL("../data/services.ts", import.meta.url), "utf8");
-const slugs = [...servicesSource.matchAll(/^\s{4}slug: "([^"]+)"/gm)].map((m) => m[1]);
+const serviceFiles = ["services.ts", "service-ai-transformation.ts", "service-software-architecture.ts"];
+const sources = await Promise.all(serviceFiles.map((file) => readFile(new URL(`../data/${file}`, import.meta.url), "utf8")));
+const slugs = sources.flatMap((source) => [...source.matchAll(/^\s{2,4}slug: "([^"]+)"/gm)].map((m) => m[1]));
 const keys = ["home", "services", "book", ...slugs.map((s) => `service-${s}`)];
 
 for (const lang of ["en", "tr"]) {

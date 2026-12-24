@@ -1,12 +1,13 @@
 import { JsonLd } from "@/components/seo/json-ld";
 import { Breadcrumbs } from "@/components/services/breadcrumbs";
 import { CtaBlock } from "@/components/services/cta-block";
-import { getService } from "@/data/services";
-import { Link } from "@/i18n/navigation";
-import { formatPrice, getPackages, type PackageView } from "@/lib/packages";
+import { PackageCard } from "@/components/packages/package-card";
+import { PackageGroupSection } from "@/components/packages/package-group-section";
+import { packageGroups } from "@/data/packages/current";
+import { getPackages, type PackageView } from "@/lib/packages";
 import { buildMetadata, buildPackagesGraph, type AppLocale } from "@/lib/seo";
-import { buttonPrimary, buttonSecondary, containerClass, sectionClass } from "@/lib/ui";
-import { Check, Clock, Gift, ShieldCheck } from "lucide-react";
+import { containerClass, sectionClass } from "@/lib/ui";
+import { ShieldCheck } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { connection } from "next/server";
@@ -16,15 +17,6 @@ import { connection } from "next/server";
  * /admin panelinden yapılan değişiklik derleme gerekmeden hemen görünür.
  */
 type Props = { params: Promise<{ locale: string }> };
-
-/**
- * Vitrin (11 Kasım 2026, odak tamamen yapay zekâ dönüşümü): öne çıkan teklif teknik servis ve help desk asistanı —
- * fırsat taraması → pilot → canlı kurulum. Aynı gün (Huntay: "paketlerde sadece teknik servis kalsın"): diğer birimlerin
- * tasarım paketleri D1'de pasif ve sitede anılmıyor (tek odak). Bulut, güvenlik ve CTO paketleri de pasif; "rest" grubu
- * yalnız yeni eklenen aktif bir paket olursa görünür.
- * Paket kimliği D1'de yoksa veya paket pasifse grubundan düşer, sayfa yine çalışır.
- */
-const SHOWCASE_IDS = ["ai-opportunity-scan", "ai-agent-pilot", "ai-production-rollout"] as const;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -46,74 +38,13 @@ export default async function PackagesPage({ params }: Props) {
   const tb = await getTranslations({ locale, namespace: "Breadcrumbs" });
   const packages = await getPackages(locale);
   const byId = new Map(packages.map((pkg) => [pkg.id, pkg]));
-  const showcase = SHOWCASE_IDS.map((id) => byId.get(id)).filter((pkg): pkg is PackageView => Boolean(pkg));
-  const shown = new Set<string>(showcase.map((pkg) => pkg.id));
-  const rest = packages.filter((pkg) => !shown.has(pkg.id));
-
-  const renderCard = (pkg: PackageView, inShowcase: boolean) => {
-    const service = pkg.serviceSlug ? getService(pkg.serviceSlug) : undefined;
-    const highlighted = inShowcase || pkg.featured;
-    const badge = inShowcase ? t(`pillar_${pkg.id}`) : pkg.featured ? t("featured") : null;
-    return (
-      <li
-        key={pkg.id}
-        id={pkg.id}
-        className={`relative flex scroll-mt-24 flex-col rounded-2xl border bg-card p-6 ${
-          highlighted ? "border-accent shadow-lg shadow-accent/10" : "border-border"
-        }`}
-      >
-        {badge ? (
-          <span className="absolute -top-3 left-6 rounded-full bg-accent px-3 py-1 text-xs font-medium text-[var(--color-on-accent)]">
-            {badge}
-          </span>
-        ) : null}
-        <h3 className="text-lg font-semibold text-foreground">{pkg.name}</h3>
-        {pkg.duration ? (
-          <p className="mt-2 inline-flex items-center gap-1.5 text-xs text-muted-foreground">
-            <Clock className="h-3.5 w-3.5" aria-hidden />
-            {pkg.duration}
-          </p>
-        ) : null}
-        {pkg.priceFrom ? (
-          <p className="mt-5 text-xs uppercase tracking-wide text-muted-foreground">{t("from")}</p>
-        ) : null}
-        <p className={`${pkg.priceFrom ? "mt-1" : "mt-5"} text-foreground`}>
-          <span className="text-3xl font-semibold tracking-tight">{formatPrice(pkg, locale)}</span>
-          {pkg.unit ? <span className="text-sm text-muted-foreground">{pkg.unit}</span> : null}
-        </p>
-        <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{pkg.summary}</p>
-        {pkg.includes.length ? (
-          <ul className="mt-5 space-y-2">
-            {pkg.includes.map((item) => (
-              <li key={item} className="flex gap-2.5 text-sm text-foreground">
-                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-        ) : null}
-        {pkg.perk ? (
-          <p className="mt-5 flex gap-2.5 rounded-xl border border-accent/30 bg-accent/5 px-3 py-2.5 text-sm text-foreground">
-            <Gift className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
-            <span>{pkg.perk}</span>
-          </p>
-        ) : null}
-        <div className="mt-auto flex flex-wrap items-center gap-3 pt-6">
-          <Link
-            href={{ pathname: "/book", query: { package: pkg.name } }}
-            className={highlighted ? buttonPrimary : buttonSecondary}
-          >
-            {t("choose")}
-          </Link>
-          {service ? (
-            <Link href={`/services/${service.slug}`} className="text-sm text-accent hover:underline">
-              {t("aboutService")}
-            </Link>
-          ) : null}
-        </div>
-      </li>
-    );
-  };
+  const groups = packageGroups.map((group) => ({
+    group,
+    packages: group.packageIds.map((id) => byId.get(id)).filter((pkg): pkg is PackageView => Boolean(pkg)),
+  }));
+  // /admin'den eklenen ve hiçbir gruba girmeyen paketler sona gelir.
+  const grouped = new Set(packageGroups.flatMap((group) => group.packageIds));
+  const rest = packages.filter((pkg) => !grouped.has(pkg.id));
 
   return (
     <>
@@ -153,30 +84,26 @@ export default async function PackagesPage({ params }: Props) {
                 </div>
               </div>
 
-              {showcase.length ? (
-                <div className="mt-12">
-                  <h2 className="text-2xl font-semibold tracking-tight text-foreground">{t("showcaseTitle")}</h2>
-                  <p className="mt-2 text-muted-foreground">{t("showcaseSubtitle")}</p>
-                  <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                    {showcase.map((pkg) => renderCard(pkg, true))}
-                  </ul>
-                </div>
-              ) : null}
-
+              <div className="mt-16 space-y-24">
+                {groups.map((item) => (
+                  <PackageGroupSection key={item.group.id} group={item.group} packages={item.packages} locale={locale} />
+                ))}
+              </div>
 
               {rest.length ? (
-                <div className="mt-16">
+                <div className="mt-24">
                   <h2 className="text-2xl font-semibold tracking-tight text-foreground">{t("moreTitle")}</h2>
-                  <p className="mt-2 text-muted-foreground">{t("moreSubtitle")}</p>
                   <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                    {rest.map((pkg) => renderCard(pkg, false))}
+                    {rest.map((pkg) => (
+                      <PackageCard key={pkg.id} pkg={pkg} locale={locale} />
+                    ))}
                   </ul>
                 </div>
               ) : null}
             </>
           )}
 
-          <div className="mt-10 grid gap-4 text-sm text-muted-foreground md:grid-cols-3">
+          <div className="mt-16 grid gap-4 text-sm text-muted-foreground md:grid-cols-3">
             <p className="rounded-2xl border border-border p-5">{t("noteCapacity")}</p>
             <p className="rounded-2xl border border-border p-5">{t("noteCustom")}</p>
             <p className="rounded-2xl border border-border p-5">{t("noteTerms")}</p>

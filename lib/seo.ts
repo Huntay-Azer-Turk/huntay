@@ -1,7 +1,6 @@
 import type { PackageView } from "@/lib/packages";
 import type { Metadata } from "next";
 import { credentials, education } from "@/data/education";
-import { experience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { visibleServices } from "@/data/catalog";
 import { servicesFaq } from "@/data/services";
@@ -238,14 +237,9 @@ function reserveAction(locale: AppLocale) {
  * "Huntay AzerTürk ne iş yapıyor / hangi hizmetleri veriyor" sorusuna doğrudan cevap.
  */
 export function buildSiteGraph(locale: AppLocale, personDescription: string) {
-  const currentRole = experience[0];
-  // 11 Kasım 2026 (tek odak): yalnız yapay zekâ grubu; bulut, güvenlik ve mimari başlıkları "her şeyi yapan" izlenimi veriyordu.
-  // 12 Kasım 2026 (öz geçmiş kipi): bir yazılım mimarının bütün yığını.
   const knowsAbout = Array.from(
     new Set(
-      techStack
-        .filter((group) => !SELLING_ENABLED || group.id === "ai")
-        .flatMap((group) => group.items.map((item) => cleanSkill(item.en))),
+      techStack.flatMap((group) => group.items.map((item) => cleanSkill(item.en))),
     ),
   );
 
@@ -260,8 +254,7 @@ export function buildSiteGraph(locale: AppLocale, personDescription: string) {
       url: localeUrl("en"),
       image: absoluteUrl(profileImagePath),
       description: personDescription,
-      jobTitle: SELLING_ENABLED ? currentRole.role[locale] : locale === "tr" ? "Yazılım Mimarı" : "Software Architect",
-      worksFor: { "@type": "Organization", name: currentRole.org[locale] },
+      jobTitle: locale === "tr" ? "Yazılım Mimarı" : "Software Architect",
       address: {
         "@type": "PostalAddress",
         addressLocality: siteConfig.locality,
@@ -311,14 +304,14 @@ function professionalService(locale: AppLocale) {
     "@id": businessId,
     name:
       locale === "tr"
-        ? `${siteConfig.name} — Üreticiler için Yapay Zekâ Danışmanlığı`
-        : `${siteConfig.name} — AI Consulting for Manufacturers`,
+        ? `${siteConfig.name} — Yapay Zekâ Dönüşümü ve Yazılım Mimarisi`
+        : `${siteConfig.name} — AI Transformation & Software Architecture`,
     url: localeUrl(locale, "/services"),
     image: absoluteUrl(profileImagePath),
     description:
       locale === "tr"
-        ? "Bayi ve servis ağı olan üreticiler için yapay zekâ teknik servis ve help desk asistanı: tekrarlı arıza ve doküman sorularını kendi kılavuzlarınızla, yazılımınızı değiştirmeden yanıtlar. Sabit fiyatlı tarama ve pilotla başlar."
-        : "AI technical service and help desk assistant for manufacturers with dealer and service networks: answers repetitive fault and documentation questions from your own manuals, without replacing your software. Starts with a fixed-price scan and pilot.",
+        ? "Firmalar için yapay zekâ dönüşümü ve yazılım mimarisi: yavaş ve elle yürüyen süreçleri yapay zekâ ile hızlandırma, mimari ve bulut maliyeti incelemesi, eski sistemleri yenileme ve yarı zamanlı yazılım mimarı."
+        : "AI transformation and software architecture for companies: speeding up slow, manual processes with AI, architecture and cloud cost reviews, legacy renewal and a part-time software architect.",
     founder: { "@id": personId },
     address: {
       "@type": "PostalAddress",
@@ -497,7 +490,9 @@ export function buildPackagesGraph(
         name: pkg.name,
         description: pkg.summary,
         seller: { "@id": personId },
-        ...(pkg.priceFrom
+        ...(pkg.onRequest
+          ? {}
+          : pkg.priceFrom
           ? {
               priceSpecification: {
                 "@type": "PriceSpecification",

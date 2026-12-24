@@ -9,8 +9,8 @@ import {
   philosophy,
   strategicPartner,
 } from "@/data/profile";
-import { resolveServiceSlug } from "@/data/catalog";
-import { processSteps, services, servicesFaq } from "@/data/services";
+import { resolveMcpService, visibleServices } from "@/data/catalog";
+import { processSteps, servicesFaq } from "@/data/services";
 import type { ServiceItem } from "@/data/types";
 import { localeUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -116,7 +116,7 @@ export function buildDocs(lang: Lang): ContentDoc[] {
       ].join("\n\n"),
       url: home,
     },
-    ...services.map((service) => ({
+    ...visibleServices.map((service) => ({
       id: `service:${service.slug}`,
       type: "service" as const,
       title: service.title[lang],
@@ -272,10 +272,9 @@ function snippetFor(text: string, tokens: string[]): string {
 export function getDoc(id: string): ContentDoc | undefined {
   const [rawId, suffix] = id.split("@");
   const lang: Lang = suffix === "tr" ? "tr" : "en";
-  // Kaldırılan hizmetlerin eski kimlikleri (ör. "service:digital-transformation") yerini alan hizmete gider.
-  const baseId = rawId.startsWith("service:")
-    ? `service:${resolveServiceSlug(rawId.slice("service:".length)) ?? rawId.slice("service:".length)}`
-    : rawId;
+  // Kaldırılan ve gizlenen hizmetlerin eski kimlikleri (ör. "service:cloud-devops") yerini alan hizmete gider.
+  const slug = rawId.startsWith("service:") ? rawId.slice("service:".length) : undefined;
+  const baseId = slug ? `service:${resolveMcpService(slug)?.slug ?? slug}` : rawId;
   return buildDocs(lang).find((doc) => doc.id === baseId);
 }
 
@@ -297,7 +296,7 @@ export function matchServices(need: string, lang: Lang): ServiceMatch[] {
   const tokens = tokenize(need);
   if (tokens.length === 0) return [];
   const matches: ServiceMatch[] = [];
-  for (const service of services) {
+  for (const service of visibleServices) {
     const lines = [
       service.title[lang],
       service.tagline[lang],
