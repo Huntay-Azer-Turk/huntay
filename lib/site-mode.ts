@@ -9,7 +9,7 @@
 export const SELLING_ENABLED: boolean = true;
 
 /** Satış kipinde görünen, öz geçmiş kipinde gizlenen sayfa yolları (yerelleştirilmemiş, alt yollar dahil). */
-export const SALES_PATHS = ["/services", "/packages", "/book", "/assessment", "/assistant"] as const;
+export const SALES_PATHS = ["/services", "/packages", "/book", "/assessment", "/assistant", "/guides"] as const;
 
 export function isSalesPath(path: string): boolean {
   return SALES_PATHS.some((prefix) => path === prefix || path.startsWith(`${prefix}/`));

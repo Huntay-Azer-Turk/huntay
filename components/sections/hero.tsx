@@ -22,19 +22,7 @@ export async function Hero() {
         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/50 md:via-background/70 md:to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/40" />
       </div>
-      <div className="relative mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32">
-        <div className="relative z-10 mb-8">
-          <Image
-            src="/cv/me.jpg"
-            alt="Huntay AzerTürk"
-            width={640}
-            height={640}
-            quality={92}
-            sizes="220px"
-            className="h-36 w-36 origin-center rounded-full border-2 border-border object-cover shadow-sm transition duration-300 ease-out hover:z-20 hover:scale-125 hover:shadow-xl sm:h-44 sm:w-44 sm:hover:scale-150"
-            priority
-          />
-        </div>
+      <div className="relative mx-auto max-w-6xl px-4 pb-20 pt-12 sm:px-6 sm:py-32">
         <p className="mb-4 inline-flex max-w-3xl flex-wrap items-center rounded-full border border-border bg-card px-3 py-1 font-mono text-[11px] uppercase leading-relaxed tracking-widest text-muted-foreground sm:text-xs">
           {t("eyebrow")}
         </p>
@@ -49,21 +37,31 @@ export async function Hero() {
         {SELLING_ENABLED ? (
           <>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">{t("lead")}</p>
-            <p className="mt-6 max-w-2xl border-l-2 border-accent pl-4 text-base font-medium text-foreground sm:text-lg">{t("proof")}</p>
+            <Proof text={t("proof")} className="hidden sm:block" />
           </>
         ) : (
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">{heroLead[locale]}</p>
         )}
         {/* Tek düğme görüşme, paketler yalnız bağlantı; öz geçmiş kipinde (lib/site-mode.ts) LinkedIn ve iletişim. */}
-        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+        <div className="mt-6 flex flex-col items-start gap-1 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
           {SELLING_ENABLED ? (
             <SalesActions ctaBook={t("ctaBook")} ctaPackages={t("ctaPackages")} />
           ) : (
             <CvActions linkedin={t("ctaLinkedin")} contact={t("ctaContact")} />
           )}
         </div>
+        {/* Telefonda düğme kaydırmadan görünsün diye kanıt satırı düğmenin altında. */}
+        {SELLING_ENABLED ? <Proof text={t("proof")} className="sm:hidden" /> : null}
       </div>
     </section>
+  );
+}
+
+function Proof({ text, className }: { text: string; className: string }) {
+  return (
+    <p className={`mt-6 max-w-2xl border-l-2 border-accent pl-4 text-base font-medium text-foreground sm:text-lg ${className}`}>
+      {text}
+    </p>
   );
 }
 

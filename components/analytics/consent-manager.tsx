@@ -262,11 +262,11 @@ export function ConsentManager() {
       aria-labelledby="consent-title"
       className="fixed inset-x-3 bottom-3 z-50 sm:inset-x-auto sm:right-4 sm:bottom-4 sm:max-w-md"
     >
-      <div className="rounded-2xl border border-border bg-card p-5 text-sm text-foreground shadow-2xl">
-        <h2 id="consent-title" className="text-base font-semibold">
+      <div className="rounded-2xl border border-border bg-card p-4 text-xs text-foreground shadow-2xl sm:p-5 sm:text-sm">
+        <h2 id="consent-title" className="text-sm font-semibold sm:text-base">
           {t("title")}
         </h2>
-        <p className="mt-2 text-muted-foreground">
+        <p className="mt-1 text-muted-foreground sm:mt-2">
           {t("body")}{" "}
           <Link href="/privacy#cookies" className="text-accent underline-offset-2 hover:underline">
             {t("policy")}
@@ -313,7 +313,7 @@ export function ConsentManager() {
           </ul>
         ) : null}
 
-        <div className="mt-4 grid grid-cols-2 gap-2">
+        <div className="mt-3 grid grid-cols-2 gap-2 sm:mt-4">
           <button
             type="button"
             className={`${buttonSecondary} px-3 py-2`}

@@ -3,6 +3,7 @@ import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { siteFeatured } from "@/data/featured";
 import { assessments } from "@/data/assessments";
+import { guides } from "@/data/guides";
 import { isHiddenService, primaryServices } from "@/data/catalog";
 import { services } from "@/data/services";
 import { calBookingPageUrl, isCalConfigured } from "@/lib/cal";
@@ -103,6 +104,12 @@ function salesLines(): string[] {
     "",
     `- [Packages & pricing](${localeUrl("en", "/packages")}): AI opportunity scan, first process pilot, production rollout, architecture review, part-time software architect and an AI Sales Development Agent`,
     "",
+    "## Guides",
+    "",
+    ...guides.map(
+      (item) => `- [${item.title.en}](${localeUrl("en", `/guides/${item.slug}`)}): ${item.metaDescription.en}`,
+    ),
+    "",
     "## Free self-assessments (3 minutes, no sign-up)",
     "",
     ...assessments
@@ -118,7 +125,7 @@ function salesLines(): string[] {
     `- Documentation, setup and example prompts: ${localeUrl("en", "/assistant")}`,
     "- Tools: get_availability (live open times), book_intro_call (30-minute Google Meet call), list_services (optionally ranked by need), get_service, get_profile, search, fetch",
     `- Server card: ${siteConfig.baseUrl}/.well-known/mcp/server-card.json`,
-    ...(isCalConfigured() ? [`- Booking calendar: ${calBookingPageUrl()}`] : []),
+    ...(isCalConfigured() ? [`- Booking calendar: ${calBookingPageUrl("en")}`] : []),
     "",
     "## Experience",
     "",
@@ -150,7 +157,6 @@ function salesLines(): string[] {
     `- [LinkedIn](${siteConfig.linkedin})`,
     `- [Medium](${siteConfig.medium})`,
     `- [GitHub](${siteConfig.github})`,
-    `- [Instagram](${siteConfig.instagram})`,
     ...(siteConfig.whatsappUrl ? [`- [WhatsApp](${siteConfig.whatsappUrl})`] : []),
     "",
   ];

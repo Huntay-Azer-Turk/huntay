@@ -11,6 +11,7 @@ export async function SiteFooter() {
   const links = [
     { href: "/services", label: t("services") },
     { href: "/packages", label: t("packages") },
+    { href: "/guides", label: t("guides") },
     { href: "/about", label: t("about") },
     { href: "/book", label: t("book") },
     { href: "/assistant", label: t("assistant") },
@@ -30,11 +31,6 @@ export async function SiteFooter() {
                 </Link>
               </li>
             ))}
-            <li>
-              <a href={siteConfig.youtube} target="_blank" rel="noopener noreferrer" className={linkClass}>
-                YouTube
-              </a>
-            </li>
             <li>
               <ConsentSettingsButton label={t("cookies")} className={linkClass} />
             </li>

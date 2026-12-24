@@ -1,7 +1,7 @@
 import { JsonLd } from "@/components/seo/json-ld";
 import { Booking } from "@/components/services/booking";
 import { Breadcrumbs } from "@/components/services/breadcrumbs";
-import { InstagramIcon, LinkedinIcon } from "@/components/icons";
+import { LinkedinIcon } from "@/components/icons";
 import { Link } from "@/i18n/navigation";
 import { buildBookGraph, buildMetadata, type AppLocale } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -103,10 +103,6 @@ export default async function BookPage({ params }: Props) {
                 <a href={siteConfig.linkedin} target="_blank" rel="noopener noreferrer" className={contactLink}>
                   <LinkedinIcon className="h-4 w-4 text-accent" aria-hidden />
                   {tc("linkedin")}
-                </a>
-                <a href={siteConfig.instagram} target="_blank" rel="noopener noreferrer" className={contactLink}>
-                  <InstagramIcon className="h-4 w-4 text-accent" aria-hidden />
-                  {tc("instagram")}
                 </a>
               </div>
             </div>

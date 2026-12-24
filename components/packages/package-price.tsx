@@ -11,7 +11,7 @@ export async function PackagePrice({ pkg, locale }: { pkg: PackageView; locale: 
   return (
     <p className="text-foreground">
       {pkg.priceFrom ? (
-        <span className="mb-1 block text-xs uppercase tracking-wide text-muted-foreground">{t("from")}</span>
+        <span className="mb-2 block text-xs uppercase tracking-wide text-muted-foreground">{t("from")} </span>
       ) : null}
       <span className="text-3xl font-semibold tracking-tight">{formatPrice(pkg, locale)}</span>
       {pkg.unit ? <span className="text-sm text-muted-foreground">{pkg.unit}</span> : null}

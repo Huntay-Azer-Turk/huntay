@@ -2,6 +2,7 @@ import { siteCaseStudies } from "@/data/caseStudies";
 import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { featured } from "@/data/featured";
+import { guides } from "@/data/guides";
 import {
   aboutAiProject,
   heroLead,
@@ -11,6 +12,7 @@ import {
 import { resolveMcpService, visibleServices } from "@/data/catalog";
 import { processSteps, servicesFaq } from "@/data/services";
 import type { ServiceItem } from "@/data/types";
+import { guideText } from "@/lib/guides";
 import { localeUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
@@ -148,6 +150,13 @@ export function buildDocs(lang: Lang): ContentDoc[] {
         ...(item.highlights ?? []).map((highlight) => `- ${highlight[lang]}`),
       ].join("\n"),
       url: `${localeUrl(lang, "/about")}#timeline`,
+    })),
+    ...guides.map((guide) => ({
+      id: `guide:${guide.slug}`,
+      type: "article" as const,
+      title: guide.title[lang],
+      text: guideText(guide, lang, ""),
+      url: localeUrl(lang, `/guides/${guide.slug}`),
     })),
     ...featured.map((item) => ({
       id: `article:${item.id}`,

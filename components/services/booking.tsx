@@ -3,7 +3,7 @@ import { calBookingPageUrl, calLink, isCalConfigured } from "@/lib/cal";
 import { siteConfig } from "@/lib/site";
 import { buttonPrimary, buttonSecondary } from "@/lib/ui";
 import { CalendarClock, Mail, MessageCircle } from "lucide-react";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 
 /**
  * Randevu alanı (/book). lib/site.ts:
@@ -13,16 +13,17 @@ import { getTranslations } from "next-intl/server";
  * - hiçbiri yoksa WhatsApp / e-posta ile hazır mesajlı randevu talebi gösterilir
  */
 export async function Booking() {
+  const locale = (await getLocale()) as "en" | "tr";
   const t = await getTranslations("BookPage");
   const { bookingEmbedUrl, bookingUrl, whatsappUrl, contactEmail } = siteConfig;
 
   if (isCalConfigured()) {
     return (
       <div className="overflow-hidden rounded-2xl border border-border bg-card">
-        <CalEmbed calLink={calLink()} />
+        <CalEmbed calLink={calLink(locale)} timeZone={locale === "tr" ? siteConfig.timeZone : undefined} />
         <div className="border-t border-border p-4 text-center">
           <a
-            href={calBookingPageUrl()}
+            href={calBookingPageUrl(locale)}
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm font-medium text-accent hover:underline"

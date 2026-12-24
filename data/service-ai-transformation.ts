@@ -10,8 +10,8 @@ export const aiTransformation: ServiceItem = {
   icon: "bot",
   title: { en: "AI Transformation", tr: "Yapay Zekâ Dönüşümü" },
   metaTitle: {
-    en: "AI Transformation for Companies",
-    tr: "Firmalar için Yapay Zekâ Dönüşümü",
+    en: "AI Transformation Consulting",
+    tr: "Yapay Zekâ Dönüşümü Danışmanlığı",
   },
   tagline: {
     en: "We speed up the work that slows your company down with AI, one process at a time.",
@@ -22,8 +22,8 @@ export const aiTransformation: ServiceItem = {
     tr: "Elle girilen veriler, geç yanıtlanan müşteriler, günlerce süren teklifler ve raporlar: size en çok kaybettiren tek bir süreçle başlıyoruz. Bugünkü durumu ölçüyor, küçük bir yapay zekâ çözümünü canlıya alıyor, sonucu yeniden ölçüyoruz. İşe yararsa diğer ekiplere yayıyoruz. Mevcut yazılımınız kalır, yapay zekâ onun yanında çalışır.",
   },
   metaDescription: {
-    en: "AI transformation for companies: find the process that costs the most, run a 3-week pilot, measure and roll out. Customer service, quotes, invoices, reporting.",
-    tr: "Firmalar için yapay zekâ dönüşümü: en çok kaybettiren süreci bulma, 3 haftalık pilot, ölçüm ve canlı kurulum. Müşteri hizmetleri, teklif, fatura, raporlama.",
+    en: "AI transformation consulting for companies: find the process that costs the most, run a 3-week pilot, measure and roll out. Customer service, quotes, invoices, reporting.",
+    tr: "Firmalar için yapay zekâ dönüşümü danışmanlığı: en çok kaybettiren süreci bulma, 3 haftalık pilot, ölçüm ve canlı kurulum. Müşteri hizmetleri, teklif, fatura, raporlama.",
   },
   offerings: [
     {
@@ -131,6 +131,14 @@ export const aiTransformation: ServiceItem = {
   tech: ["ChatGPT", "Claude", "Gemini", "n8n", "WhatsApp Business API", "RAG", "LangGraph", "Python", "REST APIs", "Google Cloud"],
   relatedCases: ["ai-ops", "enmos-meta", "sales-development-agent"],
   faq: [
+    {
+      id: "ai-what",
+      question: { en: "What is AI transformation?", tr: "Yapay zekâ dönüşümü nedir?" },
+      answer: {
+        en: "It means redesigning the repetitive, manual work in a company with artificial intelligence so that it finishes faster and with fewer mistakes. It starts with one process and is extended when the result is measured.",
+        tr: "Firmadaki elle yürüyen ve tekrarlanan işlerin yapay zekâ ile yeniden düzenlenmesi, böylece daha hızlı ve daha az hatayla bitmesidir. Tek bir süreçle başlar, sonuç ölçüldükçe yayılır.",
+      },
+    },
     {
       id: "ai-start",
       question: { en: "Which process should we start with?", tr: "Hangi süreçle başlamalıyız?" },

@@ -5,7 +5,7 @@ import type { PackageSeed } from "./types";
  * Bu liste değişip canlıdaki D1'e yazılması gerekiyorsa PACKAGE_RELEASE değerini değiştirin (lib/packages.ts bir kez uygular).
  * Tek bir fiyat ya da metin düzeltmesi için kod gerekmez: /admin.
  */
-export const PACKAGE_RELEASE = "2026-12-24.2";
+export const PACKAGE_RELEASE = "2026-12-24.3";
 
 export const currentPackages: PackageSeed[] = [
   {
@@ -68,13 +68,14 @@ export const currentPackages: PackageSeed[] = [
   {
     id: "fractional-architect-monthly", service_slug: "software-architecture", sort: 60, active: 1, featured: 0,
     name_tr: "Yarı Zamanlı Yazılım Mimarı", name_en: "Part-Time Software Architect",
-    summary_tr: "Tam zamanlı yönetici işe almadan yanınızda kıdemli bir yazılım ve yapay zekâ mimarı.",
-    summary_en: "A senior software and AI architect by your side, without a full-time executive hire.",
-    includes_tr: "Haftalık toplantı ve yazılı destek\nMimari ve teknoloji kararları\nYapay zekâ yol haritası ve takibi\nTedarikçi ve teklif değerlendirme\nEkip koçluğu ve işe alım desteği",
-    includes_en: "Weekly meeting and written support\nArchitecture and technology decisions\nAI roadmap and follow-up\nVendor and proposal reviews\nTeam coaching and hiring support",
+    summary_tr: "Tam zamanlı yönetici işe almadan yanınızda kıdemli bir yazılım ve yapay zekâ mimarı (yarı zamanlı CTO).",
+    summary_en: "A senior software and AI architect (part-time CTO) by your side, without a full-time executive hire.",
+    includes_tr: "Ayda 15 saate kadar: haftalık 1 saatlik toplantı, yazılı destek ve inceleme\nMimari ve teknoloji kararları\nYapay zekâ yol haritası ve takibi\nTedarikçi ve teklif değerlendirme\nEkip koçluğu ve işe alım desteği",
+    includes_en: "Up to 15 hours a month: a weekly 1-hour meeting, written support and reviews\nArchitecture and technology decisions\nAI roadmap and follow-up\nVendor and proposal reviews\nTeam coaching and hiring support",
     duration_tr: "En az 3 ay", duration_en: "3-month minimum",
     price_try: 69500, price_usd: 2850, price_from: 0, unit_tr: "/ay", unit_en: "/month",
-    perk_tr: "", perk_en: "",
+    perk_tr: "Daha fazla zaman gerekirse haftada 1 gün seçeneği için teklif isteyin.",
+    perk_en: "Need more time? Ask for a quote for the 1-day-a-week option.",
   },
   {
     id: "sales-development-agent", service_slug: "ai-agents", sort: 70, active: 1, featured: 0,
