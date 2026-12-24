@@ -18,6 +18,7 @@ import {
 import { packageLines } from "@/lib/packages";
 import { localeUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
+import { resolveLang } from "./language";
 import { MCP_SERVER_VERSION, mcpDescription, mcpDocsPath, mcpIcons } from "./meta";
 import { formatDateTime, formatDay, formatTime, isValidTimeZone, parseStart, wallTime } from "./time";
 import { WIDGET_MIME_TYPE, WIDGET_URI, widgetHtml } from "./widget";
@@ -34,8 +35,6 @@ import { WIDGET_MIME_TYPE, WIDGET_URI, widgetHtml } from "./widget";
  */
 
 const MEETING_MINUTES = 30;
-
-const pickLang = (value?: string): Lang => (value === "tr" ? "tr" : "en");
 
 const languageField = z
   .enum(["en", "tr"])
@@ -221,8 +220,8 @@ export function createMcpServer(): McpServer {
       annotations: { title: "Check availability", ...READ_ONLY },
       _meta: uiMeta("Checking the calendar…", "Open times ready"),
     },
-    async ({ timeZone, from, days, language }) => {
-      const lang = pickLang(language);
+    async ({ timeZone, from, days, language }, { _meta }) => {
+      const lang = resolveLang(language, _meta);
       const tz = timeZone && isValidTimeZone(timeZone) ? timeZone : siteConfig.timeZone;
       const l = links(lang);
       const unavailable = (text: string) =>
@@ -342,8 +341,8 @@ export function createMcpServer(): McpServer {
       },
       _meta: uiMeta("Booking the call…", "Call booked"),
     },
-    async ({ start, timeZone, name, email, notes, language }) => {
-      const lang = pickLang(language);
+    async ({ start, timeZone, name, email, notes, language }, { _meta }) => {
+      const lang = resolveLang(language, _meta, notes);
       const tz = timeZone && isValidTimeZone(timeZone) ? timeZone : siteConfig.timeZone;
       const l = links(lang);
       const fail = (message: string) =>
@@ -449,8 +448,8 @@ export function createMcpServer(): McpServer {
       annotations: { title: "List services", ...READ_ONLY },
       _meta: uiMeta("Loading services…", "Services ready"),
     },
-    async ({ need, language }) => {
-      const lang = pickLang(language);
+    async ({ need, language }, { _meta }) => {
+      const lang = resolveLang(language, _meta, need);
       const ranked = need?.trim() ? matchServices(need, lang) : [];
       const ordered = ranked.length ? ranked : visibleServices.map((service) => ({ service, score: 0, reason: "" }));
       const items = ordered.map(({ service, reason }) => ({
@@ -506,8 +505,8 @@ export function createMcpServer(): McpServer {
       annotations: { title: "Get service details", ...READ_ONLY },
       _meta: uiMeta("Loading service details…", "Service details ready"),
     },
-    async ({ slug, language }) => {
-      const lang = pickLang(language);
+    async ({ slug, language }, { _meta }) => {
+      const lang = resolveLang(language, _meta);
       const service = serviceSlugs.includes(slug) ? resolveMcpService(slug) : undefined;
       if (!service) {
         return result(`Unknown service "${slug}". Valid slugs: ${serviceSlugs.join(", ")}.`, undefined, true);
@@ -559,8 +558,8 @@ export function createMcpServer(): McpServer {
       annotations: { title: "Get profile", ...READ_ONLY },
       _meta: uiMeta("Loading profile…", "Profile ready"),
     },
-    async ({ language }) => {
-      const lang = pickLang(language);
+    async ({ language }, { _meta }) => {
+      const lang = resolveLang(language, _meta);
       const l = links(lang);
       const role = experience[0];
       const text =

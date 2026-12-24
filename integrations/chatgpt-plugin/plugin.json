@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "huntay-azerturk",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Check Huntay AzerTürk's availability, book a 30-minute intro call, and look up his services.",
   "author": {
     "name": "Huntay AzerTürk",
@@ -30,9 +30,9 @@
         "privacyPolicyURL": "https://huntayazerturk.com/privacy",
         "termsOfServiceURL": "https://huntayazerturk.com/terms",
         "defaultPrompt": [
-          "When is Huntay AzerTürk free for an intro call next week?",
-          "Which of Huntay AzerTürk's services fits an AI support assistant project?",
-          "What does Huntay AzerTürk's part-time software architect package include?"
+          "Huntay AzerTürk gelecek hafta tanışma görüşmesi için ne zaman müsait?",
+          "Yapay zekâ destek asistanı projemize Huntay AzerTürk'ün hangi hizmeti uygun?",
+          "Huntay AzerTürk'ün yarı zamanlı yazılım mimarı paketi neleri kapsıyor?"
         ],
         "brandColor": "#0F766E",
         "brandColorDark": "#22D3EE",
@@ -92,7 +92,7 @@
         "commerce_description": "No products are sold and no payments are processed. Booking an intro call has no payment step."
       },
       "publication": {
-        "release_notes": "Updated listing text, screenshots and example prompts to match the current service areas (AI transformation and software architecture). Service details now include current packages and prices, and search also covers the new guides. Tools are unchanged.",
+        "release_notes": "Starter prompts are now in Turkish, the main audience of this plugin. When no response language is requested, the server uses the user's locale. No changes to tools, descriptions or schemas.",
         "translations": {
           "tr-TR": {
             "subtitle": "Randevu al, hizmetleri incele",
