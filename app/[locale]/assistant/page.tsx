@@ -1,3 +1,4 @@
+import { AssistantDemo } from "@/components/assistant-demo";
 import { AssistantLinks } from "@/components/assistant-links";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Breadcrumbs } from "@/components/services/breadcrumbs";
@@ -8,6 +9,7 @@ import {
   setupSteps,
   troubleshooting,
 } from "@/data/assistant";
+import { assistantDemoVideos } from "@/data/assistant-demo";
 import { Link } from "@/i18n/navigation";
 import { MCP_SERVER_VERSION, mcpEndpoint } from "@/lib/mcp/meta";
 import { buildAssistantGraph, buildMetadata, type AppLocale } from "@/lib/seo";
@@ -41,6 +43,8 @@ export default async function AssistantPage({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "Assistant" });
   const tb = await getTranslations({ locale, namespace: "Breadcrumbs" });
 
+  const video = assistantDemoVideos[locale];
+
   const card = "rounded-2xl border border-border bg-card p-6";
 
   return (
@@ -64,21 +68,26 @@ export default async function AssistantPage({ params }: Props) {
             label={tb("label")}
             items={[{ name: tb("home"), href: "/" }, { name: tb("assistant") }]}
           />
-          <p className="mt-10 font-mono text-xs uppercase tracking-widest text-accent">
-            {t("eyebrow")} · {t("versionLabel")} {MCP_SERVER_VERSION}
-          </p>
-          <h1 className="mt-3 max-w-4xl text-balance text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-            {t("title")}
-          </h1>
-          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-            {t("intro")}
-          </p>
-          <AssistantLinks className="mt-8" />
-          <p className="mt-10 text-sm font-medium text-foreground">{t("serverUrl")}</p>
-          <code className="mt-2 block max-w-xl select-all break-all rounded-xl border border-border bg-card px-4 py-3 font-mono text-sm text-accent">
-            {mcpEndpoint}
-          </code>
-          <p className="mt-3 text-sm text-muted-foreground">{t("transport")}</p>
+          <div className={video ? "mt-10 grid items-center gap-12 lg:grid-cols-[1fr_340px] lg:gap-16" : "mt-10"}>
+            <div className="min-w-0">
+              <p className="font-mono text-xs uppercase tracking-widest text-accent">
+                {t("eyebrow")} · {t("versionLabel")} {MCP_SERVER_VERSION}
+              </p>
+              <h1 className="mt-3 max-w-4xl text-balance text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+                {t("title")}
+              </h1>
+              <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
+                {t("intro")}
+              </p>
+              <AssistantLinks className="mt-8" />
+              <p className="mt-10 text-sm font-medium text-foreground">{t("serverUrl")}</p>
+              <code className="mt-2 block max-w-xl select-all break-all rounded-xl border border-border bg-card px-4 py-3 font-mono text-sm text-accent">
+                {mcpEndpoint}
+              </code>
+              <p className="mt-3 text-sm text-muted-foreground">{t("transport")}</p>
+            </div>
+            {video ? <AssistantDemo video={video} /> : null}
+          </div>
         </div>
       </section>
 

@@ -11,3 +11,7 @@
 /press/*
   Access-Control-Allow-Origin: *
   Cache-Control: public,max-age=86400
+
+# Tanıtım videoları: içerik değişirse dosya adı da değişir (data/assistant-demo.ts).
+/videos/*
+  Cache-Control: public,max-age=2592000
