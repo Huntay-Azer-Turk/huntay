@@ -15,6 +15,7 @@ export type OgLang = "en" | "tr";
 export function ogKeyForPath(path: string): string {
   const clean = path.replace(/\/+$/, "");
   if (clean === "/services") return "services";
+  if (clean === "/packages") return "packages";
   if (clean === "/book") return "book";
   const m = clean.match(/^\/services\/([^/]+)$/);
   if (m && getService(m[1])) return `service-${m[1]}`;
@@ -27,7 +28,7 @@ export function ogImagePath(lang: OgLang, path: string): string {
   return `/og/${lang}/${ogKeyForPath(path)}.png`;
 }
 
-export const ogKeys = ["home", "services", "book", ...services.map((s) => `service-${s.slug}`), ...guides.map((g) => `guide-${g.slug}`)];
+export const ogKeys = ["home", "services", "packages", "book", ...services.map((s) => `service-${s.slug}`), ...guides.map((g) => `guide-${g.slug}`)];
 
 /** 12 Kasım 2026: öz geçmiş kipi (lib/site-mode.ts) — unvan, uzmanlık alanları; satış ve oran yok. */
 const cvHome = {
@@ -66,6 +67,14 @@ export function ogCardFor(key: string, lang: OgLang): OgCard {
       subtitle: "Huntay AzerTürk",
       tagline: tr ? "Yazılım Mimarı" : "Software Architect",
       chips: [bookChip],
+    };
+  }
+  if (key === "packages") {
+    return {
+      kicker: tr ? "HUNTAYAZERTURK.COM · PAKETLER" : "HUNTAYAZERTURK.COM · PACKAGES",
+      title: tr ? "Paketler ve fiyatlar" : "Packages & pricing",
+      subtitle: tr ? "Net kapsam, net fiyat" : "Clear scope, clear price",
+      tagline: tr ? "Yapay zekâ dönüşümü ve yazılım mimarisi" : "AI transformation & software architecture",
     };
   }
   if (key === "book") {
