@@ -14,7 +14,8 @@ import type { ServiceItem } from "./types";
  */
 
 /**
- * Gizli hizmetler (11 Kasım 2026, Huntay: "odak tamamen AI transformation"). Menüde, ana sayfada, hizmetler ve
+ * Gizli hizmetler (11 Kasım 2026). 24 Aralık 2026: görünen iki alan yapay zekâ dönüşümü ve yazılım mimarisi; bulut,
+ * mikroservis, IoT ve fractional CTO içerikleri "software-architecture" sayfasında özetlenir. Menüde, ana sayfada, hizmetler ve
  * paketler sayfasında, sitemap'te, yapılandırılmış veride ve /llms.txt'te görünmez; sayfaları açılır ama noindex.
  * Silinmedi: MCP `get_service` bu slug'ları kullanıyor (dizin incelemeleri bitene kadar şema donuk). İncelemeler
  * bitince `retiredServiceSlugs` ile ai-agents'a yönlendirilip silinebilir.
@@ -34,8 +35,8 @@ export function isHiddenService(slug: string): boolean {
 /** Sitede gösterilen hizmetler (gizliler hariç), kaynak sırasıyla. */
 export const visibleServices: ServiceItem[] = services.filter((service) => !isHiddenService(service.slug));
 
-/** Ana uzmanlık alanı — gösterim sırası (bulut ve güvenlik 11 Kasım 2026'da gizlendi) */
-export const pillarSlugs = ["ai-agents"] as const;
+/** Ana uzmanlık alanları — gösterim sırası */
+export const pillarSlugs = ["ai-agents", "software-architecture"] as const;
 
 /** Kaldırılan hizmetler → yerini alan hizmet. Google'a göre adresler en az 1 yıl yönlenmeli (Kasım 2026'da eklendi). */
 export const retiredServiceSlugs: Record<string, string> = {
@@ -45,8 +46,8 @@ export const retiredServiceSlugs: Record<string, string> = {
 };
 
 /**
- * MCP `get_service` aracının girdi şeması (enum). Claude ve ChatGPT dizin incelemeleri sürerken DEĞİŞTİRMEYİN:
- * araç şeması değişirse inceleme geçersiz olabilir. İnceleme bitince yeni sürümle güncellenecek.
+ * MCP `get_service` aracının girdi şeması (enum). ChatGPT ve Claude dizinlerinde yayında olan sürümle AYNI kalmalı:
+ * şema değişirse uygulamanın yeniden incelemeye gönderilmesi gerekir. Yeni hizmetler MCP_SLUG_ALIASES ile bağlanır.
  */
 export const MCP_FROZEN_SERVICE_SLUGS = [
   "ai-agents",
@@ -58,6 +59,25 @@ export const MCP_FROZEN_SERVICE_SLUGS = [
   "iot-platforms",
   "digital-transformation",
 ] as [string, ...string[]];
+
+/** Yeni hizmet → dışarıya (MCP) verilen, donmuş şemada bulunan slug. */
+const MCP_SLUG_ALIASES: Record<string, string> = {
+  "software-architecture": "microservices-modernization",
+};
+
+/** Gizli bir hizmet istendiğinde MCP'nin gösterdiği güncel hizmet. */
+const HIDDEN_SERVICE_FALLBACK = "software-architecture";
+
+/** Görünen bir hizmetin MCP araçlarında kullanılacak slug'ı. */
+export function mcpSlugFor(service: ServiceItem): string {
+  return MCP_SLUG_ALIASES[service.slug] ?? service.slug;
+}
+
+/** MCP ve doküman kimliklerindeki (güncel, eski ya da gizli) slug'ın sitede görünen hizmeti. */
+export function resolveMcpService(slug: string | null | undefined): ServiceItem | undefined {
+  const service = resolveService(slug);
+  return service && isHiddenService(service.slug) ? getService(HIDDEN_SERVICE_FALLBACK) : service;
+}
 
 /** Eski ya da güncel bir slug'ı güncel hizmet slug'ına çevirir; bilinmiyorsa undefined. */
 export function resolveServiceSlug(slug: string | null | undefined): string | undefined {
@@ -118,7 +138,12 @@ function validateCatalog() {
     if (!getService(slug)) errors.push(`hidden slug "${slug}" is not a service`);
   }
   for (const slug of MCP_FROZEN_SERVICE_SLUGS) {
-    if (!resolveService(slug)) errors.push(`MCP slug "${slug}" does not resolve to a service`);
+    if (!resolveMcpService(slug)) errors.push(`MCP slug "${slug}" does not resolve to a service`);
+  }
+  for (const service of visibleServices) {
+    const slug = mcpSlugFor(service);
+    if (!MCP_FROZEN_SERVICE_SLUGS.includes(slug)) errors.push(`service "${service.slug}" has no slug in the MCP schema`);
+    if (resolveMcpService(slug) !== service) errors.push(`MCP slug "${slug}" does not lead back to "${service.slug}"`);
   }
   if (errors.length) throw new Error(`Service catalog is inconsistent:\n- ${errors.join("\n- ")}`);
 }

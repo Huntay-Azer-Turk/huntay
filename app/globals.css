@@ -89,5 +89,10 @@ body {
 }
 
 .glow-ring {
-  box-shadow: 0 0 0 1px var(--color-border), 0 0 40px -12px var(--color-glow);
+  box-shadow: 0 24px 60px -40px rgba(0, 0, 0, 0.6);
+}
+
+/* Ana sayfa giriş görseli koyu temanın parçası; kurumsal (açık) temada gösterilmez. */
+[data-theme="corporate"] .hero-backdrop {
+  display: none;
 }

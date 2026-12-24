@@ -1,4 +1,4 @@
-import { siteCaseStudies } from "@/data/caseStudies";
+import { caseStudies } from "@/data/caseStudies";
 import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { siteFeatured } from "@/data/featured";
@@ -48,7 +48,7 @@ function cvLines(): string[] {
     "",
     "## Projects",
     "",
-    ...siteCaseStudies.map(
+    ...caseStudies.map(
       (item) => `- [${item.title.en}](${localeUrl("en", "/about")}#case-${item.id}): ${item.result.en}`,
     ),
     "",
@@ -84,7 +84,7 @@ function salesLines(): string[] {
     "",
     `Overview: ${localeUrl("en", "/services")} · Book a 30-minute intro call: ${localeUrl("en", "/book")}`,
     "",
-    "A technical service and help desk AI assistant for manufacturers with dealer and service networks:",
+    "AI transformation and software architecture for companies:",
     "",
     ...primaryServices.map(
       (item) =>
@@ -101,7 +101,7 @@ function salesLines(): string[] {
           }): ${item.tagline.en}`,
       ),
     "",
-    `- [Packages & pricing](${localeUrl("en", "/packages")}): AI opportunity scan, 3-week pilot and production rollout, with prices`,
+    `- [Packages & pricing](${localeUrl("en", "/packages")}): AI opportunity scan, first process pilot, production rollout, architecture review, part-time software architect and an AI Sales Development Agent`,
     "",
     "## Free self-assessments (3 minutes, no sign-up)",
     "",
@@ -128,7 +128,7 @@ function salesLines(): string[] {
     "",
     "## Case studies",
     "",
-    ...siteCaseStudies.map(
+    ...caseStudies.map(
       (item) => `- [${item.title.en}](${localeUrl("en", "/about")}#case-${item.id}): ${item.result.en}`,
     ),
     "",

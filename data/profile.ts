@@ -5,21 +5,13 @@ import type { Localized } from "./types";
  * İlk cümle ismi içerir: arama motorları ve AI asistanları genelde ilk cümleyi "kim" cevabı olarak alıntılar.
  */
 export const heroLead: Localized = {
-  // 11 Kasım 2026: LinkedIn "Hakkında" ile aynı yapı. 12 Kasım 2026 (öz geçmiş kipi): LinkedIn'deki yeni "Hakkında"nın
-  // ikinci paragrafıyla aynı (ilk paragraf girişte); danışmanlık ve satış dili yok.
-  en: "Huntay AzerTürk is a software architect working on system architecture, microservices, cloud and IoT platforms. He brings AI into real products, from retrieval-augmented assistants to agent-based workflows.",
-  tr: "Huntay AzerTürk; sistem mimarisi, mikroservisler, bulut ve IoT platformları üzerine çalışan bir yazılım mimarı. Yapay zekâyı RAG tabanlı asistanlardan ajan tabanlı iş akışlarına kadar gerçek ürünlere taşıyor.",
+  en: "Huntay AzerTürk is a software architect who uses AI to speed up the slow, manual work inside companies. In similar companies, he has improved processes by 30–60% with AI, cloud and infrastructure changes.",
+  tr: "Huntay AzerTürk, firmaların elle yapılan ve yavaş ilerleyen işlerini yapay zekâ ile hızlandıran bir yazılım mimarı. Benzer firmalarda süreçleri yapay zekâ, bulut ve altyapı değişiklikleriyle %30–60 iyileştirdi.",
 };
 
 export const philosophy: Localized = {
   en: "I'm not a fan of over-engineering. I believe in keeping things simple, fast, and cost-effective. My goal is to build architectures that get out of the way and let the hardware—and the team—do their best work.",
   tr: "Gereksiz karmaşadan ve aşırı mühendislikten (over-engineering) hiç hoşlanmam. İşi basit, hızlı ve maliyet etkin tutmaya inanıyorum. Amacım, donanımın ve ekibin gerçek potansiyelini ortaya çıkaran, sade ama güçlü mimariler kurmak.",
-};
-
-/** Bilişsel bilimler: araştırma / güncel okuma alanı (üniversite iddiası yok) */
-export const aboutAcademic: Localized = {
-  en: "Cognitive science is my research focus and a field I keep studying and reading about—it gives me a distinct angle on software. I don't just see AI as a tool; I see it as a way to design systems that align with how humans actually think and work.",
-  tr: "Bilişsel bilimler araştırma alanım ve güncel olarak derinlemesine okuduğum bir konu; bu da bana yazılıma çok farklı bir açıdan bakma şansı veriyor. Yapay zekayı sadece bir kod parçası olarak değil, insan zihniyle uyumlu çalışan sistemler tasarlamanın bir yolu olarak görüyorum.",
 };
 
 export const aboutSecurity: Localized = {
@@ -29,8 +21,8 @@ export const aboutSecurity: Localized = {
 
 /** CV — RAG, Dialogflow CX, Meta WhatsApp; LinkedIn özetinde Chatwoot */
 export const aboutAiProject: Localized = {
-  en: "I've built autonomous support systems using Meta WhatsApp, Chatwoot, and Dialogflow CX. By integrating RAG architectures, we improved help desk workload and response times by 30–70% and customer satisfaction by 15–40% across different projects.",
-  tr: "Meta WhatsApp, Chatwoot ve Dialogflow CX kullanarak otonom destek sistemleri geliştirdim. RAG mimarilerini entegre ederek farklı projelerde help desk iş yükünü ve yanıt sürelerini %30–70, müşteri memnuniyetini %15–40 iyileştirdik.",
+  en: "I've built support systems that answer repeated customer and technical questions from a company's own documents and hand the rest over to the team, on WhatsApp, the web and internal channels. In similar companies, we improved processes by 30–60% with AI, cloud and infrastructure changes.",
+  tr: "Tekrarlanan müşteri ve teknik soruları firmanın kendi dokümanlarından yanıtlayan, kalanını ekibe devreden destek sistemleri kurdum; WhatsApp, web ve şirket içi kanallarda. Benzer firmalarda süreçleri yapay zekâ, bulut ve altyapı değişiklikleriyle %30–60 iyileştirdik.",
 };
 
 export const aboutDiscipline: Localized = {
@@ -38,10 +30,10 @@ export const aboutDiscipline: Localized = {
   tr: "CrossFit ve boks antrenmanlarımdaki disiplini doğrudan yazdığım koda da yansıtıyorum. Yüksek performans; odaklanma, tutarlılık ve sağlam bir temel gerektirir—ister spor salonunda ister sistem mimarisinde.",
 };
 
-/** 11 Kasım 2026: startup danışmanlığı yerine üreticilere yönelik çalışma biçimi (konumlandırma: üreticiler için yapay zekâ). */
+/** Nasıl çalışırım (24 Aralık 2026): LinkedIn "Hakkında" ile aynı anlatım. */
 export const strategicPartner: Localized = {
-  en: "As an executive, you should be focusing on your business, not on technology. I first find the repetitive questions and bottlenecks that eat your central teams' time, measure where AI will actually help, and then build it without replacing your ERP or service software. I run the work myself from start to finish.",
-  tr: "Bir yönetici olarak teknolojiyle değil işinizle ilgilenmelisiniz. Ben önce merkez ekiplerinizin vaktini alan tekrarlı soruları ve darboğazı bulur, yapay zekânın nerede gerçekten işe yarayacağını ölçer, sonra ERP ve servis yazılımlarınızı değiştirmeden kurarım. İşi baştan sona bizzat yürütürüm.",
+  en: "We start with the one process that costs you the most time or money and measure where it stands. We put a small solution live and measure again. If it works, we extend it. I run the work myself from start to finish.",
+  tr: "Önce size en çok zaman ya da para kaybettiren tek bir süreci buluyor ve bugünkü durumu ölçüyoruz. Küçük bir çözümü canlıya alıyor, sonucu yeniden ölçüyoruz. İşe yarıyorsa büyütüyoruz. İşi baştan sona bizzat yürütüyorum.",
 };
 
 /** CV — Writing & Research */

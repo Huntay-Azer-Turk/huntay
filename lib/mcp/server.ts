@@ -4,8 +4,7 @@ import { CfWorkerJsonSchemaValidator } from "@modelcontextprotocol/sdk/validatio
 import { z } from "zod";
 import { experience } from "@/data/experience";
 import { heroLead } from "@/data/profile";
-import { MCP_FROZEN_SERVICE_SLUGS, resolveService } from "@/data/catalog";
-import { services } from "@/data/services";
+import { MCP_FROZEN_SERVICE_SLUGS, mcpSlugFor, resolveMcpService, visibleServices } from "@/data/catalog";
 import { CalBookingError, createCalBooking, getCalSlots, isCalConfigured } from "@/lib/cal";
 import {
   detectLang,
@@ -43,33 +42,31 @@ const languageField = z
   .describe('Response language: "tr" for Turkish, otherwise "en".');
 
 /**
- * get_service girdi şeması (enum) — dizin incelemeleri sürerken DEĞİŞMEZ; liste data/catalog.ts'de.
- * Kaldırılan hizmetlerin slug'ları enum'da kalır ve katalog katmanı tarafından güncel hizmete eşlenir.
- * list_services yalnızca bu enum'da doğrudan geçen güncel hizmetleri listeler (dönen her slug get_service'e verilebilsin).
+ * get_service girdi şeması (enum). Araç adları, açıklamaları ve şemalar ChatGPT ve Claude dizinlerinde yayında olan
+ * sürümle aynı kalır; değişirse uygulama yeniden incelemeye girer. İçerik (hizmet, profil, vaka) serbestçe güncellenir.
+ * Görünen hizmetler bu enum'daki slug'larla verilir (data/catalog.ts → mcpSlugFor).
  */
 const serviceSlugs = MCP_FROZEN_SERVICE_SLUGS;
-const mcpServices = services.filter((service) => serviceSlugs.includes(service.slug));
 
 const headline: Record<Lang, string> = {
-  en: "AI Consultant for Manufacturers · Istanbul",
-  tr: "Üreticiler için Yapay Zekâ Danışmanı · İstanbul",
+  en: "Software Architect · AI Transformation · Istanbul",
+  tr: "Yazılım Mimarı · Yapay Zekâ Dönüşümü · İstanbul",
 };
 
-/** Sitedeki vaka çalışmaları ve rakamlarla birebir (data/metrics.ts, data/caseStudies.ts). */
+/** Sitedeki rakamlarla aynı (data/metrics.ts). */
 const highlights: Record<Lang, string[]> = {
-  // 11 Kasım 2026: yalnız içerik değişti (araç adları, açıklamaları ve şemalar donuk — dizin incelemeleri sürüyor).
   en: [
-    "Help desk workload and response times improved by 30–70% across projects",
-    "Technical service and help desk assistants for manufacturers with dealer and service networks",
-    "Customer satisfaction up 15–40%; costs and sales improved by 10–30%",
-    "14+ years in software architecture",
+    "Processes improved by 30–60% in similar companies with AI, cloud and infrastructure changes",
+    "AI transformation: opportunity scan, first process pilot, production rollout",
+    "Software architecture: reviews, legacy renewal, part-time software architect",
+    "14+ years in software, OSCP and CEH certified",
     "English & Turkish",
   ],
   tr: [
-    "Help desk iş yükü ve yanıt sürelerinde projelere göre %30–70 iyileşme",
-    "Bayi ve servis ağı olan üreticiler için teknik servis ve help desk asistanları",
-    "Müşteri memnuniyetinde %15–40, maliyet ve satışta %10–30 iyileşme",
-    "14+ yıl yazılım mimarisi",
+    "Benzer firmalarda süreçlerde yapay zekâ, bulut ve altyapı değişiklikleriyle %30–60 iyileşme",
+    "Yapay zekâ dönüşümü: fırsat taraması, ilk süreç pilotu, canlı kurulum",
+    "Yazılım mimarisi: inceleme, eski sistemi yenileme, yarı zamanlı yazılım mimarı",
+    "Yazılımda 14+ yıl, OSCP ve CEH sertifikalı",
     "Türkçe ve İngilizce",
   ],
 };
@@ -453,12 +450,10 @@ export function createMcpServer(): McpServer {
     },
     async ({ need, language }) => {
       const lang = pickLang(language);
-      const ranked = need?.trim()
-        ? matchServices(need, lang).filter((match) => serviceSlugs.includes(match.service.slug))
-        : [];
-      const ordered = ranked.length ? ranked : mcpServices.map((service) => ({ service, score: 0, reason: "" }));
+      const ranked = need?.trim() ? matchServices(need, lang) : [];
+      const ordered = ranked.length ? ranked : visibleServices.map((service) => ({ service, score: 0, reason: "" }));
       const items = ordered.map(({ service, reason }) => ({
-        slug: service.slug,
+        slug: mcpSlugFor(service),
         title: service.title[lang],
         tagline: service.tagline[lang],
         url: localeUrl(lang, `/services/${service.slug}`),
@@ -512,13 +507,13 @@ export function createMcpServer(): McpServer {
     },
     async ({ slug, language }) => {
       const lang = pickLang(language);
-      const service = serviceSlugs.includes(slug) ? resolveService(slug) : undefined;
+      const service = serviceSlugs.includes(slug) ? resolveMcpService(slug) : undefined;
       if (!service) {
         return result(`Unknown service "${slug}". Valid slugs: ${serviceSlugs.join(", ")}.`, undefined, true);
       }
       const url = localeUrl(lang, `/services/${service.slug}`);
       const moved =
-        service.slug !== slug
+        mcpSlugFor(service) !== slug
           ? lang === "tr"
             ? `"${slug}" hizmeti artık "${service.title[lang]}" kapsamında sunuluyor.`
             : `"${slug}" is now offered as part of "${service.title[lang]}".`
@@ -536,7 +531,7 @@ export function createMcpServer(): McpServer {
         kind: "service",
         ...base(lang),
         service: {
-          slug: service.slug,
+          slug: mcpSlugFor(service),
           title: service.title[lang],
           tagline: service.tagline[lang],
           summary: service.summary[lang],
@@ -567,20 +562,20 @@ export function createMcpServer(): McpServer {
       const text =
         lang === "tr"
           ? [
-              `${siteConfig.name} — bayi ve servis ağı olan üreticiler için İstanbul merkezli yapay zekâ danışmanı; uzaktan, Türkçe veya İngilizce çalışır.`,
+              `${siteConfig.name} — firmaların yapay zekâ dönüşümünde çalışan İstanbul merkezli yazılım mimarı; uzaktan, Türkçe veya İngilizce çalışır.`,
               heroLead.tr,
-              sentence(`Güncel rol: ${role.role.tr}, ${role.org.tr}`),
+              sentence(`Son görevi: ${role.role.tr}, ${role.org.tr} (${role.period.tr})`),
               `Öne çıkanlar: ${highlights.tr.join(" · ")}.`,
-              `Hizmetler: ${mcpServices.map((service) => service.title.tr).join("; ")}.`,
+              `Hizmetler: ${visibleServices.map((service) => service.title.tr).join("; ")}.`,
               `Web: ${l.website} · LinkedIn: ${siteConfig.linkedin} · E-posta: ${siteConfig.contactEmail}`,
               scheduleHint.tr,
             ].join("\n")
           : [
-              `${siteConfig.name} — Istanbul-based AI consultant for manufacturers with dealer and service networks; works remotely, in English or Turkish.`,
+              `${siteConfig.name} — Istanbul-based software architect working on AI transformation for companies; works remotely, in English or Turkish.`,
               heroLead.en,
-              sentence(`Current role: ${role.role.en}, ${role.org.en}`),
+              sentence(`Most recent role: ${role.role.en}, ${role.org.en} (${role.period.en})`),
               `Highlights: ${highlights.en.join(" · ")}.`,
-              `Services: ${mcpServices.map((service) => service.title.en).join("; ")}.`,
+              `Services: ${visibleServices.map((service) => service.title.en).join("; ")}.`,
               `Web: ${l.website} · LinkedIn: ${siteConfig.linkedin} · Email: ${siteConfig.contactEmail}`,
               scheduleHint.en,
             ].join("\n");

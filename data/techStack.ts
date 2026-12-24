@@ -49,7 +49,7 @@ export const techStack: TechGroup[] = [
       L("Bare Metal Optimization", "Bare Metal Optimization"),
       L("Event-driven Design", "Event-driven Design"),
       L("High-availability (Zero-downtime)", "High-availability (Zero-downtime)"),
-      L("CEH / Security-first approach", "CEH / Security-first approach"),
+      L("OSCP, CEH / Security-first approach", "OSCP, CEH / Security-first approach"),
       L("Engineering Management", "Mühendislik Yönetimi"),
     ],
   },

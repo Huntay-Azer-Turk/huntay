@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "Huntay AzerTürk — Yazılım Mimarı",
-    "description": "Huntay AzerTürk: backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 14 yılı aşkın deneyime sahip yazılım mimarı. Mikroservisler, bulut ve IoT platformları, RAG ve ajan tabanlı sistemler."
+    "title": "Huntay AzerTürk — Yazılım Mimarı | Yapay Zekâ Dönüşümü",
+    "description": "Huntay AzerTürk, firmaların süreçlerini yapay zekâ ile hızlandıran bir yazılım mimarı. Yapay zekâ dönüşümü ve yazılım mimarisi: fırsat taraması, pilot, canlı kurulum. 14 yılı aşkın deneyim."
   },
   "Nav": {
     "about": "Hakkında",
@@ -23,9 +23,9 @@
   "Hero": {
     "eyebrow": "İstanbul, Türkiye",
     "role": "Yazılım Mimarı",
-    "valueProp": "Backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 14 yılı aşkın deneyim.",
-    "ctaBook": "Ön değerlendirme görüşmesi planla",
-    "ctaPackages": "Paketler ve fiyatlar",
+    "valueProp": "Yapay zekâ dönüşümü ve firmalarda verimlilik artışı.",
+    "ctaBook": "Tanışma görüşmesi planla",
+    "ctaPackages": "Paketleri incele",
     "linkChatgpt": "ChatGPT'de aç",
     "linkClaude": "Claude ve diğer asistanlar",
     "ctaAssessment": "Ücretsiz yapay zekâ olgunluk testi",
@@ -43,21 +43,21 @@
     "philosophyTitle": "Sade ve maliyet etkin",
     "academicTitle": "Akademik bakış",
     "securityTitle": "Güvenlik öncelikli mimari",
-    "aiTitle": "Uygulamalı yapay zeka — kanıtlanmış sonuçlar",
+    "aiTitle": "Yapay zekâ ile ne yaptım",
     "researchTitle": "Yazı ve araştırma",
     "disciplineTitle": "Bir sistem olarak disiplin",
     "partnerTitle": "Nasıl çalışırım"
   },
   "Metrics": {
-    "title": "Rakamlarla kanıt",
-    "subtitle": "Üretilen sonuçlar, boş sloganlar değil."
+    "title": "Rakamlarla",
+    "subtitle": "Sonuç ve deneyim."
   },
   "Cases": {
     "title": "Projeler",
-    "subtitle": "Öne çıkan işler: sorun, yapılan iş ve sonuç.",
+    "subtitle": "Sorun, yapılan iş ve sonuç.",
     "action": "Yapılan",
     "result": "Sonuç",
-    "allProjects": "Hakkımda ve deneyim"
+    "allProjects": "Bütün projeler ve deneyim"
   },
   "Stack": {
     "title": "Teknoloji yığını",
@@ -78,7 +78,7 @@
   },
   "BookPage": {
     "metaTitle": "Görüşme Planlayın | Huntay AzerTürk",
-    "metaDescription": "Bayi ve servis sorularınızı yanıtlayan yapay zekâ teknik servis ve help desk asistanı için Huntay AzerTürk ile 30 dakikalık ön değerlendirme görüşmesi planlayın.",
+    "metaDescription": "Yapay zekâ dönüşümü ya da yazılım mimarisi için Huntay AzerTürk ile 30 dakikalık tanışma görüşmesi planlayın.",
     "eyebrow": "Tanışma görüşmesi · 30 dk",
     "title": "Görüşme planlayın",
     "intro": "Size uygun bir zaman seçin. 30 dakikada mevcut darboğazınızı, bunun şirketinize zaman ve maliyet etkisini ve hedeflerinizi birlikte netleştirelim.",
@@ -110,7 +110,7 @@
     "openInChatgpt": "ChatGPT'de aç",
     "packageNotePrefix": "İlgilenilen konu",
     "selectedPackage": "Seçilen paket",
-    "capacity": "Her işte bizzat çalıştığım için ayda en fazla 2 yeni tarama ve aynı anda yalnızca 1 pilot veya canlı kurulum kabul ediyorum."
+    "capacity": "Her işte bizzat çalışıyorum; bu yüzden aynı anda az sayıda iş alıyorum."
   },
   "Cta": {
     "title": "Projenizi konuşalım",
@@ -137,24 +137,18 @@
     "partOf": "Bu konu {name} alanının parçasıdır."
   },
   "ServicesPage": {
-    "metaTitle": "Teknik Servis ve Help Desk Asistanı | Huntay AzerTürk",
-    "metaDescription": "Bayi ve servis ağı olan üreticiler için yapay zekâ teknik servis ve help desk asistanı: tekrarlı arıza ve doküman sorularını kendi kılavuzlarınızla yanıtlar. Tarama, 3 haftalık pilot, canlı kurulum.",
-    "eyebrow": "Ne yapıyoruz",
-    "title": "Üreticiler için teknik servis ve help desk asistanı",
-    "intro": "Bayilerinizden, teknisyenlerinizden ve kullanıcılarınızdan gelen tekrarlı arıza ve doküman sorularını, mevcut yazılımınızı değiştirmeden kendi kılavuzlarınızla yapay zekâyla yanıtlıyoruz. Tek işimiz bu.",
+    "metaTitle": "Yapay Zekâ Dönüşümü ve Yazılım Mimarisi | Huntay AzerTürk",
+    "metaDescription": "Firmalar için yapay zekâ dönüşümü ve yazılım mimarisi hizmetleri: süreçleri yapay zekâ ile hızlandırma, mimari ve bulut maliyeti incelemesi, eski sistemleri yenileme.",
+    "eyebrow": "Hizmetler",
+    "title": "Yapay zekâ dönüşümü ve yazılım mimarisi",
+    "intro": "Süreçlerinizi yapay zekâ ile hızlandırıyor, altındaki yazılımı buna hazır ve sağlam tutuyoruz.",
     "processTitle": "Nasıl çalışıyoruz",
     "processSubtitle": "İlk görüşmeden canlıya kadar sade ve şeffaf bir süreç.",
-    "faqTitle": "Birlikte çalışma hakkında sorular",
-    "leadEyebrow": "Tek odağımız",
-    "leadPackages": "Paketler ve fiyatlar",
-    "leadStep1": "Fırsat taraması: 5 iş gününde en sık gelen sorular, veri durumu ve getiri raporu.",
-    "leadStep2": "Pilot: kendi kılavuzlarınızla tek kanalda, 3 haftada canlıda; otomatik yanıtlanan soru oranı ve çözüm süresi ölçülür.",
-    "leadStep3": "Canlı kurulum: bayi portalı, WhatsApp, e-posta ve servis sisteminize bağlı; ekip eğitimi ve destekle.",
-    "aiDetails": "Kapsam, teslimler ve sık sorulanlar"
+    "faqTitle": "Birlikte çalışma hakkında sorular"
   },
   "ServicesSection": {
-    "title": "Hizmet alanları",
-    "subtitle": "Tek odağımız: bayi ve servis ağı olan üreticiler için teknik servis ve help desk asistanı.",
+    "title": "Uzmanlık alanları",
+    "subtitle": "İki alan, tek hedef: daha az elle iş, daha hızlı sonuç.",
     "details": "Detaylar",
     "viewAll": "Tüm alanlar ve hizmetler",
     "book": "Görüşme planla",
@@ -173,7 +167,7 @@
   },
   "Contact": {
     "title": "İletişim",
-    "subtitle": "LinkedIn, e-posta ya da telefonla ulaşabilirsiniz.",
+    "subtitle": "Firmanızda en çok zaman alan iş hangisi? Yazın, nereden başlanacağını konuşalım.",
     "book": "Görüşme planla",
     "linkedin": "LinkedIn",
     "medium": "Medium",
@@ -257,32 +251,24 @@
   },
   "PackagesPage": {
     "metaTitle": "Paketler ve Fiyatlar | Huntay AzerTürk",
-    "metaDescription": "Üreticiler için teknik servis ve help desk asistanı paketleri: yapay zekâ fırsat taraması, 3 haftalık pilot ve canlı kurulum. Fiyatlar ve kapsam.",
+    "metaDescription": "Yapay zekâ dönüşümü ve yazılım mimarisi paketleri: fırsat taraması, ilk süreç pilotu, canlı kurulum, mimari incelemesi, yarı zamanlı yazılım mimarı. Kapsam ve fiyatlar.",
     "eyebrow": "Paketler ve fiyatlar",
     "title": "Net kapsam, net fiyat",
-    "intro": "Sabit kapsamlı bir incelemeyle başlayın; neyin, hangi sırayla yapılması gerektiği netleşince birlikte uygulayalım.",
-    "featured": "Öne çıkan",
+    "intro": "Ne alacağınızı, ne kadar süreceğini ve ne ödeyeceğinizi baştan bilirsiniz. Kapsama göre değişen işler için yazılı teklif verilir.",
     "from": "Başlangıç fiyatı",
     "choose": "Bu paketi seç",
-    "aboutService": "Hizmet hakkında",
     "empty": "Paketler şu an güncelleniyor. Görüşme planlayarak ihtiyacınıza uygun teklif alabilirsiniz.",
     "noteCustom": "Paketlere uymayan işler için ücretsiz 30 dakikalık görüşmeden sonra yazılı teklif hazırlıyorum.",
     "noteTerms": "Fiyatlara vergiler dahil değildir. Kapsam, başlamadan önce yazılı olarak netleştirilir.",
     "serviceTitle": "Bu hizmetin paketleri",
     "serviceSubtitle": "Net kapsam ve fiyatla hemen başlayın.",
     "allPackages": "Tüm paketler",
-    "showcaseTitle": "Teknik servis ve help desk asistanı",
-    "showcaseSubtitle": "Fırsat taramasıyla başlayın, asistanı 3 haftada tek kanalda canlıda görün, işe yarayınca canlı kuruluma geçin.",
-    "pillar_security-quick-scan": "Güvenlik",
-    "pillar_architecture-cloud-review": "Bulut ve IoT",
-    "pillar_ai-agent-pilot": "2. adım",
-    "moreTitle": "Altyapı, güvenlik ve sürekli danışmanlık",
-    "moreSubtitle": "Dönüşümün temelini sağlamlaştıran incelemeler ve uzun soluklu işbirlikleri.",
-    "guaranteeTitle": "Teşhis garantisi",
-    "guaranteeText": "Fırsat taramasında size özel en az 5 uygulanabilir, önceliklendirilmiş bulgu sunamazsak ücretin tamamını iade ederiz. Birlikte devam edersek, paket notunda yazdığı gibi bu ücreti sonraki işten düşeriz.",
-    "noteCapacity": "Kapasite: Her işte bizzat çalıştığım için ayda en fazla 2 yeni tarama ve aynı anda yalnızca 1 pilot veya canlı kurulum kabul ediyorum.",
-    "pillar_ai-opportunity-scan": "1. adım",
-    "pillar_ai-production-rollout": "3. adım"
+    "moreTitle": "Diğer paketler",
+    "guaranteeTitle": "Fırsat taramasında iade garantisi",
+    "guaranteeText": "Fırsat taramasında size özel, uygulanabilir en az 3 fırsat sunamazsak ücretin tamamını iade ederiz.",
+    "noteCapacity": "Her işte bizzat çalışıyorum; bu yüzden aynı anda az sayıda iş alıyorum.",
+    "onRequest": "Teklifle",
+    "askForQuote": "Teklif iste"
   },
   "Assessment": {
     "free": "Ücretsiz",
@@ -321,21 +307,21 @@
   },
   "AiPath": {
     "eyebrow": "Nasıl çalışıyoruz",
-    "title": "Bayi ve servis sorularını yapay zekâ yanıtlasın",
-    "subtitle": "Verisi zaten elinizde: kılavuzlar, teknik bültenler ve geçmiş talepler. Asistan bunlarla çalışır, yazılımınız değişmez.",
+    "title": "Önce tek bir süreç, sonra bütün firma",
+    "subtitle": "Yapay zekâya büyük bir projeyle değil, en çok kaybettiren işle başlıyoruz. Sonucu ölçmeden bir sonraki adıma geçmiyoruz.",
     "painTitle": "Tanıdık geliyor mu?",
-    "pain1": "Bayileriniz ve müşterileriniz aynı arıza ve kullanım sorularını sorup mühendislerinizi telefonda mı tutuyor?",
-    "pain2": "Kılavuzlar, teknik bültenler ve fiyat listeleri klasörlerde mi kayboluyor; doğru cevabı yalnızca birkaç kişi mi biliyor?",
-    "pain3": "Yeni bayiler ve teknisyenler her şeyi merkezden mi soruyor; aynı cevabı her seferinde birileri baştan mı yazıyor?",
+    "pain1": "Ekibiniz her gün aynı verileri bir yerden okuyup başka bir yere elle mi giriyor?",
+    "pain2": "Müşteriler yanıt, satış ekibi teklif, yönetim rapor mu bekliyor?",
+    "pain3": "İş büyüdükçe çözüm hep yeni bir çalışan mı oluyor?",
     "stepsTitle": "Üç adımda",
-    "step1Title": "1. Keşif ve fırsat taraması",
-    "step1Text": "Kısa bir ön değerlendirme görüşmesi, ardından 5 iş gününde getirisi en yüksek süreçleri sıralayan rapor.",
-    "step2Title": "2. Teknik servis ve help desk asistanı pilotu",
-    "step2Text": "Bayilerin, teknisyenlerin ve kullanıcıların sorularını kendi kılavuzlarınızla yanıtlayan asistan; mevcut yazılımınız değişmeden, 3 haftada tek kanalda canlıda.",
+    "step1Title": "1. Fırsat taraması",
+    "step1Text": "5 iş gününde yapay zekânın en çok kazandıracağı süreçleri bulur, sıralarız.",
+    "step2Title": "2. İlk süreç pilotu",
+    "step2Text": "Seçtiğimiz tek süreç 3 haftada canlıya alınır, önce ve sonra ölçülür.",
     "step3Title": "3. Canlı kurulum",
-    "step3Text": "Pilot işe yarayınca bayi portalı, WhatsApp, e-posta ve servis sisteminize bağlı canlı kurulum; ekip eğitimi ve destekle.",
-    "proof": "Farklı projelerde help desk iş yükü ve yanıt süreleri %30–70, müşteri memnuniyeti %15–40 iyileşti; maliyet ve satışlarda %10–30 iyileşme sağlandı.",
-    "book": "Ön değerlendirme görüşmesi planla",
+    "step3Text": "İşe yarayan çözüm sistemlerinize bağlanır, ekiplerinize yayılır.",
+    "proof": "Benzer firmalarda süreçleri yapay zekâ, bulut ve altyapı değişiklikleriyle %30–60 iyileştirdik.",
+    "book": "Tanışma görüşmesi planla",
     "packages": "Paketler ve fiyatlar"
   },
   "Expertise": {
@@ -350,8 +336,29 @@
   },
   "AboutPage": {
     "title": "Hakkımda",
-    "intro": "Huntay AzerTürk, 14 yılı aşkın deneyime sahip bir yazılım mimarı. Bu sayfada yaklaşımım, öne çıkan projeler, teknolojiler, deneyimim ve yazılarım var.",
+    "intro": "14 yılı aşkın süredir yazılım geliştiriyor, 9 yıldır mimari tasarlıyor, 5 yıldır ekip yönetiyorum. Yaklaşımım, projelerim, teknolojiler, deneyimim ve sertifikalarım bu sayfada.",
     "metaTitle": "Hakkımda — Huntay AzerTürk, Yazılım Mimarı",
-    "metaDescription": "Huntay AzerTürk: backend platformları, dağıtık sistemler ve uygulamalı yapay zekâ üzerine 14 yılı aşkın deneyime sahip yazılım mimarı. Projeler, deneyim, eğitim ve yazılar."
+    "metaDescription": "Huntay AzerTürk: 14 yılı aşkın deneyime sahip yazılım mimarı ve bilgi güvenliği uzmanı (OSCP, CEH). Projeler, deneyim, eğitim ve yazılar."
+  },
+  "PackageGroups": {
+    "homeTitle": "Neyle ilgileniyorsunuz?",
+    "homeSubtitle": "İki uzmanlık alanı ve satış ekipleri için hazır bir çözüm.",
+    "homeLink": "İncele",
+    "step": "{number}. adım",
+    "transformation": {
+      "eyebrow": "Yapay zekâ dönüşümü",
+      "title": "Yavaş işleri hızlandırın",
+      "text": "En çok zaman ya da para kaybettiren süreci buluyor, yapay zekâ ile canlıya alıyor ve sonucu ölçüyoruz. Adımlar sırayla ilerler, her adımdan sonra durabilirsiniz."
+    },
+    "architecture": {
+      "eyebrow": "Yazılım mimarisi",
+      "title": "Sağlam bir temel kurun",
+      "text": "Yazılımınızın, bulut harcamanızın ve teknik kararlarınızın arkasında kıdemli bir mimar. İhtiyacınıza göre tek bir inceleme ya da düzenli destek."
+    },
+    "solutions": {
+      "eyebrow": "Hazır çözüm",
+      "title": "Müşteri aramayı yapay zekâya bırakın",
+      "text": "Hedefinize uyan firmaları bulan, karar vericiyi araştıran ve ilk mesajı onayınıza hazırlayan yapay zekâ asistanı."
+    }
   }
 }

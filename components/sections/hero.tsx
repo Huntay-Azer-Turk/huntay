@@ -16,9 +16,11 @@ export async function Hero() {
       id="hero"
       className="relative border-b border-border"
     >
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="bg-grid absolute inset-0 opacity-40" />
-        <div className="absolute -left-40 top-20 h-72 w-72 rounded-full bg-accent/10 blur-3xl" />
+      {/* Görsel yalnız koyu temada: açık temada fotoğrafın siyahı metni okunmaz yapıyor. */}
+      <div className="hero-backdrop pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
+        <Image src="/images/hero.webp" alt="" fill priority sizes="100vw" className="object-cover object-right" />
+        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/50 md:via-background/70 md:to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/40" />
       </div>
       <div className="relative mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32">
         <div className="relative z-10 mb-8">
@@ -37,21 +39,20 @@ export async function Hero() {
           {t("eyebrow")}
         </p>
         {/* H1 isimle başlar: sayfanın ana varlığı (entity) kişinin kendisi. */}
-        <h1 className="max-w-full min-w-0 text-balance break-words text-2xl font-semibold tracking-tight text-foreground sm:text-3xl md:max-w-4xl md:text-4xl lg:text-5xl">
+        <h1 className="max-w-full min-w-0 text-balance break-words text-3xl font-semibold tracking-tight text-foreground sm:text-4xl md:max-w-3xl md:text-5xl lg:text-6xl">
           <span className="mb-3 block text-xl font-medium tracking-normal text-accent sm:text-2xl">
             {siteConfig.name}
           </span>
           <span className="sr-only"> — </span>
           {t("role")}
         </h1>
-        <p className="mt-4 max-w-full min-w-0 text-balance text-xl font-medium leading-snug text-muted-foreground sm:text-2xl md:max-w-4xl md:text-3xl">
+        <p className="mt-4 max-w-full min-w-0 text-balance text-xl font-medium leading-snug text-muted-foreground sm:text-2xl md:max-w-3xl md:text-3xl">
           {t("valueProp")}
         </p>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">
           {heroLead[locale]}
         </p>
-        {/* 11 Kasım 2026: tek ana eylem (görüşme) + paketler; sosyal ve asistan bağlantıları İletişim bölümünde ve alt bilgide.
-            12 Kasım 2026: öz geçmiş kipinde (lib/site-mode.ts) LinkedIn ve iletişim. */}
+        {/* Tek ana eylem (görüşme) ve paketler; öz geçmiş kipinde (lib/site-mode.ts) LinkedIn ve iletişim. */}
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
           {SELLING_ENABLED ? (
             <SalesActions ctaBook={t("ctaBook")} ctaPackages={t("ctaPackages")} />

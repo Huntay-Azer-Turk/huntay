@@ -1,13 +1,11 @@
 import { Link } from "@/i18n/navigation";
 import { buttonPrimary, buttonSecondary } from "@/lib/ui";
-import { ArrowRight, CalendarClock, Headset } from "lucide-react";
+import { ArrowRight, CalendarClock, Timer } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 /**
- * Ana sayfa "Nasıl çalışıyoruz" bölümü (11 Kasım 2026): üreticilerde yapay zekâ dönüşümü teknik servis ve help desk
- * asistanıyla başlar. Sıra: müşterinin derdi → üç adım (tarama, help desk pilotu, canlı kurulum) → kanıt.
- * Aynı gün (Huntay: "sitenin odak noktası tek bir şey"): diğer birimler bölümü kalktı (data/ai-units.ts'de duruyor).
- * Adımlar paketler sayfasındaki paket kimliklerine bağlanır (#id); paket D1'de pasifse bağlantı sayfanın başına düşer.
+ * Ana sayfa "Nasıl çalışıyoruz": tanıdık sorunlar, üç adım (tarama, ilk süreç, canlı kurulum) ve sonuç.
+ * Adımlar paketler sayfasındaki paket kimliklerine bağlanır (#id); paket kapalıysa bağlantı sayfanın başına düşer.
  */
 const STEPS = [
   { key: "step1", packageId: "ai-opportunity-scan" },
@@ -27,7 +25,7 @@ export async function AiPath() {
 
         <div className="mt-10 rounded-2xl border border-border bg-card p-6 sm:p-8">
           <h3 className="flex items-center gap-2 text-lg font-semibold text-foreground">
-            <Headset className="h-5 w-5 text-accent" aria-hidden />
+            <Timer className="h-5 w-5 text-accent" aria-hidden />
             {t("painTitle")}
           </h3>
           <ul className="mt-4 space-y-3">

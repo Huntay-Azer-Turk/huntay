@@ -1,188 +1,22 @@
-import { aiUnitOfferings } from "./ai-units";
+import { aiTransformation } from "./service-ai-transformation";
+import { softwareArchitecture } from "./service-software-architecture";
 import type { FaqItem, ServiceItem, StepItem } from "./types";
 
 /**
  * Hizmetler — /services, /services/<slug>, ana sayfa “Hizmetler” bölümü, JSON-LD (Service, OfferCatalog),
  * sitemap, /llms.txt, Markdown sürümleri ve MCP bu tek kaynaktan beslenir.
  *
- * Yapı (Kasım 2026): 3 uzmanlık alanı (pillar) + Fractional CTO çalışma modeli (model) + alanların
- * derinlemesine alt sayfaları (deep-dive). Kaldırılan eski hizmet adresleri ve MCP'nin donmuş slug listesi
- * data/catalog.ts'deki uyumluluk katmanında yeni sayfalara eşlenir — bir hizmeti silerken oraya da bakın.
+ * Yapı (24 Aralık 2026): iki görünen alan (yapay zekâ dönüşümü, yazılım mimarisi) kendi dosyalarında. Aşağıda kalan
+ * bulut, güvenlik, IoT, mikroservis ve fractional CTO hizmetleri gizlidir (data/catalog.ts); eski bağlantılar için durur.
  *
- * Sayılar (75%, 30–70%, 10.000+ ...) yalnızca sitede zaten yer alan vaka çalışmalarından alınmıştır.
+ * Sayılar yalnızca sitede zaten yer alan vaka çalışmalarından alınmıştır.
  */
 export const services: ServiceItem[] = [
-  /* ------------------------------------------------------------------ */
-  /* Alan 1 — Yapay zeka                                                 */
-  /* ------------------------------------------------------------------ */
-  {
-    slug: "ai-agents",
-    role: "pillar",
-    icon: "bot",
-    // 11 Kasım 2026: tek görünen hizmet (slug MCP için aynı kaldı). Akşam (Huntay: "sitenin odak noktası tek bir şey"):
-    // yalnız teknik servis ve help desk asistanı; diğer birimler anılmıyor.
-    title: {
-      en: "Technical Service & Help Desk AI Assistant for Manufacturers",
-      tr: "Üreticiler için Teknik Servis ve Help Desk Asistanı",
-    },
-    metaTitle: {
-      en: "AI Technical Service & Help Desk Assistant for Manufacturers",
-      tr: "Üreticiler için Yapay Zekâ Teknik Servis ve Help Desk Asistanı",
-    },
-    tagline: {
-      en: "Answers your dealers', technicians' and users' repetitive fault and documentation questions from your own manuals, without replacing your software.",
-      tr: "Bayilerinizin, teknisyenlerinizin ve kullanıcılarınızın tekrarlı arıza ve doküman sorularını, yazılımınızı değiştirmeden kendi kılavuzlarınızla yanıtlar.",
-    },
-    summary: {
-      en: "Your central team's time goes to the same fault, installation and usage questions from dealers, technicians and users. The assistant answers them from your own manuals, service bulletins and past tickets, opens a ticket and hands over to your team when needed, and works alongside your ERP and service software instead of replacing them. It starts with a fixed-price opportunity scan, goes live on one channel in a 3-week pilot, and moves to a production rollout once the results are measured.",
-      tr: "Merkez ekibinizin vakti bayilerden, teknisyenlerden ve kullanıcılardan gelen aynı arıza, kurulum ve kullanım sorularına gidiyor. Asistan bunları kendi kılavuzlarınız, teknik bültenleriniz ve geçmiş taleplerinizle yanıtlar; gerekince arıza kaydı açıp ekibinize devreder; ERP ve servis yazılımlarınızın yerine geçmez, yanında çalışır. Sabit fiyatlı bir fırsat taramasıyla başlar, 3 haftalık pilotla tek kanalda canlıya alınır, sonuç ölçülünce canlı kuruluma geçilir.",
-    },
-    metaDescription: {
-      en: "AI technical service and help desk assistant for manufacturers with dealer and service networks: answers repetitive fault and documentation questions from your own manuals. Scan, 3-week pilot, production rollout.",
-      tr: "Bayi ve servis ağı olan üreticiler için yapay zekâ teknik servis ve help desk asistanı: tekrarlı arıza ve doküman sorularını kendi kılavuzlarınızla yanıtlar. Tarama, 3 haftalık pilot, canlı kurulum.",
-    },
-    offerings: [
-      {
-        id: "ai-scan",
-        title: { en: "AI opportunity scan", tr: "Yapay zekâ fırsat taraması" },
-        body: {
-          en: "Which questions reach your central team most often, how ready your manuals and ticket data are, and the expected impact of the assistant.",
-          tr: "Merkez ekibinize en sık hangi soruların geldiği, kılavuz ve talep verinizin ne kadar hazır olduğu ve asistanın beklenen etkisi.",
-        },
-        packageId: "ai-opportunity-scan",
-      },
-      // 11 Kasım 2026: birim tek kaynaktan (data/ai-units.ts); akşamdan beri yalnız teknik servis ve help desk.
-      ...aiUnitOfferings(),
-      {
-        id: "ai-measure",
-        title: { en: "Measurement & improvement", tr: "Ölçüm ve iyileştirme" },
-        body: {
-          en: "Before/after metrics, conversation analytics and regular improvement rounds, so you can see what each change actually delivered.",
-          tr: "Önce/sonra ölçümleri, konuşma analitiği ve düzenli iyileştirme turları; böylece her değişikliğin gerçekte ne kazandırdığını görürsünüz.",
-        },
-      },
-    ],
-    forWhom: [
-      {
-        en: "Manufacturers and distributors whose dealers and service points keep asking headquarters the same questions",
-        tr: "Bayileri ve servis noktaları merkeze sürekli aynı soruları soran üretici ve distribütörler",
-      },
-      {
-        en: "Technical service and support teams answering the same fault and usage questions every day",
-        tr: "Her gün aynı arıza ve kullanım sorularını yanıtlayan teknik servis ve destek ekipleri",
-      },
-      {
-        en: "Companies whose manuals, service bulletins and past tickets are scattered and known by only a few people",
-        tr: "Kılavuzları, teknik bültenleri ve geçmiş talepleri dağınık olan, doğru cevabı yalnız birkaç kişinin bildiği şirketler",
-      },
-      {
-        en: "Manufacturers that want results without hiring an AI team or replacing their software",
-        tr: "Yapay zekâ ekibi kurmadan ve yazılımını değiştirmeden sonuç almak isteyen üreticiler",
-      },
-    ],
-    deliverables: [
-      {
-        en: "Use-case analysis and ROI-driven prioritization",
-        tr: "Kullanım senaryosu analizi ve getiriye göre önceliklendirme",
-      },
-      {
-        en: "A working AI agent connected to your data (RAG) and tools",
-        tr: "Verilerinize (RAG) ve araçlarınıza bağlı, çalışan bir yapay zeka ajanı",
-      },
-      {
-        en: "Channels: dealer portal, WhatsApp, website chat, email or your service system",
-        tr: "Kanallar: bayi portalı, WhatsApp, web sitesi sohbeti, e-posta veya servis sisteminiz",
-      },
-      {
-        en: "Human handover, guardrails and conversation analytics",
-        tr: "İnsana devir, güvenlik sınırları (guardrails) ve konuşma analitiği",
-      },
-      {
-        en: "Deployment, monitoring, team training and continuous improvement",
-        tr: "Canlıya alma, izleme, ekip eğitimi ve sürekli iyileştirme",
-      },
-    ],
-    useCases: [
-      {
-        en: "A dealer asks what a fault code means; the assistant answers from the manual and service bulletin, with the page reference",
-        tr: "Bayi bir arıza kodunun ne anlama geldiğini sorar; asistan kılavuz ve teknik bültenden, sayfa kaynağıyla yanıtlar",
-      },
-      {
-        en: "A field technician asks for installation or replacement steps for a specific model",
-        tr: "Sahadaki teknisyen belirli bir modelin kurulum ya da parça değişim adımlarını sorar",
-      },
-      {
-        en: "When the answer isn't in the documents, the assistant opens a ticket and hands it to your team with the full context",
-        tr: "Cevap dokümanlarda yoksa asistan arıza kaydı açar ve tüm bağlamıyla ekibinize devreder",
-      },
-      {
-        en: "Repeated questions show which manuals are missing or unclear, so your team can fix them",
-        tr: "Tekrarlanan sorular hangi kılavuzun eksik ya da anlaşılmaz olduğunu gösterir; ekibiniz düzeltebilir",
-      },
-    ],
-    tech: [
-      "LangChain",
-      "LangGraph",
-      "RAG",
-      "Vector databases",
-      "Dialogflow CX",
-      "Chatwoot",
-      "WhatsApp Business API",
-      "REST APIs",
-      "Python",
-      "GCP",
-    ],
-    relatedCases: ["ai-ops"],
-    faq: [
-      {
-        id: "sme-start",
-        question: {
-          en: "Why start with technical service and the help desk?",
-          tr: "Neden teknik servis ve help desk'ten başlıyorsunuz?",
-        },
-        answer: {
-          en: "Because the result is visible fastest there and the data is already in your hands: manuals, service bulletins and past tickets. The assistant takes the repetitive questions off your central team within weeks, and the effect can be measured in resolution time.",
-          tr: "Çünkü sonuç en hızlı orada görülür ve veri zaten elinizdedir: kılavuzlar, teknik bültenler ve geçmiş talepler. Asistan birkaç hafta içinde tekrarlı soruları merkez ekibinizin üzerinden alır; etkisi çözüm süresiyle ölçülebilir.",
-        },
-      },
-      {
-        id: "ai-agents-data",
-        question: {
-          en: "What does an AI agent need to work well?",
-          tr: "Bir yapay zeka ajanının iyi çalışması için ne gerekir?",
-        },
-        answer: {
-          en: "Clear use cases and access to the right knowledge: documents, FAQs, product data or ERP records. I start by mapping these sources, then build retrieval (RAG) so answers are grounded in your own data instead of the model's guesses.",
-          tr: "Net kullanım senaryoları ve doğru bilgiye erişim: dokümanlar, SSS'ler, ürün verileri veya ERP kayıtları. Önce bu kaynakları haritalıyor, ardından cevapların modelin tahminlerine değil sizin verilerinize dayanması için arama altyapısını (RAG) kuruyorum.",
-        },
-      },
-      {
-        id: "ai-agents-team",
-        question: {
-          en: "Will an AI agent replace my support team?",
-          tr: "Yapay zeka ajanı destek ekibimin yerini mi alır?",
-        },
-        answer: {
-          en: "No. It handles repetitive questions and routes complex or sensitive cases to people with full context. In different projects, this approach improved help desk workload and response times by 30–70%.",
-          tr: "Hayır. Tekrarlayan soruları üstlenir, karmaşık veya hassas durumları tüm bağlamıyla insanlara aktarır. Farklı projelerde bu yaklaşımla help desk iş yükü ve yanıt süreleri %30–70 iyileşti.",
-        },
-      },
-      {
-        id: "sme-replace",
-        question: {
-          en: "Do we need to replace our existing software?",
-          tr: "Mevcut yazılımlarımızı değiştirmemiz gerekir mi?",
-        },
-        answer: {
-          en: "No. The assistant works alongside your ERP, service software and dealer portal and reads from them; your team keeps using the tools it knows.",
-          tr: "Hayır. Asistan ERP'nizin, servis yazılımınızın ve bayi portalınızın yanında çalışır ve onlardan okur; ekibiniz bildiği araçları kullanmaya devam eder.",
-        },
-      },
-    ],
-  },
+  aiTransformation,
+  softwareArchitecture,
 
   /* ------------------------------------------------------------------ */
-  /* Alan 2 — Bulut, IoT ve mimari                                       */
+  /* Gizli — Bulut, IoT ve mimari                                       */
   /* ------------------------------------------------------------------ */
   {
     slug: "cloud-devops",
@@ -658,8 +492,8 @@ export const services: ServiceItem[] = [
         tr: "İşe alım desteği, ekip yapısı ve mühendislik süreçleri",
       },
       {
-        en: "Security-first practices (CEH certified)",
-        tr: "Güvenlik öncelikli uygulamalar (CEH sertifikalı)",
+        en: "Security-first practices (OSCP, CEH certified)",
+        tr: "Güvenlik öncelikli uygulamalar (OSCP, CEH sertifikalı)",
       },
     ],
     useCases: [
@@ -968,16 +802,16 @@ export const engagementModels: StepItem[] = [
     id: "workshop-audit",
     title: { en: "AI opportunity scan", tr: "Yapay zekâ fırsat taraması" },
     body: {
-      en: "A fixed-price scan for the technical service and help desk. You get a written report, pilot scope and success criteria.",
-      tr: "Teknik servis ve help desk için sabit fiyatlı tarama. Yazılı rapor, pilot kapsamı ve başarı ölçütleri alırsınız.",
+      en: "A fixed-price review. You get a written report, the first process to start with and success criteria.",
+      tr: "Sabit fiyatlı bir inceleme. Yazılı rapor, başlanacak ilk süreç ve başarı ölçütleri alırsınız.",
     },
   },
   {
     id: "project-delivery",
     title: { en: "Pilot and production rollout", tr: "Pilot ve canlı kurulum" },
     body: {
-      en: "First a pilot on one channel, then a production rollout once the results are measured: with your own manuals, without replacing your ERP or service software, together with your team or as a complete package.",
-      tr: "Önce tek kanalda pilot, sonuç ölçülünce canlı kurulum: kendi kılavuzlarınızla, ERP ve servis yazılımınızı değiştirmeden; ekibinizle birlikte ya da anahtar teslim.",
+      en: "First a pilot in one process, then a production rollout once the results are measured: without replacing your software, together with your team or as a complete package.",
+      tr: "Önce tek süreçte pilot, sonuç ölçülünce canlı kurulum: yazılımınızı değiştirmeden, ekibinizle birlikte ya da anahtar teslim.",
     },
   },
 ];
@@ -1046,8 +880,8 @@ export const servicesFaq: FaqItem[] = [
       tr: "Küçük ve orta ölçekli işletmelerle (KOBİ) çalışıyor musunuz?",
     },
     answer: {
-      en: "Yes. Our packages are built for manufacturers and distributors with 10–500 employees and a dealer or service network that want results without building a large in-house AI team.",
-      tr: "Evet. Paketlerimiz, büyük bir yapay zekâ ekibi kurmadan sonuç almak isteyen, bayi ve servis ağı olan 10–500 çalışanlı üretici ve distribütörler için tasarlandı.",
+      en: "Yes. The packages are designed for companies with roughly 10–500 employees that want results without building a large in-house AI or software team.",
+      tr: "Evet. Paketler, büyük bir yapay zekâ ya da yazılım ekibi kurmadan sonuç almak isteyen, yaklaşık 10–500 çalışanlı firmalar için tasarlandı.",
     },
   },
   {
@@ -1068,8 +902,8 @@ export const servicesFaq: FaqItem[] = [
       tr: "Projeler nasıl fiyatlandırılıyor?",
     },
     answer: {
-      en: "Prices are listed on the packages page: the opportunity scan and the pilot have fixed prices, the production rollout a starting price that is finalized in a written proposal after the pilot. You always get a written proposal before any work starts.",
-      tr: "Fiyatlar paketler sayfasında yazar: fırsat taraması ve pilot sabit fiyatlı, canlı kurulum başlangıç fiyatlıdır ve pilottan sonra yazılı teklifle netleşir. Herhangi bir iş başlamadan önce her zaman yazılı bir teklif alırsınız.",
+      en: "Prices are listed on the packages page: the reviews and the pilot have fixed prices, the production rollout has a starting price, and work that depends on scope is quoted in writing. You always get a written proposal before any work starts.",
+      tr: "Fiyatlar paketler sayfasında yazar: incelemeler ve pilot sabit fiyatlı, canlı kurulum başlangıç fiyatlıdır; kapsama göre değişen işler için yazılı teklif verilir. Herhangi bir iş başlamadan önce her zaman yazılı bir teklif alırsınız.",
     },
   },
 ];

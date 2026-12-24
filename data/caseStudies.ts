@@ -1,4 +1,3 @@
-import { SELLING_ENABLED } from "@/lib/site-mode";
 import type { CaseStudy } from "./types";
 
 export const caseStudies: CaseStudy[] = [
@@ -41,9 +40,6 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
-    // 11 Kasım 2026, Huntay: tek projenin "3 mühendisle 100.000 kullanıcı" anlatımı absürt duruyordu; sonuçlar Huntay'ın
-    // verdiği aralıklarla yazıldı. 12 Kasım 2026: öz geçmiş kipi — danışmanlık dili ("firmalarda kurduk") yerine proje
-    // anlatımı; oranlar aynı set. Kimlik aynı (#case-ai-ops).
     id: "ai-ops",
     title: {
       en: "AI-supported help desk system",
@@ -54,8 +50,8 @@ export const caseStudies: CaseStudy[] = [
       tr: "Bayi, teknisyen ve kullanıcılardan gelen tekrarlı arıza ve doküman sorularını kılavuzlar ve geçmiş taleplerle yanıtlayan, LangChain, LangGraph ve RAG tabanlı bir destek sistemi tasarladım; GCP üzerinde Dialogflow CX, Chatwoot ve WhatsApp ile entegre ettim.",
     },
     result: {
-      en: "Across different projects, help desk workload and response times improved by 30–70% and customer satisfaction by 15–40%, with a 10–30% improvement in costs and sales.",
-      tr: "Farklı projelerde help desk iş yükü ve yanıt süreleri %30–70, müşteri memnuniyeti %15–40 iyileşti; maliyet ve satışlarda %10–30 iyileşme sağlandı.",
+      en: "Repeated questions no longer wait for the head office. In similar companies, processes improved by 30–60%.",
+      tr: "Tekrarlanan sorular artık merkezde sıra beklemiyor. Benzer firmalarda süreçler %30–60 iyileşti.",
     },
     tags: {
       en: "Help desk · RAG · LangGraph · Dialogflow CX",
@@ -120,23 +116,23 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
-    // 8 Aralık 2026: kişisel projeler (öz geçmişteki "Own projects" ile aynı). Satış kipinde görünmez (SITE_CASE_IDS).
-    id: "lead-radar",
+    // Kişisel projeler. Bu proje sitede ürün adıyla geçer (Huntay, 24 Aralık 2026: "o isimle değil").
+    id: "sales-development-agent",
     title: {
-      en: "Lead Radar: a research pipeline that proves what it finds",
-      tr: "Lead Radar: bulduğunu kanıtlayan araştırma hattı",
+      en: "AI Sales Development Agent: finds the right companies every day",
+      tr: "Yapay Zekâ Müşteri Bulma Asistanı: her gün doğru firmaları bulur",
     },
     action: {
-      en: "A personal project. I built a pipeline driven by campaign files: it finds companies or products that match a brief, reads the sources and lets a local model extract the facts. Filtering, verification and scoring are plain code and configuration; the model only reads.",
-      tr: "Kişisel bir proje. Kampanya dosyalarıyla yönetilen bir hat kurdum: tarife uyan firmaları ya da ürünleri bulur, kaynakları okur ve bilgiyi yerel bir modele çıkarttırır. Eleme, doğrulama ve puanlama düz kod ve ayardır; model yalnızca okur.",
+      en: "I built a system that finds companies matching a target, reads their own sources, checks each fact and drafts a first message for approval. Targets and rules change from settings, without code.",
+      tr: "Hedefe uyan firmaları bulan, kaynaklarını okuyan, her bilgiyi doğrulayan ve ilk mesajı onaya hazırlayan bir sistem kurdum. Hedef ve kurallar kod yazmadan ayardan değişir.",
     },
     result: {
-      en: "A fact is kept only if its quote is found on the source page. Thirteen packages in one repository, every outside service behind an interface, PostgreSQL and RabbitMQ on Docker, and a local model on my own GPU machine.",
-      tr: "Bir bilgi ancak alıntısı kaynak sayfada bulunuyorsa tutulur. Tek depoda on üç paket, her dış servis bir arayüzün arkasında; Docker üzerinde PostgreSQL ve RabbitMQ, kendi GPU makinemde yerel model.",
+      en: "A fact is kept only if it is found on the source page. Follow-ups and replies are collected on one screen.",
+      tr: "Bir bilgi ancak kaynak sayfada bulunuyorsa tutulur. Takipler ve yanıtlar tek ekranda toplanır.",
     },
     tags: {
-      en: "Own project · Python · FastAPI · PostgreSQL · RabbitMQ · Ollama",
-      tr: "Kişisel proje · Python · FastAPI · PostgreSQL · RabbitMQ · Ollama",
+      en: "Own product · AI SDR · B2B sales",
+      tr: "Kendi ürünüm · AI SDR · B2B satış",
     },
   },
   {
@@ -160,13 +156,6 @@ export const caseStudies: CaseStudy[] = [
   },
 ];
 
-/**
- * Sitede gösterilen vakalar (11 Kasım 2026, Huntay: "sitenin odak noktası tek bir şey; her şey yapan izleniminden
- * çıkıyoruz"). Yalnız teknik servis ve help desk asistanını kanıtlayan vaka. Diğerleri silinmedi: MCP search/fetch
- * (lib/content.ts) dizin onayına kadar aynı kalır.
- */
-export const SITE_CASE_IDS = ["ai-ops"] as const;
-/** 12 Kasım 2026: öz geçmiş kipinde (lib/site-mode.ts) bütün projeler. */
-export const siteCaseStudies: CaseStudy[] = SELLING_ENABLED
-  ? caseStudies.filter((item) => (SITE_CASE_IDS as readonly string[]).includes(item.id))
-  : caseStudies;
+/** Ana sayfadaki üç örnek: destek, raporlama ve saha platformu. Bütün projeler /about sayfasında. */
+const HOME_CASE_IDS: readonly string[] = ["ai-ops", "enmos-meta", "iot-cloud"];
+export const homeCaseStudies: CaseStudy[] = caseStudies.filter((item) => HOME_CASE_IDS.includes(item.id));

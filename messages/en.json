@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "Huntay AzerTürk — Software Architect",
-    "description": "Huntay AzerTürk: software architect with 14+ years of experience in backend platforms, distributed systems and applied AI. Microservices, cloud and IoT platforms, RAG and agent-based systems."
+    "title": "Huntay AzerTürk — Software Architect | AI Transformation",
+    "description": "Huntay AzerTürk is a software architect who speeds up company processes with AI. AI transformation and software architecture: opportunity scan, pilot, production rollout. 14+ years."
   },
   "Nav": {
     "about": "About",
@@ -23,9 +23,9 @@
   "Hero": {
     "eyebrow": "Istanbul, Turkey",
     "role": "Software Architect",
-    "valueProp": "14+ years designing and building backend platforms, distributed systems and applied AI.",
-    "ctaBook": "Book an assessment call",
-    "ctaPackages": "Packages & pricing",
+    "valueProp": "AI transformation and better business efficiency.",
+    "ctaBook": "Book an intro call",
+    "ctaPackages": "See the packages",
     "linkChatgpt": "Open in ChatGPT",
     "linkClaude": "Claude & other assistants",
     "ctaAssessment": "Free AI maturity test",
@@ -43,21 +43,21 @@
     "philosophyTitle": "Simple and cost-effective",
     "academicTitle": "Academic lens",
     "securityTitle": "Security-first architecture",
-    "aiTitle": "Applied AI — proven delivery",
+    "aiTitle": "What I've done with AI",
     "researchTitle": "Writing & research",
     "disciplineTitle": "Discipline as a system",
     "partnerTitle": "How I work"
   },
   "Metrics": {
-    "title": "Proof in numbers",
-    "subtitle": "Outcomes engineered, not buzzwords."
+    "title": "In numbers",
+    "subtitle": "Results and experience."
   },
   "Cases": {
     "title": "Projects",
-    "subtitle": "Selected work: the problem, what was done and the outcome.",
+    "subtitle": "The problem, the work and the result.",
     "action": "Action",
     "result": "Outcome",
-    "allProjects": "About and experience"
+    "allProjects": "All projects and experience"
   },
   "Stack": {
     "title": "Technical stack",
@@ -78,7 +78,7 @@
   },
   "BookPage": {
     "metaTitle": "Book a Call | Huntay AzerTürk",
-    "metaDescription": "Book a 30-minute assessment call with Huntay AzerTürk about an AI technical service and help desk assistant that answers your dealer and service questions.",
+    "metaDescription": "Book a 30-minute intro call with Huntay AzerTürk about AI transformation or software architecture.",
     "eyebrow": "Intro call · 30 min",
     "title": "Book a call",
     "intro": "Pick a time that works for you. In 30 minutes we'll pin down your current bottleneck, what it costs your company in time and money, and your goals.",
@@ -110,7 +110,7 @@
     "openInChatgpt": "Open in ChatGPT",
     "packageNotePrefix": "Interested in",
     "selectedPackage": "Selected package",
-    "capacity": "Because I do every engagement myself, I take on at most 2 new scans a month and only 1 pilot or production rollout at a time."
+    "capacity": "I work on every project personally, so I take on only a few at a time."
   },
   "Cta": {
     "title": "Let's talk about your project",
@@ -137,24 +137,18 @@
     "partOf": "This topic is part of {name}."
   },
   "ServicesPage": {
-    "metaTitle": "Technical Service & Help Desk Assistant | Huntay AzerTürk",
-    "metaDescription": "AI technical service and help desk assistant for manufacturers with dealer and service networks: answers repetitive fault and documentation questions from your own manuals. Scan, 3-week pilot, production rollout.",
-    "eyebrow": "What we do",
-    "title": "Technical service & help desk assistant for manufacturers",
-    "intro": "We use AI to answer the repetitive fault and documentation questions from your dealers, technicians and users from your own manuals, without replacing your existing software. That is all we do.",
+    "metaTitle": "AI Transformation & Software Architecture | Huntay AzerTürk",
+    "metaDescription": "AI transformation and software architecture services for companies: speeding up processes with AI, architecture and cloud cost reviews, renewing legacy systems.",
+    "eyebrow": "Services",
+    "title": "AI transformation and software architecture",
+    "intro": "We speed up your processes with AI and keep the software underneath solid and ready for it.",
     "processTitle": "How we work",
     "processSubtitle": "A simple, transparent process from first call to production.",
-    "faqTitle": "Questions about working together",
-    "leadEyebrow": "Our single focus",
-    "leadPackages": "Packages & pricing",
-    "leadStep1": "Opportunity scan: in 5 business days, the most frequent questions, data readiness and expected return.",
-    "leadStep2": "Pilot: on one channel with your own manuals, live in 3 weeks; we measure the share of questions answered automatically and resolution time.",
-    "leadStep3": "Production rollout: connected to your dealer portal, WhatsApp, email and service system, with team training and support.",
-    "aiDetails": "Scope, deliverables and FAQ"
+    "faqTitle": "Questions about working together"
   },
   "ServicesSection": {
-    "title": "Service areas",
-    "subtitle": "Our single focus: a technical service and help desk assistant for manufacturers with dealer and service networks.",
+    "title": "Areas of expertise",
+    "subtitle": "Two areas, one goal: less manual work, faster results.",
     "details": "Details",
     "viewAll": "All areas and services",
     "book": "Book a call",
@@ -173,7 +167,7 @@
   },
   "Contact": {
     "title": "Contact",
-    "subtitle": "Reach me on LinkedIn, by email or by phone.",
+    "subtitle": "Which task takes the most time in your company? Write to me and let's talk about where to start.",
     "book": "Book a call",
     "linkedin": "LinkedIn",
     "medium": "Medium",
@@ -257,32 +251,24 @@
   },
   "PackagesPage": {
     "metaTitle": "Packages & Pricing | Huntay AzerTürk",
-    "metaDescription": "Technical service & help desk assistant packages for manufacturers: AI opportunity scan, 3-week pilot and production rollout. Prices and scope.",
+    "metaDescription": "AI transformation and software architecture packages: opportunity scan, first process pilot, production rollout, architecture review, part-time software architect. Scope and prices.",
     "eyebrow": "Packages & pricing",
     "title": "Clear scope, clear price",
-    "intro": "Start with a fixed-scope review; once it's clear what needs doing and in what order, we implement it together.",
-    "featured": "Featured",
+    "intro": "You know what you get, how long it takes and what it costs from the start. Work that depends on scope is quoted in writing.",
     "from": "Starting at",
     "choose": "Choose this package",
-    "aboutService": "About the service",
     "empty": "Packages are being updated. Book a call and I'll send a proposal that fits your needs.",
     "noteCustom": "For work that doesn't fit a package, I send a written proposal after a free 30-minute call.",
     "noteTerms": "Prices exclude taxes. Scope is agreed in writing before work starts.",
     "serviceTitle": "Packages for this service",
     "serviceSubtitle": "Start right away with a clear scope and price.",
     "allPackages": "All packages",
-    "showcaseTitle": "Technical service & help desk assistant",
-    "showcaseSubtitle": "Start with an opportunity scan, see the assistant live on one channel in 3 weeks, then move to a production rollout once it works.",
-    "pillar_security-quick-scan": "Security",
-    "pillar_architecture-cloud-review": "Cloud & IoT",
-    "pillar_ai-agent-pilot": "Step 2",
-    "moreTitle": "Infrastructure, security and ongoing advisory",
-    "moreSubtitle": "Reviews that strengthen the foundation of the transformation, and longer engagements.",
-    "guaranteeTitle": "Diagnosis guarantee",
-    "guaranteeText": "For the opportunity scan: if we can't deliver at least 5 actionable, prioritized findings specific to you, we refund the full fee. If we continue together, the fee is credited toward the next step as noted on each package.",
-    "noteCapacity": "Capacity: because I work on every engagement personally, I take at most 2 new scans a month and only 1 pilot or rollout at a time.",
-    "pillar_ai-opportunity-scan": "Step 1",
-    "pillar_ai-production-rollout": "Step 3"
+    "moreTitle": "Other packages",
+    "guaranteeTitle": "Refund guarantee on the opportunity scan",
+    "guaranteeText": "If the opportunity scan doesn't give you at least 3 actionable opportunities specific to your company, we refund the full fee.",
+    "noteCapacity": "I work on every project personally, so I take on only a few at a time.",
+    "onRequest": "On request",
+    "askForQuote": "Ask for a quote"
   },
   "Assessment": {
     "free": "Free",
@@ -321,22 +307,22 @@
   },
   "AiPath": {
     "eyebrow": "How we work",
-    "title": "Let AI answer your dealer and service questions",
-    "subtitle": "The data is already in your hands: manuals, service bulletins and past tickets. The assistant works with them, and your software stays as it is.",
+    "title": "One process first, then the whole company",
+    "subtitle": "We don't start AI with a big project but with the work that costs you the most. We don't move to the next step before measuring the result.",
     "painTitle": "Sound familiar?",
-    "pain1": "Do your dealers and customers keep asking the same fault and how-to questions, tying your engineers up on the phone?",
-    "pain2": "Are manuals, service bulletins and price lists lost in folders, with only a few people knowing the right answer?",
-    "pain3": "Do new dealers and technicians ask headquarters about everything, with someone writing the same answer from scratch each time?",
+    "pain1": "Does your team read the same data in one place and type it into another every day?",
+    "pain2": "Are customers waiting for answers, sales for quotes and management for reports?",
+    "pain3": "As the business grows, is the answer always one more hire?",
     "stepsTitle": "In three steps",
-    "step1Title": "1. Discovery & opportunity scan",
-    "step1Text": "A short assessment call, then a report in 5 business days ranking the processes with the highest return.",
-    "step2Title": "2. Technical service & help desk assistant pilot",
-    "step2Text": "An assistant that answers questions from dealers, technicians and users from your own manuals; live on one channel in 3 weeks without changing your existing software.",
+    "step1Title": "1. Opportunity scan",
+    "step1Text": "In 5 business days we find and rank the processes where AI pays off most.",
+    "step2Title": "2. First process pilot",
+    "step2Text": "One chosen process goes live in 3 weeks and is measured before and after.",
     "step3Title": "3. Production rollout",
-    "step3Text": "Once the pilot works, a production rollout connected to your dealer portal, WhatsApp, email and service system, with team training and support.",
-    "proof": "Across projects, help desk workload and response times improved by 30–70% and customer satisfaction by 15–40%, with a 10–30% improvement in costs and sales.",
-    "book": "Book an assessment call",
-    "packages": "Packages & pricing"
+    "step3Text": "The solution that worked is connected to your systems and rolled out to your teams.",
+    "proof": "In similar companies, we improved processes by 30–60% with AI, cloud and infrastructure changes.",
+    "book": "Book an intro call",
+    "packages": "Packages and prices"
   },
   "Expertise": {
     "eyebrow": "Expertise",
@@ -350,8 +336,29 @@
   },
   "AboutPage": {
     "title": "About",
-    "intro": "Huntay AzerTürk is a software architect with 14+ years of experience. This page covers my approach, selected projects, technologies, experience and writing.",
+    "intro": "I have been building software for over 14 years, designing architecture for 9 and leading teams for 5. My approach, projects, technologies, experience and certifications are on this page.",
     "metaTitle": "About — Huntay AzerTürk, Software Architect",
-    "metaDescription": "Huntay AzerTürk: software architect with 14+ years in backend platforms, distributed systems and applied AI. Projects, experience, education and writing."
+    "metaDescription": "Huntay AzerTürk: software architect and information security specialist (OSCP, CEH) with 14+ years of experience. Projects, experience, education and writing."
+  },
+  "PackageGroups": {
+    "homeTitle": "What do you need?",
+    "homeSubtitle": "Two areas of expertise and a ready-made solution for sales teams.",
+    "homeLink": "Learn more",
+    "step": "Step {number}",
+    "transformation": {
+      "eyebrow": "AI transformation",
+      "title": "Speed up the slow work",
+      "text": "We find the process that costs you the most time or money, put AI to work on it and measure the result. The steps follow each other, and you can stop after any of them."
+    },
+    "architecture": {
+      "eyebrow": "Software architecture",
+      "title": "Build on solid ground",
+      "text": "A senior architect behind your software, your cloud spend and your technical decisions. A single review or regular support, as you need."
+    },
+    "solutions": {
+      "eyebrow": "Ready-made solution",
+      "title": "Let AI find your next customers",
+      "text": "An AI agent that finds companies matching your target, researches the decision maker and drafts the first message for your approval."
+    }
   }
 }
