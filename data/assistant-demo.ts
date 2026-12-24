@@ -1,8 +1,7 @@
 import type { AppLocale } from "@/lib/seo";
 
 export type DemoVideo = {
-  /** public/videos altındaki dosya adı; app/api/videos/[file] üzerinden sunulur. */
-  file: string;
+  src: string;
   poster: string;
   width: number;
   height: number;
@@ -15,11 +14,9 @@ export type DemoVideo = {
  */
 export const assistantDemoVideos: Partial<Record<AppLocale, DemoVideo>> = {
   tr: {
-    file: "assistant-demo-tr.mp4",
+    src: "/videos/assistant-demo-tr.mp4",
     poster: "/videos/assistant-demo-tr.webp",
     width: 1080,
     height: 1920,
   },
 };
-
-export const demoVideoFiles = Object.values(assistantDemoVideos).map((video) => video.file);

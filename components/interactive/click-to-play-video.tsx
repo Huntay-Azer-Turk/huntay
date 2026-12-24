@@ -20,7 +20,7 @@ function startPlayback(video: HTMLVideoElement | null) {
 /** Önce yalnız kapak yüklenir; video dosyası ziyaretçi oynat düğmesine basınca istenir ve sesli başlar. */
 export function ClickToPlayVideo({ video, label, playLabel }: Props) {
   const [isPlaying, setIsPlaying] = useState(false);
-  const { file, poster, width, height } = video;
+  const { src, poster, width, height } = video;
 
   return (
     <div
@@ -31,7 +31,7 @@ export function ClickToPlayVideo({ video, label, playLabel }: Props) {
         <video
           ref={startPlayback}
           className="h-full w-full"
-          src={`/api/videos/${file}`}
+          src={src}
           poster={poster}
           aria-label={label}
           controls
