@@ -14,7 +14,7 @@ export const privacySections: LegalSection[] = [
     body: [
       {
         en: "This website (huntayazerturk.com) and its AI assistant integration are run by Huntay AzerTürk, Istanbul, Turkey. For any privacy question or request, email huntay.azerturk@gmail.com.",
-        tr: "Bu web sitesi (huntayazerturk.com) ve yapay zeka asistanı entegrasyonu Huntay AzerTürk (İstanbul, Türkiye) tarafından yürütülür. Gizlilikle ilgili her türlü soru ve talep için: huntay.azerturk@gmail.com.",
+        tr: "Bu web sitesi (huntayazerturk.com) ve yapay zekâ asistanı entegrasyonu Huntay AzerTürk (İstanbul, Türkiye) tarafından yürütülür. Gizlilikle ilgili her türlü soru ve talep için: huntay.azerturk@gmail.com.",
       },
     ],
   },
@@ -64,7 +64,7 @@ export const privacySections: LegalSection[] = [
     body: [
       {
         en: "Bookings are handled by Cal.com. When you book on the Book a call page or through an AI assistant, your name, email address, time zone and any notes you add are sent to Cal.com to create the booking and email you a confirmation. The meeting is added to my Google Calendar with a Google Meet link.",
-        tr: "Randevular Cal.com üzerinden yönetilir. Görüşme planla sayfasından veya bir yapay zeka asistanı üzerinden randevu aldığınızda adınız, e-posta adresiniz, saat diliminiz ve eklediğiniz notlar; randevuyu oluşturmak ve size onay e-postası göndermek için Cal.com'a iletilir. Görüşme, Google Meet linkiyle birlikte Google Takvimime eklenir.",
+        tr: "Randevular Cal.com üzerinden yönetilir. Görüşme planla sayfasından veya bir yapay zekâ asistanı üzerinden randevu aldığınızda adınız, e-posta adresiniz, saat diliminiz ve eklediğiniz notlar; randevuyu oluşturmak ve size onay e-postası göndermek için Cal.com'a iletilir. Görüşme, Google Meet linkiyle birlikte Google Takvimime eklenir.",
       },
       {
         en: "I use this information only to prepare for and hold the call and to follow up with you about it. It is never sold or shared for marketing.",
@@ -74,11 +74,11 @@ export const privacySections: LegalSection[] = [
   },
   {
     id: "ai-assistants",
-    title: { en: "AI assistants (MCP server)", tr: "Yapay zeka asistanları (MCP sunucusu)" },
+    title: { en: "AI assistants (MCP server)", tr: "Yapay zekâ asistanları (MCP sunucusu)" },
     body: [
       {
         en: "If you connect https://huntayazerturk.com/mcp to an AI assistant such as ChatGPT, Claude or Gemini, the assistant sends requests to this server on your behalf. The server needs no account, does not store your conversations and keeps no personal data itself: profile and service information comes from this website, free times are read from Cal.com, and your name, email and notes are passed to Cal.com only when you ask to book a call.",
-        tr: "https://huntayazerturk.com/mcp adresini ChatGPT, Claude veya Gemini gibi bir yapay zeka asistanına bağlarsanız, asistan sizin adınıza bu sunucuya istek gönderir. Sunucu hesap gerektirmez, sohbetlerinizi saklamaz ve kendisi kişisel veri tutmaz: profil ve hizmet bilgileri bu siteden gelir, boş saatler Cal.com'dan okunur; adınız, e-postanız ve notlarınız yalnızca randevu almak istediğinizde Cal.com'a iletilir.",
+        tr: "https://huntayazerturk.com/mcp adresini ChatGPT, Claude veya Gemini gibi bir yapay zekâ asistanına bağlarsanız, asistan sizin adınıza bu sunucuya istek gönderir. Sunucu hesap gerektirmez, sohbetlerinizi saklamaz ve kendisi kişisel veri tutmaz: profil ve hizmet bilgileri bu siteden gelir, boş saatler Cal.com'dan okunur; adınız, e-postanız ve notlarınız yalnızca randevu almak istediğinizde Cal.com'a iletilir.",
       },
       {
         en: "Your use of the assistant itself is governed by that provider's own privacy policy.",

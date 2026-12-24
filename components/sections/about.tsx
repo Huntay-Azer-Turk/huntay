@@ -1,7 +1,5 @@
 import {
   aboutAiProject,
-  aboutDiscipline,
-  aboutResearch,
   aboutSecurity,
   philosophy,
   strategicPartner,
@@ -17,8 +15,6 @@ export async function About() {
     { title: t("aiTitle"), body: aboutAiProject[locale] },
     { title: t("philosophyTitle"), body: philosophy[locale] },
     { title: t("securityTitle"), body: aboutSecurity[locale] },
-    { title: t("researchTitle"), body: aboutResearch[locale] },
-    { title: t("disciplineTitle"), body: aboutDiscipline[locale] },
   ];
 
   return (
@@ -28,7 +24,7 @@ export async function About() {
           {t("title")}
         </h2>
         <p className="mt-2 text-muted-foreground">{t("subtitle")}</p>
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           {blocks.map((b) => (
             <article
               key={b.title}

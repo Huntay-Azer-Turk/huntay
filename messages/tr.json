@@ -21,16 +21,19 @@
     "packages": "Paketler"
   },
   "Hero": {
-    "eyebrow": "İstanbul, Türkiye",
+    "eyebrow": "Yazılım Mimarı · İstanbul",
     "role": "Yazılım Mimarı",
     "valueProp": "Yapay zekâ dönüşümü ve firmalarda verimlilik artışı.",
     "ctaBook": "Tanışma görüşmesi planla",
-    "ctaPackages": "Paketleri incele",
+    "ctaPackages": "Paketler ve fiyatlar",
     "linkChatgpt": "ChatGPT'de aç",
     "linkClaude": "Claude ve diğer asistanlar",
     "ctaAssessment": "Ücretsiz yapay zekâ olgunluk testi",
     "ctaLinkedin": "LinkedIn profilim",
-    "ctaContact": "İletişim"
+    "ctaContact": "İletişim",
+    "headline": "Firmanızı yavaşlatan işleri yapay zekâ ile hızlandırıyoruz",
+    "lead": "Elle girilen veriler, geç yanıtlanan müşteriler, günlerce süren teklifler: size en çok kaybettiren süreçle başlıyor, sonucu ölçüyoruz. Mevcut yazılımınız değişmiyor.",
+    "proof": "Benzer firmalarda süreçleri yapay zekâ, bulut ve altyapı değişiklikleriyle %30⁠–⁠60 iyileştirdik."
   },
   "NotFound": {
     "title": "Sayfa bulunamadı",
@@ -44,8 +47,6 @@
     "academicTitle": "Akademik bakış",
     "securityTitle": "Güvenlik öncelikli mimari",
     "aiTitle": "Yapay zekâ ile ne yaptım",
-    "researchTitle": "Yazı ve araştırma",
-    "disciplineTitle": "Bir sistem olarak disiplin",
     "partnerTitle": "Nasıl çalışırım"
   },
   "Metrics": {
@@ -55,18 +56,19 @@
   "Cases": {
     "title": "Projeler",
     "subtitle": "Sorun, yapılan iş ve sonuç.",
-    "action": "Yapılan",
-    "result": "Sonuç",
-    "allProjects": "Bütün projeler ve deneyim"
+    "action": "Yaptığımız",
+    "result": "Sonra",
+    "allProjects": "Bütün projeler ve deneyim",
+    "before": "Önce"
   },
   "Stack": {
     "title": "Teknoloji yığını",
-    "subtitle": "Bulut, yapay zeka ve liderlik — çalıştığım alanlar."
+    "subtitle": "Bulut, yapay zekâ ve liderlik — çalıştığım alanlar."
   },
   "Timeline": {
     "experienceTitle": "Deneyim",
     "educationTitle": "Eğitim",
-    "credentialsTitle": "Sertifikalar ve ilgi alanları"
+    "credentialsTitle": "Sertifikalar"
   },
   "Featured": {
     "title": "Seçilmiş yazılar",
@@ -74,7 +76,7 @@
   },
   "Faq": {
     "title": "Sık sorulan sorular",
-    "subtitle": "Çalışmalarım ve nasıl yardımcı olabileceğim hakkında kısa cevaplar."
+    "subtitle": "Çalışmalarımız ve nasıl yardımcı olabileceğimiz hakkında kısa cevaplar."
   },
   "BookPage": {
     "metaTitle": "Görüşme Planlayın | Huntay AzerTürk",
@@ -85,20 +87,20 @@
     "expectTitle": "Görüşmede neler olacak?",
     "expect1": "Türkçe veya İngilizce 30 dakikalık görüntülü görüşme",
     "expect2": "Mevcut darboğazınızı ve bunun şirketinize zaman/maliyet etkisini netleştiririz",
-    "expect3": "Uzmanlığımın ihtiyacınıza uygun olup olmadığını açıkça değerlendiririm",
+    "expect3": "Uzmanlığımızın ihtiyacınıza uygun olup olmadığını açıkça söyleriz",
     "expect4": "Uygunsa en doğru başlangıç adımını (inceleme ya da pilot paketi) birlikte belirleriz",
     "calendarTitle": "Bir zaman seçin",
     "iframeTitle": "Randevu takvimi",
     "openCalendar": "Randevu sayfasını aç",
     "requestTitle": "Zaman talep edin",
-    "requestText": "Konunuzu ve size uygun birkaç zamanı içeren kısa bir mesaj gönderin; teyit için size dönüş yapayım.",
+    "requestText": "Konunuzu ve size uygun birkaç zamanı içeren kısa bir mesaj gönderin; teyit için size dönüş yapalım.",
     "requestWhatsapp": "WhatsApp ile talep et",
     "requestEmail": "E-posta ile talep et",
     "requestMessage": "Merhaba Huntay, tanışma görüşmesi planlamak istiyorum. Konu: ",
     "requestSubject": "Tanışma görüşmesi talebi",
     "otherTitle": "Diğer iletişim yolları",
     "aiTitle": "ChatGPT, Claude veya Gemini üzerinden randevu alın",
-    "aiText": "Asistanım yapay zeka sohbetlerinde de çalışıyor. Aşağıdaki adresi özel bağlayıcı (connector) olarak ekleyin, sonra sadece isteyin; örneğin: “Huntay ile gelecek hafta tanışma görüşmesi ayarla.” Boş saatlerimi sohbetin içinde gösterir ve randevuyu sizin için oluşturur.",
+    "aiText": "Asistanım yapay zekâ sohbetlerinde de çalışıyor. Aşağıdaki adresi özel bağlayıcı (connector) olarak ekleyin, sonra sadece isteyin; örneğin: “Huntay ile gelecek hafta tanışma görüşmesi ayarla.” Boş saatlerimi sohbetin içinde gösterir ve randevuyu sizin için oluşturur.",
     "aiUrlLabel": "Bağlayıcı (MCP sunucusu) adresi",
     "aiStepsTitle": "Nereye eklenir?",
     "aiClaude": "Claude: Settings → Connectors → Add custom connector",
@@ -110,7 +112,7 @@
     "openInChatgpt": "ChatGPT'de aç",
     "packageNotePrefix": "İlgilenilen konu",
     "selectedPackage": "Seçilen paket",
-    "capacity": "Her işte bizzat çalışıyorum; bu yüzden aynı anda az sayıda iş alıyorum."
+    "capacity": "İşin başında her zaman Huntay var; bu yüzden aynı anda az sayıda iş alıyoruz."
   },
   "Cta": {
     "title": "Projenizi konuşalım",
@@ -126,12 +128,12 @@
     "useCases": "Örnek projeler",
     "tech": "Teknolojiler",
     "proof": "Sahada kanıtlanmış",
-    "proofSubtitle": "Çalışmalarımdan ilgili vaka çalışmaları.",
+    "proofSubtitle": "Çalışmalarımızdan ilgili örnekler.",
     "caseLink": "Vaka çalışmasını oku",
     "faq": "Sık sorulan sorular",
     "other": "Diğer alanlar",
-    "offerings": "Bu alanda neler yapıyorum",
-    "offeringsModel": "Neler yapıyorum",
+    "offerings": "Bu alanda neler yapıyoruz",
+    "offeringsModel": "Neler yapıyoruz",
     "offeringPackage": "Paket ve fiyat",
     "offeringMore": "Ayrıntılı sayfa",
     "partOf": "Bu konu {name} alanının parçasıdır."
@@ -162,7 +164,7 @@
     "book": "Görüşme planla",
     "privacy": "Gizlilik politikası",
     "terms": "Kullanım koşulları",
-    "assistant": "Yapay zeka asistanları (MCP)",
+    "assistant": "Yapay zekâ asistanları (MCP)",
     "packages": "Paketler"
   },
   "Contact": {
@@ -201,13 +203,13 @@
   },
   "Privacy": {
     "metaTitle": "Gizlilik Politikası | Huntay AzerTürk",
-    "metaDescription": "huntayazerturk.com, randevu takvimi ve yapay zeka asistanı (MCP sunucusu) verilerinizi nasıl işler: görüşme planlarken toplanan bilgiler ve haklarınız.",
+    "metaDescription": "huntayazerturk.com, randevu takvimi ve yapay zekâ asistanı (MCP sunucusu) verilerinizi nasıl işler: görüşme planlarken toplanan bilgiler ve haklarınız.",
     "title": "Gizlilik politikası",
     "updated": "Son güncelleme"
   },
   "Terms": {
     "metaTitle": "Kullanım Koşulları | Huntay AzerTürk",
-    "metaDescription": "huntayazerturk.com'u kullanma, tanışma görüşmesi planlama ve Huntay AzerTürk'ün yapay zeka asistanını (MCP sunucusu) ChatGPT, Claude veya Gemini'ye bağlama koşulları.",
+    "metaDescription": "huntayazerturk.com'u kullanma, tanışma görüşmesi planlama ve Huntay AzerTürk'ün yapay zekâ asistanını (MCP sunucusu) ChatGPT, Claude veya Gemini'ye bağlama koşulları.",
     "title": "Kullanım koşulları",
     "updated": "Son güncelleme"
   },
@@ -216,7 +218,7 @@
     "metaDescription": "Huntay AzerTürk'ün MCP sunucusunu ChatGPT, Claude veya Gemini'ye bağlayın: sohbetten çıkmadan boş saatleri görün, 30 dakikalık tanışma görüşmesi planlayın ve hizmetlere göz atın.",
     "eyebrow": "MCP sunucusu",
     "title": "ChatGPT, Claude veya Gemini'den randevu alın",
-    "intro": "Bu uzak MCP sunucusu, yapay zeka asistanlarının boş saatlerimi görmesini, 30 dakikalık tanışma görüşmesi oluşturmasını ve hizmetlerime, vaka çalışmalarıma ve SSS'ye sohbetin içinden bakmasını sağlar.",
+    "intro": "Bu uzak MCP sunucusu, yapay zekâ asistanlarının boş saatlerimi görmesini, 30 dakikalık tanışma görüşmesi oluşturmasını ve hizmetlerime, vaka çalışmalarıma ve SSS'ye sohbetin içinden bakmasını sağlar.",
     "serverUrl": "Sunucu adresi",
     "transport": "Streamable HTTP · Kayıt veya API anahtarı gerekmez",
     "setupTitle": "Kurulum",
@@ -258,7 +260,7 @@
     "from": "Başlangıç fiyatı",
     "choose": "Bu paketi seç",
     "empty": "Paketler şu an güncelleniyor. Görüşme planlayarak ihtiyacınıza uygun teklif alabilirsiniz.",
-    "noteCustom": "Paketlere uymayan işler için ücretsiz 30 dakikalık görüşmeden sonra yazılı teklif hazırlıyorum.",
+    "noteCustom": "Paketlere uymayan işler için ücretsiz 30 dakikalık görüşmeden sonra yazılı teklif hazırlıyoruz.",
     "noteTerms": "Fiyatlara vergiler dahil değildir. Kapsam, başlamadan önce yazılı olarak netleştirilir.",
     "serviceTitle": "Bu hizmetin paketleri",
     "serviceSubtitle": "Net kapsam ve fiyatla hemen başlayın.",
@@ -266,7 +268,7 @@
     "moreTitle": "Diğer paketler",
     "guaranteeTitle": "Fırsat taramasında iade garantisi",
     "guaranteeText": "Fırsat taramasında size özel, uygulanabilir en az 3 fırsat sunamazsak ücretin tamamını iade ederiz.",
-    "noteCapacity": "Her işte bizzat çalışıyorum; bu yüzden aynı anda az sayıda iş alıyorum.",
+    "noteCapacity": "İşin başında her zaman Huntay var; bu yüzden aynı anda az sayıda iş alıyoruz.",
     "onRequest": "Teklifle",
     "askForQuote": "Teklif iste"
   },
@@ -290,7 +292,7 @@
     "breakdown": "Alanlara göre",
     "separate": "ayrı puan",
     "nextSteps": "Önce yapılacak 3 adım",
-    "learnMore": "Bu konuda ne yapıyorum",
+    "learnMore": "Bu konuda ne yapıyoruz",
     "diy": "Bu adımların bir kısmını kendi ekibinizle de yapabilirsiniz; nereden başlayacağınızı netleştirmek veya birlikte yapmak isterseniz aşağıdaki seçeneklere bakın.",
     "ctaTitle": "Sonucu birlikte değerlendirelim",
     "ctaPackageText": "Bu sonuç için en uygun başlangıç: {name}. Sabit kapsam ve fiyatla, önceliklendirilmiş bir yol haritası alırsınız. Önce konuşmak isterseniz 30 dakikalık görüşme planlayın; puanınız randevu notuna eklenir.",
@@ -336,7 +338,7 @@
   },
   "AboutPage": {
     "title": "Hakkımda",
-    "intro": "14 yılı aşkın süredir yazılım geliştiriyor, 9 yıldır mimari tasarlıyor, 5 yıldır ekip yönetiyorum. Yaklaşımım, projelerim, teknolojiler, deneyimim ve sertifikalarım bu sayfada.",
+    "intro": "14 yılı aşkın süredir yazılım geliştiriyor, 9 yıldır mimari tasarlıyor, 5 yıldır ekip yönetiyorum. Yaklaşımım, projelerim, deneyimim ve sertifikalarım bu sayfada.",
     "metaTitle": "Hakkımda — Huntay AzerTürk, Yazılım Mimarı",
     "metaDescription": "Huntay AzerTürk: 14 yılı aşkın deneyime sahip yazılım mimarı ve bilgi güvenliği uzmanı (OSCP, CEH). Projeler, deneyim, eğitim ve yazılar."
   },

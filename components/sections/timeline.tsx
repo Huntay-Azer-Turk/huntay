@@ -70,7 +70,6 @@ export async function Timeline() {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm text-muted-foreground">{credentials.interests[locale]}</p>
       </div>
     </section>
   );

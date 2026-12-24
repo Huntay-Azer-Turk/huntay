@@ -5,7 +5,7 @@ import type { PackageSeed } from "./types";
  * Bu liste değişip canlıdaki D1'e yazılması gerekiyorsa PACKAGE_RELEASE değerini değiştirin (lib/packages.ts bir kez uygular).
  * Tek bir fiyat ya da metin düzeltmesi için kod gerekmez: /admin.
  */
-export const PACKAGE_RELEASE = "2026-12-24";
+export const PACKAGE_RELEASE = "2026-12-24.2";
 
 export const currentPackages: PackageSeed[] = [
   {
@@ -51,7 +51,7 @@ export const currentPackages: PackageSeed[] = [
     includes_tr: "Mimari ve altyapı incelemesi\nBulut maliyeti analizi ve tasarruf fırsatları\nRiskler ve darboğazlar\nÖnceliklendirilmiş yol haritası\n1 saatlik sonuç sunumu",
     includes_en: "Architecture and infrastructure review\nCloud cost analysis and savings opportunities\nRisks and bottlenecks\nPrioritized roadmap\n1-hour results walkthrough",
     duration_tr: "5 iş günü", duration_en: "5 business days",
-    price_try: 47500, price_usd: 1900, price_from: 0, unit_tr: "", unit_en: "",
+    price_try: 47750, price_usd: 1950, price_from: 0, unit_tr: "", unit_en: "",
     perk_tr: "", perk_en: "",
   },
   {
@@ -73,7 +73,7 @@ export const currentPackages: PackageSeed[] = [
     includes_tr: "Haftalık toplantı ve yazılı destek\nMimari ve teknoloji kararları\nYapay zekâ yol haritası ve takibi\nTedarikçi ve teklif değerlendirme\nEkip koçluğu ve işe alım desteği",
     includes_en: "Weekly meeting and written support\nArchitecture and technology decisions\nAI roadmap and follow-up\nVendor and proposal reviews\nTeam coaching and hiring support",
     duration_tr: "En az 3 ay", duration_en: "3-month minimum",
-    price_try: 70000, price_usd: 2800, price_from: 0, unit_tr: "/ay", unit_en: "/month",
+    price_try: 69500, price_usd: 2850, price_from: 0, unit_tr: "/ay", unit_en: "/month",
     perk_tr: "", perk_en: "",
   },
   {

@@ -15,6 +15,7 @@ import {
   serviceText,
   type Lang,
 } from "@/lib/content";
+import { packageLines } from "@/lib/packages";
 import { localeUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 import { MCP_SERVER_VERSION, mcpDescription, mcpDocsPath, mcpIcons } from "./meta";
@@ -522,6 +523,9 @@ export function createMcpServer(): McpServer {
         ...(moved ? [moved, ""] : []),
         `# ${service.title[lang]}`,
         serviceText(service, lang),
+        "",
+        ...(await packageLines(service.slug, lang)),
+        `${lang === "tr" ? "Bütün paketler" : "All packages"}: ${localeUrl(lang, "/packages")}`,
         "",
         url,
         scheduleHint[lang],

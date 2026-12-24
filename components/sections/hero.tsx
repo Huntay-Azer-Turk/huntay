@@ -2,7 +2,7 @@ import { heroLead } from "@/data/profile";
 import { siteConfig } from "@/lib/site";
 import { SELLING_ENABLED } from "@/lib/site-mode";
 import { getLocale, getTranslations } from "next-intl/server";
-import { CalendarClock, Mail, Tag } from "lucide-react";
+import { ArrowRight, CalendarClock, Mail } from "lucide-react";
 import { LinkedinIcon } from "@/components/icons";
 import { Link } from "@/i18n/navigation";
 import Image from "next/image";
@@ -44,15 +44,17 @@ export async function Hero() {
             {siteConfig.name}
           </span>
           <span className="sr-only"> — </span>
-          {t("role")}
+          {SELLING_ENABLED ? t("headline") : t("role")}
         </h1>
-        <p className="mt-4 max-w-full min-w-0 text-balance text-xl font-medium leading-snug text-muted-foreground sm:text-2xl md:max-w-3xl md:text-3xl">
-          {t("valueProp")}
-        </p>
-        <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">
-          {heroLead[locale]}
-        </p>
-        {/* Tek ana eylem (görüşme) ve paketler; öz geçmiş kipinde (lib/site-mode.ts) LinkedIn ve iletişim. */}
+        {SELLING_ENABLED ? (
+          <>
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">{t("lead")}</p>
+            <p className="mt-6 max-w-2xl border-l-2 border-accent pl-4 text-base font-medium text-foreground sm:text-lg">{t("proof")}</p>
+          </>
+        ) : (
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">{heroLead[locale]}</p>
+        )}
+        {/* Tek düğme görüşme, paketler yalnız bağlantı; öz geçmiş kipinde (lib/site-mode.ts) LinkedIn ve iletişim. */}
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
           {SELLING_ENABLED ? (
             <SalesActions ctaBook={t("ctaBook")} ctaPackages={t("ctaPackages")} />
@@ -100,10 +102,10 @@ function SalesActions({ ctaBook, ctaPackages }: { ctaBook: string; ctaPackages: 
       </Link>
       <Link
         href="/packages"
-        className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-3 text-sm font-medium text-foreground transition hover:border-accent"
+        className="inline-flex items-center gap-1.5 px-2 py-3 text-sm font-medium text-foreground transition hover:text-accent"
       >
-        <Tag className="h-4 w-4" aria-hidden />
         {ctaPackages}
+        <ArrowRight className="h-4 w-4" aria-hidden />
       </Link>
     </>
   );

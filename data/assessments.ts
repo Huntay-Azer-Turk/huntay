@@ -92,15 +92,15 @@ const sizeQuestion = (id = "size"): ProfileQuestion => ({
 });
 
 /* ================================================================== */
-/* 1. Yapay zeka olgunluk testi                                        */
+/* 1. Yapay zekâ olgunluk testi                                        */
 /* ================================================================== */
 const ai: Assessment = {
   slug: "ai-readiness",
   serviceSlug: "ai-agents",
-  title: L("Yapay Zeka Olgunluk Testi", "AI Readiness Assessment"),
-  shortTitle: L("Yapay zeka", "AI"),
+  title: L("Yapay Zekâ Olgunluk Testi", "AI Readiness Assessment"),
+  shortTitle: L("Yapay zekâ", "AI"),
   metaDescription: L(
-    "Ücretsiz, 3 dakikalık yapay zeka olgunluk testi: şirketinizin yapay zekaya ne kadar hazır olduğunu, hangi süreçte başlamanın mantıklı olduğunu öğrenin. Kayıt yok.",
+    "Ücretsiz, 3 dakikalık yapay zekâ olgunluk testi: şirketinizin yapay zekâya ne kadar hazır olduğunu, hangi süreçte başlamanın mantıklı olduğunu öğrenin. Kayıt yok.",
     "Free 3-minute AI readiness assessment: see how ready your company is for AI and which process to start with. No sign-up.",
   ),
   intro: L(
@@ -110,10 +110,10 @@ const ai: Assessment = {
   frameworks: "EU DMA, OECD SME AI Readiness, Microsoft AI Readiness",
   levels: [L("Keşif", "Exploring"), L("Temel", "Foundations"), L("Pilota hazır", "Pilot-ready"), L("Ölçekleme", "Scaling")],
   levelText: [
-    L("Yapay zeka henüz gündeminizde değil ya da dağınık. En hızlı kazanç, doğru ilk süreci seçmek ve ekibi güvenli kullanıma hazırlamak.", "AI isn't on your agenda yet, or it's scattered. The quickest win is picking the right first process and preparing your team for safe use."),
+    L("Yapay zekâ henüz gündeminizde değil ya da dağınık. En hızlı kazanç, doğru ilk süreci seçmek ve ekibi güvenli kullanıma hazırlamak.", "AI isn't on your agenda yet, or it's scattered. The quickest win is picking the right first process and preparing your team for safe use."),
     L("Temeller kısmen var. Veriyi ve süreçleri biraz toparlayınca ilk pilot hızlı sonuç verir.", "Some foundations are in place. With a bit of data and process clean-up, a first pilot can deliver quickly."),
     L("Bir pilot için hazırsınız. Doğru kullanım senaryosuyla birkaç hafta içinde ölçülebilir sonuç alabilirsiniz.", "You're ready for a pilot. With the right use case you can see measurable results within weeks."),
-    L("Yapay zekayı ölçekleyecek durumdasınız. Odak artık entegrasyon, ölçüm ve yaygınlaştırma.", "You're in a position to scale AI. The focus now is integration, measurement and rollout."),
+    L("Yapay zekâyı ölçekleyecek durumdasınız. Odak artık entegrasyon, ölçüm ve yaygınlaştırma.", "You're in a position to scale AI. The focus now is integration, measurement and rollout."),
   ],
   dimensions: [
     { id: "strategy", label: L("Strateji ve kullanım", "Strategy & adoption") },
@@ -127,7 +127,7 @@ const ai: Assessment = {
     sizeQuestion(),
     {
       id: "goal",
-      text: L("Önümüzdeki 6 ayda yapay zekadan en çok ne bekliyorsunuz?", "What do you most want from AI in the next 6 months?"),
+      text: L("Önümüzdeki 6 ayda yapay zekâdan en çok ne bekliyorsunuz?", "What do you most want from AI in the next 6 months?"),
       options: [
         { id: "sales", label: L("Daha çok talep ve satış", "More leads and sales") },
         { id: "support", label: L("Daha hızlı müşteri desteği", "Faster customer support") },
@@ -141,13 +141,13 @@ const ai: Assessment = {
   questions: [
     {
       id: "a1", dimension: "strategy",
-      text: L("Önümüzdeki 12 ayda yapay zeka planlarınızda nerede?", "Where is AI in your plans for the next 12 months?"),
+      text: L("Önümüzdeki 12 ayda yapay zekâ planlarınızda nerede?", "Where is AI in your plans for the next 12 months?"),
       options: opts(["Konuşulmadı / emin değilim", "Not discussed / not sure"], ["İlgi var ama öncelik yok", "Interest, but no priorities"], ["1–2 somut sorun seçildi, sorumlusu belli", "1–2 concrete problems chosen, with an owner"], ["Sorumlusu, bütçesi ve hedefi olan sıralı bir liste var", "A ranked list with owners, budget and targets"]),
     },
     {
       id: "a2", dimension: "strategy",
-      text: L("Bugün yapay zekayı en ileri hangi şekilde kullanıyorsunuz?", "What is the most advanced way you use AI today?"),
-      options: opts(["Hiç / emin değilim", "Not at all / not sure"], ["Bazı kişiler ücretsiz sohbet araçlarını kullanıyor", "Some people use free chat tools"], ["Onaylı araçlar bazı ekiplerde düzenli kullanılıyor", "Approved tools are used regularly in some teams"], ["Sistemlerimize bağlı, insan kontrolüyle iş yapan yapay zeka var", "AI connected to our systems does tasks with a human check"]),
+      text: L("Bugün yapay zekâyı en ileri hangi şekilde kullanıyorsunuz?", "What is the most advanced way you use AI today?"),
+      options: opts(["Hiç / emin değilim", "Not at all / not sure"], ["Bazı kişiler ücretsiz sohbet araçlarını kullanıyor", "Some people use free chat tools"], ["Onaylı araçlar bazı ekiplerde düzenli kullanılıyor", "Approved tools are used regularly in some teams"], ["Sistemlerimize bağlı, insan kontrolüyle iş yapan yapay zekâ var", "AI connected to our systems does tasks with a human check"]),
     },
     {
       id: "a3", dimension: "customer",
@@ -181,17 +181,17 @@ const ai: Assessment = {
     },
     {
       id: "a9", dimension: "people",
-      text: L("Çalışanlar yapay zeka araçlarını kullanıp çıktısını kontrol edebiliyor mu?", "Can your staff use AI tools and check their output?"),
+      text: L("Çalışanlar yapay zekâ araçlarını kullanıp çıktısını kontrol edebiliyor mu?", "Can your staff use AI tools and check their output?"),
       options: opts(["Araçları tanımıyorlar", "They don't know the tools"], ["Birkaç kişi kendi kendine öğrendi", "A few taught themselves"], ["Bazı ekipler eğitim aldı", "Some teams were trained"], ["Role göre eğitim ve şirket içi yol göstericiler var", "Role-based training and internal champions"]),
     },
     {
       id: "a10", dimension: "people",
-      text: L("Hangi şirket ve müşteri verisinin yapay zeka araçlarına girebileceğine dair bir kural var mı (KVKK)?", "Is there a rule on which company and customer data may go into AI tools (KVKK/GDPR)?"),
+      text: L("Hangi şirket ve müşteri verisinin yapay zekâ araçlarına girebileceğine dair bir kural var mı (KVKK)?", "Is there a rule on which company and customer data may go into AI tools (KVKK/GDPR)?"),
       options: opts(["Yok / emin değilim", "No / not sure"], ["Sözlü uyarılar var", "Verbal warnings"], ["Yazılı kural var, eğitim yok", "A written rule, no training"], ["Kural, eğitim, kurumsal hesaplar ve kontrol var", "Rule, training, business accounts and checks"]),
     },
     {
       id: "a11", dimension: "ownership",
-      text: L("Yapay zeka ve dijital iyileştirmenin sorumlusu kim?", "Who owns AI and digital improvement?"),
+      text: L("Yapay zekâ ve dijital iyileştirmenin sorumlusu kim?", "Who owns AI and digital improvement?"),
       options: opts(["Kimse", "Nobody"], ["Patron, vakit bulduğunda", "The owner, when there's time"], ["Belli bir kişi, kısmi zamanı var", "A named person with some time"], ["Zamanı, bütçesi ve düzenli gözden geçirmesi olan bir sorumlu", "A named owner with time, budget and regular reviews"]),
     },
     {
@@ -204,7 +204,7 @@ const ai: Assessment = {
     strategy: [
       {
         title: L("Doğru ilk süreci seçin", "Pick the right first process"),
-        body: L("Hangi süreçte yapay zekanın en çok getiri sağlayacağını ve verinizin ne kadar hazır olduğunu netleştiren kısa bir tarama, boşa giden pilotları önler.", "A short scan that shows where AI would pay off most and how ready your data is prevents wasted pilots."),
+        body: L("Hangi süreçte yapay zekânın en çok getiri sağlayacağını ve verinizin ne kadar hazır olduğunu netleştiren kısa bir tarama, boşa giden pilotları önler.", "A short scan that shows where AI would pay off most and how ready your data is prevents wasted pilots."),
         href: "/services/ai-agents", packageId: "ai-opportunity-scan",
       },
     ],
@@ -225,7 +225,7 @@ const ai: Assessment = {
       {
         lowest: "a6",
         title: L("Önce veriyi toparlayın", "Clean up the data first"),
-        body: L("Müşteri, ürün ve stok verisi tutarsızsa yapay zeka da hatalı cevap verir. Tek kaynak ve sorumlu belirlemek, her yapay zeka projesinin ön koşulu.", "If customer, product and stock data is inconsistent, AI will give wrong answers too. One source of truth with an owner is a precondition for any AI project."),
+        body: L("Müşteri, ürün ve stok verisi tutarsızsa yapay zekâ da hatalı cevap verir. Tek kaynak ve sorumlu belirlemek, her yapay zekâ projesinin ön koşulu.", "If customer, product and stock data is inconsistent, AI will give wrong answers too. One source of truth with an owner is a precondition for any AI project."),
         href: "/services/ai-agents", packageId: "ai-opportunity-scan",
       },
       {
@@ -237,14 +237,14 @@ const ai: Assessment = {
     process: [
       {
         title: L("İş akışı otomasyonu", "Workflow automation"),
-        body: L("Teklif, sipariş, stok ve fatura arasındaki elle veri girişini ERP, CRM, e-ticaret ve pazaryeri entegrasyonlarıyla kaldırmak; gerektiği yerde yapay zeka adımları eklemek.", "Removing manual data entry between quotes, orders, stock and invoices through ERP, CRM, e-commerce and marketplace integrations, with AI steps where they help."),
+        body: L("Teklif, sipariş, stok ve fatura arasındaki elle veri girişini ERP, CRM, e-ticaret ve pazaryeri entegrasyonlarıyla kaldırmak; gerektiği yerde yapay zekâ adımları eklemek.", "Removing manual data entry between quotes, orders, stock and invoices through ERP, CRM, e-commerce and marketplace integrations, with AI steps where they help."),
         href: "/services/ai-agents",
       },
     ],
     people: [
       {
         title: L("Ekip eğitimi ve kullanım kuralları", "Team training and usage rules"),
-        body: L("Çalışanlarınız zaten yapay zeka araçlarını kullanıyor olabilir. Uygulamalı bir eğitim ve hangi verinin bu araçlara girebileceğine dair net kurallar (KVKK) riski azaltır, verimi artırır.", "Your staff may already be using AI tools. Hands-on training and clear rules on which data may go into them (KVKK/GDPR) reduce risk and raise productivity."),
+        body: L("Çalışanlarınız zaten yapay zekâ araçlarını kullanıyor olabilir. Uygulamalı bir eğitim ve hangi verinin bu araçlara girebileceğine dair net kurallar (KVKK) riski azaltır, verimi artırır.", "Your staff may already be using AI tools. Hands-on training and clear rules on which data may go into them (KVKK/GDPR) reduce risk and raise productivity."),
         href: "/services/ai-agents",
       },
     ],

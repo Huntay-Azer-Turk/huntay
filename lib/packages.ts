@@ -169,6 +169,23 @@ export function formatPrice(pkg: PackageView, lang: "en" | "tr"): string {
   }).format(pkg.price);
 }
 
+/** Bir hizmetin güncel paketleri düz metin olarak (MCP get_service). Paket yoksa boş dizi. */
+export async function packageLines(serviceSlug: string, lang: "en" | "tr"): Promise<string[]> {
+  const packages = (await getPackages(lang)).filter((pkg) => pkg.serviceSlug === serviceSlug);
+  if (!packages.length) return [];
+  const tr = lang === "tr";
+  const price = (pkg: PackageView) => {
+    if (pkg.onRequest) return tr ? "teklifle" : "on request";
+    const amount = `${formatPrice(pkg, lang)}${pkg.unit}`;
+    if (!pkg.priceFrom) return amount;
+    return tr ? `başlangıç ${amount}` : `from ${amount}`;
+  };
+  return [
+    tr ? "Paketler ve fiyatlar (vergiler hariç):" : "Packages and prices (taxes excluded):",
+    ...packages.map((pkg) => `- ${pkg.name}: ${price(pkg)} · ${pkg.duration}. ${pkg.summary}`),
+  ];
+}
+
 export async function savePackage(row: PackageRow) {
   const database = await db();
   await ensureSchema(database);

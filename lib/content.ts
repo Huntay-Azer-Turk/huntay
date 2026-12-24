@@ -1,10 +1,9 @@
-import { caseStudies } from "@/data/caseStudies";
-import { experience } from "@/data/experience";
+import { siteCaseStudies } from "@/data/caseStudies";
+import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { featured } from "@/data/featured";
 import {
   aboutAiProject,
-  aboutResearch,
   heroLead,
   philosophy,
   strategicPartner,
@@ -37,7 +36,7 @@ const L = {
   en: {
     profileTitle: `${siteConfig.name} — profile`,
     forWhom: "Who it's for",
-    offerings: "What I do in this area",
+    offerings: "What we do in this area",
     deliverables: "What you get",
     useCases: "Typical use cases",
     tech: "Technologies",
@@ -52,7 +51,7 @@ const L = {
   tr: {
     profileTitle: `${siteConfig.name} — profil`,
     forWhom: "Kimler için",
-    offerings: "Bu alanda neler yapıyorum",
+    offerings: "Bu alanda neler yapıyoruz",
     deliverables: "Neler alırsınız",
     useCases: "Örnek kullanım senaryoları",
     tech: "Teknolojiler",
@@ -62,7 +61,7 @@ const L = {
     article: "Yazı —",
     process: "Birlikte çalışma süreci",
     bookingTitle: "Tanışma görüşmesi nasıl planlanır?",
-    bookingText: `Türkçe veya İngilizce, 30 dakikalık görüntülü görüşme (Google Meet); hafta içi 10:00–18:00 (İstanbul). Randevu: ${localeUrl("tr", "/book")} ya da ${siteConfig.baseUrl}/mcp adresine bağlı bir yapay zeka asistanı. Mevcut darboğazı, bunun şirkete zaman ve maliyet etkisini ve hedeflerinizi birlikte netleştirirsiniz; uzmanlık uygunsa doğru ilk adımda (genellikle sabit kapsamlı bir inceleme paketi) anlaşırsınız.`,
+    bookingText: `Türkçe veya İngilizce, 30 dakikalık görüntülü görüşme (Google Meet); hafta içi 10:00–18:00 (İstanbul). Randevu: ${localeUrl("tr", "/book")} ya da ${siteConfig.baseUrl}/mcp adresine bağlı bir yapay zekâ asistanı. Mevcut darboğazı, bunun şirkete zaman ve maliyet etkisini ve hedeflerinizi birlikte netleştirirsiniz; uzmanlık uygunsa doğru ilk adımda (genellikle sabit kapsamlı bir inceleme paketi) anlaşırsınız.`,
   },
 } as const;
 
@@ -100,7 +99,7 @@ export function serviceText(service: ServiceItem, lang: Lang): string {
 export function buildDocs(lang: Lang): ContentDoc[] {
   const l = L[lang];
   const home = localeUrl(lang);
-  const role = experience[0];
+  const role = siteExperience[0];
   const docs: ContentDoc[] = [
     {
       id: "profile",
@@ -111,7 +110,6 @@ export function buildDocs(lang: Lang): ContentDoc[] {
         philosophy[lang],
         strategicPartner[lang],
         aboutAiProject[lang],
-        aboutResearch[lang],
         `${role.role[lang]}, ${role.org[lang]} (${role.period[lang]})`,
       ].join("\n\n"),
       url: home,
@@ -123,7 +121,7 @@ export function buildDocs(lang: Lang): ContentDoc[] {
       text: serviceText(service, lang),
       url: localeUrl(lang, `/services/${service.slug}`),
     })),
-    ...caseStudies.map((item) => ({
+    ...siteCaseStudies.map((item) => ({
       id: `case-study:${item.id}`,
       type: "case-study" as const,
       title: item.title[lang],
@@ -141,7 +139,7 @@ export function buildDocs(lang: Lang): ContentDoc[] {
       text: item.answer[lang],
       url: servicesFaq.includes(item) ? `${localeUrl(lang, "/services")}#faq` : `${home}#faq`,
     })),
-    ...experience.map((item) => ({
+    ...siteExperience.map((item) => ({
       id: `experience:${item.id}`,
       type: "experience" as const,
       title: `${item.role[lang]} — ${item.org[lang]} (${item.period[lang]})`,

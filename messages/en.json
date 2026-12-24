@@ -21,16 +21,19 @@
     "packages": "Packages"
   },
   "Hero": {
-    "eyebrow": "Istanbul, Turkey",
+    "eyebrow": "Software Architect · Istanbul",
     "role": "Software Architect",
     "valueProp": "AI transformation and better business efficiency.",
     "ctaBook": "Book an intro call",
-    "ctaPackages": "See the packages",
+    "ctaPackages": "Packages and prices",
     "linkChatgpt": "Open in ChatGPT",
     "linkClaude": "Claude & other assistants",
     "ctaAssessment": "Free AI maturity test",
     "ctaLinkedin": "My LinkedIn profile",
-    "ctaContact": "Contact"
+    "ctaContact": "Contact",
+    "headline": "We speed up the work that slows your company down, with AI",
+    "lead": "Data typed in by hand, customers answered late, quotes that take days: we start with the process that costs you the most and measure the result. Your existing software stays.",
+    "proof": "In similar companies, we improved processes by 30⁠–⁠60% with AI, cloud and infrastructure changes."
   },
   "NotFound": {
     "title": "Page not found",
@@ -44,8 +47,6 @@
     "academicTitle": "Academic lens",
     "securityTitle": "Security-first architecture",
     "aiTitle": "What I've done with AI",
-    "researchTitle": "Writing & research",
-    "disciplineTitle": "Discipline as a system",
     "partnerTitle": "How I work"
   },
   "Metrics": {
@@ -55,9 +56,10 @@
   "Cases": {
     "title": "Projects",
     "subtitle": "The problem, the work and the result.",
-    "action": "Action",
-    "result": "Outcome",
-    "allProjects": "All projects and experience"
+    "action": "What we did",
+    "result": "After",
+    "allProjects": "All projects and experience",
+    "before": "Before"
   },
   "Stack": {
     "title": "Technical stack",
@@ -66,7 +68,7 @@
   "Timeline": {
     "experienceTitle": "Experience",
     "educationTitle": "Education",
-    "credentialsTitle": "Certifications & interests"
+    "credentialsTitle": "Certifications"
   },
   "Featured": {
     "title": "Selected writing",
@@ -74,7 +76,7 @@
   },
   "Faq": {
     "title": "Frequently asked questions",
-    "subtitle": "Quick answers about my work and how I can help."
+    "subtitle": "Quick answers about our work and how we can help."
   },
   "BookPage": {
     "metaTitle": "Book a Call | Huntay AzerTürk",
@@ -85,13 +87,13 @@
     "expectTitle": "What to expect",
     "expect1": "A 30-minute video call in English or Turkish",
     "expect2": "We pin down your bottleneck and what it costs you in time and money",
-    "expect3": "I tell you plainly whether my expertise fits your need",
+    "expect3": "We tell you plainly whether our expertise fits your need",
     "expect4": "If it's a fit, we agree on the right first step (a review or a pilot package)",
     "calendarTitle": "Choose a time",
     "iframeTitle": "Booking calendar",
     "openCalendar": "Open the booking page",
     "requestTitle": "Request a time",
-    "requestText": "Send a short message with your topic and a few times that suit you, and I'll get back to you with a confirmation.",
+    "requestText": "Send a short message with your topic and a few times that suit you, and we'll get back to you with a confirmation.",
     "requestWhatsapp": "Request via WhatsApp",
     "requestEmail": "Request via email",
     "requestMessage": "Hello Huntay, I'd like to book an intro call. Topic: ",
@@ -110,7 +112,7 @@
     "openInChatgpt": "Open in ChatGPT",
     "packageNotePrefix": "Interested in",
     "selectedPackage": "Selected package",
-    "capacity": "I work on every project personally, so I take on only a few at a time."
+    "capacity": "Huntay leads every project himself, so we take on only a few at a time."
   },
   "Cta": {
     "title": "Let's talk about your project",
@@ -126,12 +128,12 @@
     "useCases": "Typical projects",
     "tech": "Technologies",
     "proof": "Proven in practice",
-    "proofSubtitle": "Related case studies from my work.",
+    "proofSubtitle": "Related case studies from our work.",
     "caseLink": "Read the case study",
     "faq": "Frequently asked questions",
     "other": "Other areas",
-    "offerings": "What I do in this area",
-    "offeringsModel": "What I do",
+    "offerings": "What we do in this area",
+    "offeringsModel": "What we do",
     "offeringPackage": "Package & price",
     "offeringMore": "In depth",
     "partOf": "This topic is part of {name}."
@@ -257,8 +259,8 @@
     "intro": "You know what you get, how long it takes and what it costs from the start. Work that depends on scope is quoted in writing.",
     "from": "Starting at",
     "choose": "Choose this package",
-    "empty": "Packages are being updated. Book a call and I'll send a proposal that fits your needs.",
-    "noteCustom": "For work that doesn't fit a package, I send a written proposal after a free 30-minute call.",
+    "empty": "Packages are being updated. Book a call and we'll send a proposal that fits your needs.",
+    "noteCustom": "For work that doesn't fit a package, we send a written proposal after a free 30-minute call.",
     "noteTerms": "Prices exclude taxes. Scope is agreed in writing before work starts.",
     "serviceTitle": "Packages for this service",
     "serviceSubtitle": "Start right away with a clear scope and price.",
@@ -266,7 +268,7 @@
     "moreTitle": "Other packages",
     "guaranteeTitle": "Refund guarantee on the opportunity scan",
     "guaranteeText": "If the opportunity scan doesn't give you at least 3 actionable opportunities specific to your company, we refund the full fee.",
-    "noteCapacity": "I work on every project personally, so I take on only a few at a time.",
+    "noteCapacity": "Huntay leads every project himself, so we take on only a few at a time.",
     "onRequest": "On request",
     "askForQuote": "Ask for a quote"
   },
@@ -290,7 +292,7 @@
     "breakdown": "By area",
     "separate": "separate score",
     "nextSteps": "The 3 steps to take first",
-    "learnMore": "What I do here",
+    "learnMore": "What we do here",
     "diy": "You can do some of these steps with your own team; if you want help deciding where to start, or doing it together, see the options below.",
     "ctaTitle": "Let's go through your result",
     "ctaPackageText": "The best starting point for this result: {name}. Fixed scope and price, ending in a prioritized roadmap. If you'd rather talk first, book a 30-minute call; your score is added to the booking note.",
@@ -336,7 +338,7 @@
   },
   "AboutPage": {
     "title": "About",
-    "intro": "I have been building software for over 14 years, designing architecture for 9 and leading teams for 5. My approach, projects, technologies, experience and certifications are on this page.",
+    "intro": "I have been building software for over 14 years, designing architecture for 9 and leading teams for 5. My approach, projects, experience and certifications are on this page.",
     "metaTitle": "About — Huntay AzerTürk, Software Architect",
     "metaDescription": "Huntay AzerTürk: software architect and information security specialist (OSCP, CEH) with 14+ years of experience. Projects, experience, education and writing."
   },

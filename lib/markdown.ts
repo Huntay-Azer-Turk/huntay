@@ -5,7 +5,7 @@ import {
   setupSteps,
   troubleshooting,
 } from "@/data/assistant";
-import { caseStudies } from "@/data/caseStudies";
+import { caseStudies, siteCaseStudies } from "@/data/caseStudies";
 import { siteExperience } from "@/data/experience";
 import { faq } from "@/data/faq";
 import { siteFeatured } from "@/data/featured";
@@ -156,7 +156,7 @@ function cvHomeMarkdown(lang: Lang): string {
     "",
     `## ${h.projects}`,
     "",
-    ...caseStudies.flatMap((item) => [
+    ...siteCaseStudies.flatMap((item) => [
       `### ${item.title[lang]}`,
       "",
       `${h.approach}: ${item.action[lang]}`,
@@ -205,7 +205,7 @@ function salesHomeMarkdown(lang: Lang): string {
     "",
     `## ${h.caseStudies}`,
     "",
-    ...caseStudies.flatMap((item) => [
+    ...siteCaseStudies.flatMap((item) => [
       `### ${item.title[lang]}`,
       "",
       `${h.approach}: ${item.action[lang]}`,

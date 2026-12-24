@@ -25,19 +25,9 @@ export const aboutAiProject: Localized = {
   tr: "Tekrarlanan müşteri ve teknik soruları firmanın kendi dokümanlarından yanıtlayan, kalanını ekibe devreden destek sistemleri kurdum; WhatsApp, web ve şirket içi kanallarda. Benzer firmalarda süreçleri yapay zekâ, bulut ve altyapı değişiklikleriyle %30–60 iyileştirdik.",
 };
 
-export const aboutDiscipline: Localized = {
-  en: "I bring the same discipline from my CrossFit and boxing routines into my code. High performance requires focus, consistency, and a strong foundation—whether in the gym or in system architecture.",
-  tr: "CrossFit ve boks antrenmanlarımdaki disiplini doğrudan yazdığım koda da yansıtıyorum. Yüksek performans; odaklanma, tutarlılık ve sağlam bir temel gerektirir—ister spor salonunda ister sistem mimarisinde.",
-};
-
 /** Nasıl çalışırım (24 Aralık 2026): LinkedIn "Hakkında" ile aynı anlatım. */
 export const strategicPartner: Localized = {
   en: "We start with the one process that costs you the most time or money and measure where it stands. We put a small solution live and measure again. If it works, we extend it. I run the work myself from start to finish.",
   tr: "Önce size en çok zaman ya da para kaybettiren tek bir süreci buluyor ve bugünkü durumu ölçüyoruz. Küçük bir çözümü canlıya alıyor, sonucu yeniden ölçüyoruz. İşe yarıyorsa büyütüyoruz. İşi baştan sona bizzat yürütüyorum.",
 };
 
-/** CV — Writing & Research */
-export const aboutResearch: Localized = {
-  en: "I regularly write on Medium about things like RAG chunking, nature-inspired networks, and the reality of AGI. In my spare time I also work independently on Brain-Computer Interfaces (BCI) using EEG signals and LLMs for neurodivergent individuals.",
-  tr: "Medium'da RAG parçalama, doğadan ilhamlı ağlar ve AGI'nin gerçekliği gibi konularda teknik yazılar yazıyorum. Boş zamanlarımda, bağımsız olarak, nöroçeşitli bireyler için EEG sinyalleri ve LLM'ler kullanan Brain-Computer Interfaces (BCI) üzerinde çalışıyorum.",
-};
