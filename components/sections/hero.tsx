@@ -2,14 +2,18 @@ import { heroLead } from "@/data/profile";
 import { siteConfig } from "@/lib/site";
 import { SELLING_ENABLED } from "@/lib/site-mode";
 import { getLocale, getTranslations } from "next-intl/server";
-import { ArrowRight, CalendarClock, Mail } from "lucide-react";
+import { ArrowRight, CalendarClock, Mail, MessageSquareText } from "lucide-react";
 import { LinkedinIcon } from "@/components/icons";
 import { Link } from "@/i18n/navigation";
 import Image from "next/image";
 
+const badgeClass =
+  "inline-flex items-center rounded-full border border-border bg-card px-3 py-1 font-mono text-[11px] uppercase leading-relaxed tracking-widest text-muted-foreground sm:text-xs";
+
 export async function Hero() {
   const locale = (await getLocale()) as "en" | "tr";
   const t = await getTranslations("Hero");
+  const ta = await getTranslations("Assistants");
 
   return (
     <section
@@ -23,9 +27,15 @@ export async function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/40" />
       </div>
       <div className="relative mx-auto max-w-6xl px-4 pb-20 pt-12 sm:px-6 sm:py-32">
-        <p className="mb-4 inline-flex max-w-3xl flex-wrap items-center rounded-full border border-border bg-card px-3 py-1 font-mono text-[11px] uppercase leading-relaxed tracking-widest text-muted-foreground sm:text-xs">
-          {t("eyebrow")}
-        </p>
+        <div className="mb-4 flex flex-wrap items-center gap-2">
+          <p className={badgeClass}>{t("eyebrow")}</p>
+          {SELLING_ENABLED ? (
+            <a href="#assistants" className={`${badgeClass} gap-2 transition hover:border-accent hover:text-foreground`}>
+              <MessageSquareText className="h-3.5 w-3.5 shrink-0 text-accent" aria-hidden />
+              {ta("badge")}
+            </a>
+          ) : null}
+        </div>
         {/* H1 isimle başlar: sayfanın ana varlığı (entity) kişinin kendisi. */}
         <h1 className="max-w-full min-w-0 text-balance break-words text-3xl font-semibold tracking-tight text-foreground sm:text-4xl md:max-w-3xl md:text-5xl lg:text-6xl">
           <span className="mb-3 block text-xl font-medium tracking-normal text-accent sm:text-2xl">

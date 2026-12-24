@@ -17,7 +17,7 @@ export const siteConfig = {
    * Saat ve saat dilimiyle tam ISO 8601 olmalı (Google ProfilePage yalnızca tarihi "geçersiz" sayıyor).
    * (Her build'de "şimdi" vermek arama motorlarının bu sinyale güvenmemesine yol açar.)
    */
-  contentUpdatedAt: "2026-12-24T15:00:00+03:00",
+  contentUpdatedAt: "2026-12-24T19:00:00+03:00",
   /**
    * Randevu takvimi: Cal.com (https://cal.com/huntay/intro-call — 30 dk, hafta içi 10:00–18:00 İstanbul,
    * Google Meet, Google Takvim’e bağlı). /book sayfası bu takvimi gömer; AI asistanları (MCP: /mcp)
@@ -50,6 +50,8 @@ export const siteConfig = {
    */
   /** ChatGPT uygulama dizinindeki sayfa (29 Ekim 2026'da yayınlandı). */
   chatgptAppUrl: "https://chatgpt.com/plugins/plugin_asdk_app_6ae1c947a1d88191a9da39819af029d1",
+  /** Claude dizinindeki sayfa (24 Aralık 2026'da yayınlandı). */
+  claudeAppUrl: "https://claude.ai/plugins/id/plugin_01BtEpaP1kWQa7bKqEaPoLyr",
   indexNowKey: "74ea8b75679df426cd03c5965620d3e7",
   /**
    * CV’deki telefon. `NEXT_PUBLIC_PHONE_DISPLAY=` (boş) verilirse gizlenir;

@@ -344,6 +344,7 @@ export function assistantMarkdown(lang: Lang): string {
     h.assistantIntro,
     "",
     `- ChatGPT: ${siteConfig.chatgptAppUrl}`,
+    `- Claude: ${siteConfig.claudeAppUrl}`,
     `- ${h.serverUrl}: ${mcpEndpoint}`,
     `- ${h.transport}`,
     "",
