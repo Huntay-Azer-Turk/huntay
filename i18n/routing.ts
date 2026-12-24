@@ -4,7 +4,6 @@ export const routing = defineRouting({
   locales: ["en", "tr"],
   defaultLocale: "en",
   localePrefix: "as-needed",
-  // Tarayıcı diline göre otomatik yönlendirmeyi tamamen kapatıyoruz.
-  // Siteye ilk giren HERKES (tarayıcısı Türkçe olsa bile) İngilizce görecek.
+  // next-intl'in kendi algılaması kapalı: ziyaretçi dili yalnız ana sayfada, lib/turkish-visitor.ts ile belirlenir.
   localeDetection: false,
 });

@@ -3,13 +3,15 @@ import { NextResponse, type NextRequest } from "next/server";
 import { routing } from "./i18n/routing";
 import { markdownForPath } from "./lib/markdown";
 import { siteConfig } from "./lib/site";
+import { shouldOpenInTurkish } from "./lib/turkish-visitor";
 
 const intlMiddleware = createMiddleware(routing);
 
 /**
  * 1) AI ajanları sayfayı `Accept: text/markdown` ile isterse sayfanın Markdown sürümü döner
  *    (aynı URL, içerik pazarlığı; tarayıcılar ve arama motorları HTML almaya devam eder).
- * 2) Diğer tüm istekler next-intl dil yönlendirmesinden geçer.
+ * 2) Ana sayfaya Türkiye'den ya da Türkçe tarayıcıyla gelen kişi /tr'ye yönlendirilir.
+ * 3) Diğer tüm istekler next-intl dil yönlendirmesinden geçer.
  */
 export default function middleware(request: NextRequest) {
   const accept = request.headers.get("accept") ?? "";
@@ -26,6 +28,18 @@ export default function middleware(request: NextRequest) {
         },
       });
     }
+  }
+
+  const isTurkishVisitor = shouldOpenInTurkish({
+    method: request.method,
+    pathname: request.nextUrl.pathname,
+    headers: request.headers,
+    cookies: request.cookies,
+  });
+  if (isTurkishVisitor) {
+    const url = request.nextUrl.clone();
+    url.pathname = "/tr";
+    return NextResponse.redirect(url, { status: 307, headers: { "Cache-Control": "private, no-store" } });
   }
 
   const response = intlMiddleware(request);
