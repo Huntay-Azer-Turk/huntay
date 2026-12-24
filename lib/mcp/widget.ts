@@ -1,8 +1,8 @@
-import { avatarDataUri } from "./avatar";
+import { brandLogoDataUri } from "./brand-logo";
 
 /**
  * MCP App arayüzü (ChatGPT, Claude ve MCP Apps destekleyen diğer istemcilerde sohbet içinde görünür).
- * Tek HTML dosyası; dış bağımlılık ve dış kaynak yok (fotoğraf gömülü, linkler host üzerinden açılır).
+ * Tek HTML dosyası; dış bağımlılık ve dış kaynak yok (logo gömülü, linkler host üzerinden açılır).
  * Host ile postMessage üzerinden JSON-RPC konuşur (spec: @modelcontextprotocol/ext-apps, protokol 2026-01-26).
  * Araç sonucu `structuredContent.kind` alanına göre çizilir: profile | services | service | availability | booking.
  * Eski ChatGPT Apps SDK çalışma ortamı (`window.openai`) için de basit bir yedek yol var.
@@ -24,7 +24,7 @@ export const widgetHtml = String.raw`<!doctype html>
   html, body { margin:0; background:transparent; color:var(--fg); font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
   .wrap { padding:16px; background:var(--bg); border-radius:16px; }
   .head { display:flex; gap:12px; align-items:center; }
-  .avatar { width:52px; height:52px; border-radius:999px; object-fit:cover; border:2px solid var(--accent); flex:none; }
+  .logo { width:52px; height:52px; border-radius:12px; flex:none; }
   .name { font-weight:600; font-size:16px; }
   .sub { color:var(--muted); font-size:13px; }
   h2 { font-size:15px; margin:16px 0 8px; }
@@ -55,7 +55,7 @@ export const widgetHtml = String.raw`<!doctype html>
 <div class="wrap" id="root"><p>…</p></div>
 <script>
 (function () {
-  var AVATAR = "${avatarDataUri}";
+  var LOGO = "${brandLogoDataUri}";
   var T = {
     en: { book: "Book a 30-min call", services: "All services", website: "Website", details: "Details", pick: "Pick a time (times in", calendar: "Booking page", noSlots: "No open times in this range. Open the booking page to see more dates.", fitFor: "Best fit for: ", noMatch: "No direct match for your need; all services:", match: "Match: ", booked: "Your intro call is booked", meet: "Join link", sent: "A confirmation email with the calendar invite is on its way.", whatsapp: "WhatsApp", want: "I'd like to book the intro call on ", at: " at ", start: " (start: ", tz: ", time zone: ", end: ").", fallback: "Online booking isn't available right now. Pick a time on the booking page or send a quick message.", failed: "This time could not be booked.", tip: "Tip: click a time and I'll book it for you." },
     tr: { book: "30 dk görüşme planla", services: "Tüm hizmetler", website: "Web sitesi", details: "Detaylar", pick: "Bir saat seçin (saatler:", calendar: "Randevu sayfası", noSlots: "Bu aralıkta boş saat yok. Diğer tarihler için randevu sayfasını açın.", fitFor: "İhtiyacınıza en uygun: ", noMatch: "İhtiyacınızla doğrudan eşleşen hizmet yok; tüm hizmetler:", match: "Eşleşen: ", booked: "Tanışma görüşmeniz planlandı", meet: "Görüşme linki", sent: "Takvim davetini içeren onay e-postası gönderiliyor.", whatsapp: "WhatsApp", want: "Tanışma görüşmesini şu saate almak istiyorum: ", at: " ", start: " (başlangıç: ", tz: ", saat dilimi: ", end: ").", fallback: "Çevrim içi randevu şu an kullanılamıyor. Randevu sayfasından bir saat seçin veya kısa bir mesaj gönderin.", failed: "Bu saat için randevu oluşturulamadı.", tip: "İpucu: bir saate tıklayın, randevuyu sizin için oluşturayım." }
@@ -112,7 +112,7 @@ export const widgetHtml = String.raw`<!doctype html>
   }
   function header(d) {
     var h = el("div", "head");
-    var img = el("img", "avatar"); img.src = AVATAR; img.alt = ""; h.appendChild(img);
+    var img = el("img", "logo"); img.src = LOGO; img.alt = ""; h.appendChild(img);
     var box = el("div");
     box.appendChild(el("div", "name", d.name || "Huntay AzerTürk"));
     if (d.headline) box.appendChild(el("div", "sub", d.headline));
