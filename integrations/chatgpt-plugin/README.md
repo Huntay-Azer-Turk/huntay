@@ -28,6 +28,7 @@ Bu README ZIP'e eklenmez.
 
 ## Notlar
 
+- Örnek sorular (`defaultPrompt`) çevrilemez ve "Sohbette dene" düğmesi ilkini soru kutusuna yazar; bu yüzden Türkçe tutulur. OpenAI temel açıklamayı İngilizce istiyor, `translations` metinlerini ise dizinde henüz göstermiyor.
 - Aynı anda yalnızca bir sürüm incelemede olabilir. İnceleme sürerken araçları değiştirmeyin; gerekirse incelemeyi iptal edip yeniden gönderin.
 - İnceleyiciler test için gerçek randevu oluşturabilir; bunları onay e-postasındaki bağlantıdan veya Cal.com'dan iptal edin.
 - Sunucu kökeni (`https://huntayazerturk.com`) değişirse yeni bir eklenti gerekir; yalnızca yol değişirse yeni sürüm yeterlidir.
