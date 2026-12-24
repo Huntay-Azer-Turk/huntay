@@ -4,7 +4,7 @@ Bu klasör, `https://huntayazerturk.com/mcp` MCP sunucusunu ChatGPT eklenti dizi
 
 - `plugin.json`: listeleme bilgileri (ad, açıklamalar, URL'ler, görseller), inceleme test senaryoları (5 olumlu + 3 olumsuz) ve yayın notları (Türkçe çeviri dahil).
 - `mcp.json`: tek uzak MCP sunucusu, kimlik doğrulama yok.
-- `assets/`: logo, ikon ve ekran görüntüleri (`public/icons` ve `public/press` kopyaları).
+- `assets/`: logo ve ikon (`public/icons` kopyaları). OpenAI artık pakette ekran görüntüsü kabul etmiyor (`interface.screenshots` alanı reddediliyor); ekran görüntüleri yalnızca `public/press` içinde.
 
 Araç adları, açıklamaları veya sunucu davranışı değişirse `plugin.json` içindeki test senaryolarını ve `version` alanını güncelleyin.
 
