@@ -40,7 +40,6 @@ export async function SiteFooter() {
           <p>
             © {new Date().getFullYear()} {siteConfig.name}. {t("rights")}
           </p>
-          <p className="font-mono text-xs">{t("built")}</p>
         </div>
       </div>
     </footer>

@@ -41,8 +41,8 @@
     "backHome": "Ana sayfaya dön"
   },
   "About": {
-    "title": "Hakkında",
-    "subtitle": "Özgeçmişin ötesinde derinlik",
+    "title": "Yaklaşımım",
+    "subtitle": "İşe nasıl bakıyorum, neye öncelik veriyorum.",
     "philosophyTitle": "Sade ve maliyet etkin",
     "academicTitle": "Akademik bakış",
     "securityTitle": "Güvenlik öncelikli mimari",
@@ -180,7 +180,6 @@
   },
   "Footer": {
     "rights": "Tüm hakları saklıdır.",
-    "built": "Next.js ile — tasarımda yalınlık.",
     "privacy": "Gizlilik politikası",
     "terms": "Kullanım koşulları",
     "assistant": "ChatGPT ve Claude'da kullan (MCP)",
@@ -373,6 +372,7 @@
     "updated": "Güncelleme:",
     "faq": "Sık sorulan sorular",
     "relatedService": "{name} hizmetini inceleyin",
-    "other": "Diğer rehberler"
+    "other": "Diğer rehberler",
+    "read": "Rehberi oku"
   }
 }

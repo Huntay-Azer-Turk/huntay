@@ -9,7 +9,7 @@ const sources = await Promise.all(serviceFiles.map((file) => readFile(new URL(`.
 const slugs = sources.flatMap((source) => [...source.matchAll(/^\s{2,4}slug: "([^"]+)"/gm)].map((m) => m[1]));
 const guideIndex = await readFile(new URL("../data/guides/index.ts", import.meta.url), "utf8");
 const guides = [...guideIndex.matchAll(/from "\.\/([a-z-]+)"/g)].map((m) => m[1]).filter((name) => name !== "types");
-const keys = ["home", "services", "book", ...slugs.map((s) => `service-${s}`), ...guides.map((s) => `guide-${s}`)];
+const keys = ["home", "services", "packages", "book", ...slugs.map((s) => `service-${s}`), ...guides.map((s) => `guide-${s}`)];
 
 for (const lang of ["en", "tr"]) {
   await mkdir(new URL(`../public/og/${lang}/`, import.meta.url), { recursive: true });
