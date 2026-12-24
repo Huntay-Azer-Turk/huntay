@@ -26,8 +26,6 @@
     "valueProp": "Yapay zekâ dönüşümü ve firmalarda verimlilik artışı.",
     "ctaBook": "Tanışma görüşmesi planla",
     "ctaPackages": "Paketler ve fiyatlar",
-    "linkChatgpt": "ChatGPT'de aç",
-    "linkClaude": "Claude ve diğer asistanlar",
     "ctaAssessment": "Ücretsiz yapay zekâ olgunluk testi",
     "ctaLinkedin": "LinkedIn profilim",
     "ctaContact": "İletişim",
@@ -100,16 +98,15 @@
     "requestSubject": "Tanışma görüşmesi talebi",
     "otherTitle": "Diğer iletişim yolları",
     "aiTitle": "ChatGPT, Claude veya Gemini üzerinden randevu alın",
-    "aiText": "Asistanımız yapay zekâ sohbetlerinde de çalışıyor. Aşağıdaki adresi özel bağlayıcı (connector) olarak ekleyin, sonra sadece isteyin; örneğin: “Huntay ile gelecek hafta tanışma görüşmesi ayarla.” Boş saatleri sohbetin içinde gösterir ve randevuyu sizin için oluşturur.",
-    "aiUrlLabel": "Bağlayıcı (MCP sunucusu) adresi",
+    "aiText": "Asistanımız ChatGPT ve Claude dizinlerinde yayında. Uygulamayı ekleyin, sonra sadece isteyin; örneğin: “Huntay ile gelecek hafta tanışma görüşmesi ayarla.” Boş saatleri sohbetin içinde gösterir ve randevuyu sizin için oluşturur.",
+    "aiUrlLabel": "Diğer asistanlar için MCP sunucusu adresi",
     "aiStepsTitle": "Nereye eklenir?",
-    "aiClaude": "Claude: Settings → Connectors → Add custom connector",
-    "aiChatgpt": "ChatGPT: Settings → Apps → Developer mode → Create app",
+    "aiClaude": "Claude: “Claude'da aç” düğmesiyle dizinden ekleyin",
+    "aiChatgpt": "ChatGPT: “ChatGPT'de aç” düğmesiyle dizinden ekleyin",
     "aiGemini": "Gemini: Settings → Connected Apps → Add a custom app",
     "aiNote": "Kayıt veya API anahtarı gerekmez. MCP uyumlu her asistanla çalışır.",
     "aiDocs": "Kurulum rehberi, araçlar ve örnek komutlar",
     "loading": "Takvim yükleniyor…",
-    "openInChatgpt": "ChatGPT'de aç",
     "packageNotePrefix": "İlgilenilen konu",
     "selectedPackage": "Seçilen paket",
     "capacity": "İşin başında her zaman Huntay var; bu yüzden aynı anda az sayıda iş alıyoruz."
@@ -233,8 +230,7 @@
     "supportTitle": "Destek",
     "supportText": "Bağlayıcıyla ilgili soru, sorun veya geri bildirim için:",
     "versionLabel": "Sürüm",
-    "bookCta": "Bunun yerine web sitesinden randevu alın",
-    "openInChatgpt": "ChatGPT'de aç"
+    "bookCta": "Bunun yerine web sitesinden randevu alın"
   },
   "Consent": {
     "title": "Çerez tercihleri",
@@ -374,5 +370,17 @@
     "relatedService": "{name} hizmetini inceleyin",
     "other": "Diğer rehberler",
     "read": "Rehberi oku"
+  },
+  "Assistants": {
+    "eyebrow": "Kendi yapay zekâ uygulamamız",
+    "title": "ChatGPT ve Claude dizinlerinde yayındayız",
+    "badge": "ChatGPT ve Claude'da yayında",
+    "text": "Firmalara önerdiğimizi kendi işimizde de kullanıyoruz. Asistanımızı kendimiz geliştirdik; iki dizinin de incelemesinden geçip yayına girdi. Hizmetleri ve fiyatları sorabilir, boş saatleri görüp görüşme planlayabilirsiniz.",
+    "openInChatgpt": "ChatGPT'de aç",
+    "openInClaude": "Claude'da aç",
+    "more": "Nasıl çalışıyor?",
+    "chatLabel": "Örnek sohbet",
+    "chatQuestion": "Ekibimiz siparişleri her gün elle giriyor. Huntay AzerTürk'ün hangi hizmeti uygun?",
+    "chatAnswer": "Yapay Zekâ Dönüşümü. En çok zaman kaybettiren süreçle başlanır, önce ve sonra ölçülür. İsterseniz boş saatlere bakıp 30 dakikalık bir görüşme planlayabilirim."
   }
 }

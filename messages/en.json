@@ -26,8 +26,6 @@
     "valueProp": "AI transformation and better business efficiency.",
     "ctaBook": "Book an intro call",
     "ctaPackages": "Packages and prices",
-    "linkChatgpt": "Open in ChatGPT",
-    "linkClaude": "Claude & other assistants",
     "ctaAssessment": "Free AI maturity test",
     "ctaLinkedin": "My LinkedIn profile",
     "ctaContact": "Contact",
@@ -100,16 +98,15 @@
     "requestSubject": "Intro call request",
     "otherTitle": "Other ways to reach us",
     "aiTitle": "Book from ChatGPT, Claude or Gemini",
-    "aiText": "Our assistant also works inside AI chats. Add the address below as a custom connector, then just ask, for example: “Book an intro call with Huntay next week.” It shows the free times right in the chat and books the call for you.",
-    "aiUrlLabel": "Connector (MCP server) address",
+    "aiText": "Our assistant is live in the ChatGPT and Claude directories. Add the app, then just ask, for example: “Book an intro call with Huntay next week.” It shows the free times right in the chat and books the call for you.",
+    "aiUrlLabel": "MCP server address for other assistants",
     "aiStepsTitle": "Where to add it",
-    "aiClaude": "Claude: Settings → Connectors → Add custom connector",
-    "aiChatgpt": "ChatGPT: Settings → Apps → Developer mode → Create app",
+    "aiClaude": "Claude: add it from the directory with “Open in Claude”",
+    "aiChatgpt": "ChatGPT: add it from the directory with “Open in ChatGPT”",
     "aiGemini": "Gemini: Settings → Connected Apps → Add a custom app",
     "aiNote": "No sign-up or API key needed. Works with any MCP-compatible assistant.",
     "aiDocs": "Setup guide, tools and example prompts",
     "loading": "Loading calendar…",
-    "openInChatgpt": "Open in ChatGPT",
     "packageNotePrefix": "Interested in",
     "selectedPackage": "Selected package",
     "capacity": "Huntay leads every project himself, so we take on only a few at a time."
@@ -233,8 +230,7 @@
     "supportTitle": "Support",
     "supportText": "Questions, problems or feedback about the connector:",
     "versionLabel": "Version",
-    "bookCta": "Book on the website instead",
-    "openInChatgpt": "Open in ChatGPT"
+    "bookCta": "Book on the website instead"
   },
   "Consent": {
     "title": "Cookie preferences",
@@ -374,5 +370,17 @@
     "relatedService": "See the service: {name}",
     "other": "Other guides",
     "read": "Read the guide"
+  },
+  "Assistants": {
+    "eyebrow": "Our own AI app",
+    "title": "Live in the ChatGPT and Claude directories",
+    "badge": "Live in ChatGPT and Claude",
+    "text": "We use what we recommend. We built our own assistant, and it passed review in both directories. Ask about services and prices, see open times and book a call.",
+    "openInChatgpt": "Open in ChatGPT",
+    "openInClaude": "Open in Claude",
+    "more": "How it works",
+    "chatLabel": "Example chat",
+    "chatQuestion": "Our team types orders in by hand every day. Which of Huntay AzerTürk's services fits?",
+    "chatAnswer": "AI Transformation. It starts with the process that costs you the most time and measures it before and after. I can also check open times and book a 30-minute call for you."
   }
 }

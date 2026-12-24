@@ -1,4 +1,5 @@
 import { AiPath } from "@/components/sections/ai-path";
+import { Assistants } from "@/components/sections/assistants";
 import { CaseStudies } from "@/components/sections/case-studies";
 import { ContactFooter } from "@/components/sections/contact-footer";
 import { Expertise } from "@/components/sections/expertise";
@@ -38,6 +39,7 @@ export default async function HomePage({ params }: Props) {
           <Metrics />
           <CaseStudies items={homeCaseStudies} showAllLink />
           <Faq />
+          <Assistants />
         </>
       ) : (
         // Öz geçmiş kipi (lib/site-mode.ts)

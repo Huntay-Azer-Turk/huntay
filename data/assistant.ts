@@ -96,8 +96,8 @@ export const setupSteps: SetupStep[] = [
   {
     client: "Claude",
     steps: {
-      en: "Settings → Connectors → Add custom connector. Name it “Huntay AzerTürk”, paste the server address and save. No sign-in is needed.",
-      tr: "Settings → Connectors → Add custom connector. Adını “Huntay AzerTürk” koyun, sunucu adresini yapıştırıp kaydedin. Giriş gerekmez.",
+      en: "Open Huntay AzerTürk in the Claude directory (button above) and connect it. It asks for no extra sign-in.",
+      tr: "Claude dizinindeki Huntay AzerTürk sayfasını açın (yukarıdaki buton) ve bağlayın. Ayrıca giriş istemez.",
     },
   },
   {

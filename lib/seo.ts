@@ -550,7 +550,7 @@ export function buildAssistantGraph(
       softwareVersion: app.version,
       url: pageUrl,
       installUrl: app.endpoint,
-      sameAs: [siteConfig.chatgptAppUrl],
+      sameAs: [siteConfig.chatgptAppUrl, siteConfig.claudeAppUrl],
       description: page.description,
       author: { "@id": personId },
       provider: { "@id": personId },
