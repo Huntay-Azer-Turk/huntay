@@ -1,3 +1,4 @@
+import { siteConfig } from "@/lib/site";
 import type { LegalSection } from "./types";
 
 /**
@@ -6,7 +7,7 @@ import type { LegalSection } from "./types";
  * nasıl çalıştığını anlatır; davranış değişirse burayı ve tarihi güncelleyin.
  * Metinde URL'den hemen sonra nokta gelebilir; bağlantıya dönüştürülürken noktalama dışarıda kalır.
  */
-export const termsUpdatedAt = "2026-10-28";
+export const termsUpdatedAt = "2026-12-26";
 
 export const termsSections: LegalSection[] = [
   {
@@ -14,8 +15,8 @@ export const termsSections: LegalSection[] = [
     title: { en: "About these terms", tr: "Bu koşullar hakkında" },
     body: [
       {
-        en: "These terms apply to this website (huntayazerturk.com) and to its AI assistant integration, the MCP server at https://huntayazerturk.com/mcp (the “server”). Both are run by Huntay AzerTürk, Istanbul, Türkiye. By using the website or connecting the server to an AI assistant, you accept these terms. Questions: huntay.azerturk@gmail.com.",
-        tr: "Bu koşullar bu web sitesi (huntayazerturk.com) ve sitenin yapay zekâ asistanı entegrasyonu olan https://huntayazerturk.com/mcp adresindeki MCP sunucusu (“sunucu”) için geçerlidir. İkisi de Huntay AzerTürk (İstanbul, Türkiye) tarafından yürütülür. Siteyi kullanarak veya sunucuyu bir yapay zekâ asistanına bağlayarak bu koşulları kabul etmiş olursunuz. Sorularınız için: huntay.azerturk@gmail.com.",
+        en: `These terms apply to this website (huntayazerturk.com) and to its AI assistant integration, the MCP server at https://huntayazerturk.com/mcp (the “server”). Both are run by Huntay AzerTürk (${siteConfig.brandName}), Istanbul, Türkiye. By using the website or connecting the server to an AI assistant, you accept these terms. Questions: ${siteConfig.contactEmail}.`,
+        tr: `Bu koşullar bu web sitesi (huntayazerturk.com) ve sitenin yapay zekâ asistanı entegrasyonu olan https://huntayazerturk.com/mcp adresindeki MCP sunucusu (“sunucu”) için geçerlidir. İkisi de Huntay AzerTürk (${siteConfig.brandName}; İstanbul, Türkiye) tarafından yürütülür. Siteyi kullanarak veya sunucuyu bir yapay zekâ asistanına bağlayarak bu koşulları kabul etmiş olursunuz. Sorularınız için: ${siteConfig.contactEmail}.`,
       },
     ],
   },

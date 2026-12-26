@@ -46,7 +46,7 @@ export function SiteHeader() {
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         >
           <BrandMark className="h-6 w-auto" />
-          {siteConfig.name.split(" ")[0]}
+          {siteConfig.brandName}
         </Link>
 
         {/* lg altı: bağlantılar + dil seçici + tema + "Görüşme planla" tek satıra sığmıyor; hamburger menü. */}

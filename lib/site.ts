@@ -1,5 +1,7 @@
 export const siteConfig = {
   name: "Huntay AzerTürk",
+  /** Danışmanlık işinin markası: üst ve alt bilgi, yapılandırılmış veri. Kişinin adı `name` olarak kalır. */
+  brandName: "Huntay Soft",
   givenName: "Huntay",
   familyName: "AzerTürk",
   /** Arama motorları / AI asistanları için yazım varyantları (ASCII vb.). */
@@ -17,7 +19,7 @@ export const siteConfig = {
    * Saat ve saat dilimiyle tam ISO 8601 olmalı (Google ProfilePage yalnızca tarihi "geçersiz" sayıyor).
    * (Her build'de "şimdi" vermek arama motorlarının bu sinyale güvenmemesine yol açar.)
    */
-  contentUpdatedAt: "2026-12-25T00:10:00+03:00",
+  contentUpdatedAt: "2026-12-26T10:45:00+03:00",
   /**
    * Randevu takvimi: Cal.com (https://cal.com/huntay/intro-call — 30 dk, hafta içi 10:00–18:00 İstanbul,
    * Google Meet, Google Takvim’e bağlı). /book sayfası bu takvimi gömer; AI asistanları (MCP: /mcp)
@@ -65,7 +67,7 @@ export const siteConfig = {
     process.env.NEXT_PUBLIC_PHONE_TEL === ""
       ? ""
       : (process.env.NEXT_PUBLIC_PHONE_TEL ?? "+905538328477"),
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "huntay.azerturk@gmail.com",
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "huntay@huntaysoft.com",
   whatsappUrl: process.env.NEXT_PUBLIC_WHATSAPP_URL ?? "https://wa.me/905538328477",
   baseUrl:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??

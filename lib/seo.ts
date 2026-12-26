@@ -291,7 +291,7 @@ export function buildSiteGraph(locale: AppLocale, personDescription: string) {
       "@id": websiteId,
       url: localeUrl("en"),
       name: siteConfig.name,
-      alternateName: ["huntayazerturk.com", ...siteConfig.alternateNames],
+      alternateName: [siteConfig.brandName, "huntayazerturk.com", ...siteConfig.alternateNames],
       inLanguage: ["en", "tr"],
       publisher: { "@id": personId },
     },
@@ -308,6 +308,7 @@ function professionalService(locale: AppLocale) {
       locale === "tr"
         ? `${siteConfig.name} — Yapay Zekâ Dönüşümü ve Yazılım Mimarisi`
         : `${siteConfig.name} — AI Transformation & Software Architecture`,
+    alternateName: siteConfig.brandName,
     url: localeUrl(locale, "/services"),
     image: absoluteUrl(ogImagePath(locale, "/services")),
     description:

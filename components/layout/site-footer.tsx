@@ -38,8 +38,11 @@ export async function SiteFooter() {
         </nav>
         <div className="mt-6 flex flex-col items-center justify-between gap-2 text-center md:flex-row md:text-left">
           <p>
-            © {new Date().getFullYear()} {siteConfig.name}. {t("rights")}
+            © {new Date().getFullYear()} {siteConfig.brandName} · {siteConfig.name}. {t("rights")}
           </p>
+          <a href={`mailto:${siteConfig.contactEmail}`} className={linkClass}>
+            {siteConfig.contactEmail}
+          </a>
         </div>
       </div>
     </footer>

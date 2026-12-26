@@ -72,7 +72,7 @@ export async function ContactFooter() {
                 className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-3 text-sm font-medium transition hover:border-accent"
               >
                 <Mail className="h-4 w-4" aria-hidden />
-                {t("email")}
+                {siteConfig.contactEmail}
               </a>
             ) : null}
           </div>
