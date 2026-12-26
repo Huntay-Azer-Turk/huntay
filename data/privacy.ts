@@ -1,3 +1,4 @@
+import { siteConfig } from "@/lib/site";
 import type { LegalSection } from "./types";
 
 /**
@@ -5,7 +6,7 @@ import type { LegalSection } from "./types";
  * herkese açık bir gizlilik politikası ister. Metin, sitenin ve MCP sunucusunun gerçekte
  * ne yaptığını anlatır; bir şey değişirse (ör. analitik eklenirse) burayı güncelleyin.
  */
-export const privacyUpdatedAt = "2026-10-28";
+export const privacyUpdatedAt = "2026-12-26";
 
 export const privacySections: LegalSection[] = [
   {
@@ -13,8 +14,8 @@ export const privacySections: LegalSection[] = [
     title: { en: "Who is responsible", tr: "Sorumlu kişi" },
     body: [
       {
-        en: "This website (huntayazerturk.com) and its AI assistant integration are run by Huntay AzerTürk, Istanbul, Turkey. For any privacy question or request, email huntay.azerturk@gmail.com.",
-        tr: "Bu web sitesi (huntayazerturk.com) ve yapay zekâ asistanı entegrasyonu Huntay AzerTürk (İstanbul, Türkiye) tarafından yürütülür. Gizlilikle ilgili her türlü soru ve talep için: huntay.azerturk@gmail.com.",
+        en: `This website (huntayazerturk.com) and its AI assistant integration are run by Huntay AzerTürk (${siteConfig.brandName}), Istanbul, Turkey. For any privacy question or request, email ${siteConfig.contactEmail}.`,
+        tr: `Bu web sitesi (huntayazerturk.com) ve yapay zekâ asistanı entegrasyonu Huntay AzerTürk (${siteConfig.brandName}; İstanbul, Türkiye) tarafından yürütülür. Gizlilikle ilgili her türlü soru ve talep için: ${siteConfig.contactEmail}.`,
       },
     ],
   },
@@ -101,8 +102,8 @@ export const privacySections: LegalSection[] = [
     title: { en: "Retention and your rights", tr: "Saklama süresi ve haklarınız" },
     body: [
       {
-        en: "Booking details are kept only as long as needed for our communication and any legal obligations. Under the GDPR and Turkey's KVKK you can ask to access, correct or delete your data at any time by emailing huntay.azerturk@gmail.com; you can also cancel or reschedule a booking with the links in your confirmation email.",
-        tr: "Randevu bilgileri yalnızca iletişimimiz ve olası yasal yükümlülükler için gerektiği süre boyunca saklanır. KVKK ve GDPR kapsamında verilerinize erişmeyi, düzeltilmesini veya silinmesini istediğiniz zaman huntay.azerturk@gmail.com adresine yazarak talep edebilirsiniz; randevunuzu onay e-postasındaki bağlantılarla iptal edebilir veya erteleyebilirsiniz.",
+        en: `Booking details are kept only as long as needed for our communication and any legal obligations. Under the GDPR and Turkey's KVKK you can ask to access, correct or delete your data at any time by emailing ${siteConfig.contactEmail}; you can also cancel or reschedule a booking with the links in your confirmation email.`,
+        tr: `Randevu bilgileri yalnızca iletişimimiz ve olası yasal yükümlülükler için gerektiği süre boyunca saklanır. KVKK ve GDPR kapsamında verilerinize erişmeyi, düzeltilmesini veya silinmesini istediğiniz zaman ${siteConfig.contactEmail} adresine yazarak talep edebilirsiniz; randevunuzu onay e-postasındaki bağlantılarla iptal edebilir veya erteleyebilirsiniz.`,
       },
     ],
   },
