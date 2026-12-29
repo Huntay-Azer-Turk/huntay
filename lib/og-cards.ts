@@ -46,13 +46,13 @@ const cvHome = {
 
 const salesHome = {
   en: {
-    subtitle: "Software Architect",
-    tagline: "AI transformation and better business efficiency",
+    subtitle: "Finding and fixing business bottlenecks",
+    tagline: "Diagnosis first, then a small trial and a measured result",
     chips: ["AI transformation", "Software architecture", "14+ years"],
   },
   tr: {
-    subtitle: "Yazılım Mimarı",
-    tagline: "Yapay zekâ dönüşümü ve firmalarda verimlilik artışı",
+    subtitle: "İş süreçlerinde darboğaz teşhisi ve çözümü",
+    tagline: "Önce teşhis, sonra küçük bir deneme, ölçülen sonuç",
     chips: ["Yapay zekâ dönüşümü", "Yazılım mimarisi", "14+ yıl"],
   },
 } as const;

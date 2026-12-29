@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "Huntay AzerTürk — Yazılım Mimarı | Yapay Zekâ Dönüşümü",
-    "description": "Huntay AzerTürk, firmaların süreçlerini yapay zekâ ile hızlandıran bir yazılım mimarı. Yapay zekâ dönüşümü ve yazılım mimarisi: fırsat taraması, pilot, canlı kurulum. 14 yılı aşkın deneyim."
+    "title": "Huntay AzerTürk | İş süreçlerinde darboğaz teşhisi ve çözümü",
+    "description": "Huntay AzerTürk, firmaları yavaşlatan darboğazları bulup çözen bir yazılım mimarı. Önce teşhis, sonra küçük bir deneme, ölçülen sonuç; gerektiğinde yapay zekâ. 14 yılı aşkın deneyim."
   },
   "Nav": {
     "about": "Hakkında",
@@ -29,8 +29,8 @@
     "ctaAssessment": "Ücretsiz yapay zekâ olgunluk testi",
     "ctaLinkedin": "LinkedIn profilim",
     "ctaContact": "İletişim",
-    "headline": "Firmanızı yavaşlatan işleri yapay zekâ ile hızlandırıyoruz",
-    "lead": "Elle girilen veriler, geç yanıtlanan müşteriler, günlerce süren teklifler: size en çok kaybettiren süreçle başlıyor, sonucu ölçüyoruz. Mevcut yazılımınız değişmiyor.",
+    "headline": "Firmanızı yavaşlatan darboğazı bulup çözüyoruz",
+    "lead": "Elle girilen veriler, geç yanıtlanan müşteriler, günlerce süren teklifler: en çok kaybettiren işi yerinde inceliyor, küçük bir denemeyle çözüp sonucu ölçüyoruz. Gerektiğinde yapay zekâ kullanıyoruz, mevcut yazılımınız değişmiyor.",
     "proof": "Benzer firmalarda süreçleri yapay zekâ, bulut ve altyapı değişiklikleriyle %30⁠–⁠60 iyileştirdik."
   },
   "NotFound": {
