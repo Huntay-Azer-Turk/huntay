@@ -68,6 +68,15 @@ export function buildGuideGraph(locale: AppLocale, guide: Guide, labels: CrumbLa
       mainEntityOfPage: pageUrl,
       isPartOf: { "@id": websiteId },
       about: { "@id": serviceId(guide.serviceSlug) },
+      ...(guide.sources?.length
+        ? {
+            citation: guide.sources.map((source) => ({
+              "@type": "CreativeWork",
+              name: source.title[locale],
+              ...(source.url ? { url: source.url } : {}),
+            })),
+          }
+        : {}),
     },
     breadcrumbNode(pageUrl, [
       { name: labels.home, url: localeUrl(locale) },

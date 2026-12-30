@@ -1,7 +1,8 @@
+import { guidesByTopic } from "@/data/guides";
 import { Link } from "@/i18n/navigation";
 import { buttonPrimary, buttonSecondary } from "@/lib/ui";
 import { ArrowRight, CalendarClock, Timer } from "lucide-react";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 
 /**
  * Ana sayfa "Nasıl çalışıyoruz": tanıdık sorunlar, üç adım (tarama, ilk süreç, canlı kurulum) ve sonuç.
@@ -15,6 +16,7 @@ const STEPS = [
 
 export async function AiPath() {
   const t = await getTranslations("AiPath");
+  const locale = (await getLocale()) === "tr" ? "tr" : "en";
 
   return (
     <section id="how" className="scroll-mt-16 border-b border-border py-20 sm:py-28">
@@ -33,6 +35,16 @@ export async function AiPath() {
               <li key={key} className="flex gap-3 text-muted-foreground">
                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
                 <span>{t(key)}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 font-medium text-foreground">{t("guidesTitle")}</p>
+          <ul className="mt-3 space-y-2">
+            {guidesByTopic("manufacturing").map((guide) => (
+              <li key={guide.slug}>
+                <Link href={`/guides/${guide.slug}`} className="text-accent hover:underline">
+                  {guide.title[locale]}
+                </Link>
               </li>
             ))}
           </ul>

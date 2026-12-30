@@ -2,6 +2,7 @@ import type { Guide } from "./types";
 
 export const partTimeArchitectGuide: Guide = {
   slug: "part-time-software-architect",
+  topic: "basics",
   serviceSlug: "software-architecture",
   publishedAt: "2026-12-24",
   updatedAt: "2026-12-24",

@@ -49,6 +49,14 @@ export function guideText(source: Guide, lang: Lang, heading = "## "): string {
       ...(section.list?.length ? [""] : []),
     ]),
     ...guide.faq.flatMap((item) => [`${heading}${item.question[lang]}`, "", item.answer[lang], ""]),
+    ...(guide.sources?.length
+      ? [
+          `${heading}${lang === "tr" ? "Kaynaklar" : "Sources"}`,
+          "",
+          ...guide.sources.map((source) => `- ${source.title[lang]}${source.url ? `: ${source.url}` : ""}`),
+          "",
+        ]
+      : []),
   ].join("\n");
 }
 
