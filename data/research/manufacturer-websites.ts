@@ -72,8 +72,8 @@ export const foundedBars: GuideBars = {
 
 export const marketBars: GuideBars = {
   caption: {
-    en: "Countries named as export markets, share of 2,929 manufacturers",
-    tr: "İhracat pazarı olarak adı geçen ülkeler, 2.929 üretici içindeki payı",
+    en: "Countries named as export markets, share of 1,733 exporting manufacturers",
+    tr: "İhracat pazarı olarak adı geçen ülkeler, 1.733 ihracatçı üretici içindeki payı",
   },
   unit: "%",
   rows: research.markets.countries.slice(0, 20).map((country) => ({ label: { en: country.en, tr: country.tr }, value: barShare(country.share) })),
