@@ -10,6 +10,8 @@ import {
   hasMarketingTags,
   type ConsentChoice,
 } from "@/lib/analytics";
+import { clickEventFor } from "@/lib/click-event";
+import { isDeviceExcluded, isVisitMeasured } from "@/lib/measurement-scope";
 import { track } from "@/lib/track";
 import { buttonPrimary, buttonSecondary } from "@/lib/ui";
 import { useTranslations } from "next-intl";
@@ -135,6 +137,7 @@ function loadLinkedIn() {
 }
 
 function applyChoice(choice: ConsentChoice) {
+  if (!isVisitMeasured()) return;
   loadGoogle(choice);
   loadClarity(choice);
   if (choice.marketing) {
@@ -156,14 +159,6 @@ function clearTrackingCookies() {
   }
 }
 
-function contactMethod(href: string): "whatsapp" | "email" | "phone" | "linkedin" | null {
-  if (href.startsWith("mailto:")) return "email";
-  if (href.startsWith("tel:")) return "phone";
-  if (/^https?:\/\/(api\.)?(wa\.me|whatsapp\.com)/.test(href)) return "whatsapp";
-  if (/^https?:\/\/([a-z]+\.)?linkedin\.com\//.test(href)) return "linkedin";
-  return null;
-}
-
 export function ConsentManager() {
   const t = useTranslations("Consent");
   const pathname = usePathname();
@@ -175,6 +170,11 @@ export function ConsentManager() {
 
   useEffect(() => {
     if (!hasAnyConsentTags) return;
+    // Site sahibinin cihazı: soru sorulmaz, etiket yüklenmez, önceki çerezler silinir.
+    if (isDeviceExcluded()) {
+      clearTrackingCookies();
+      return;
+    }
     const choice = readChoice();
     current.current = choice;
     if (choice) {
@@ -210,16 +210,9 @@ export function ConsentManager() {
     const onClick = (event: MouseEvent) => {
       const anchor = (event.target as Element | null)?.closest?.("a");
       const href = anchor?.getAttribute("href");
-      if (!anchor || !href) return;
-      const location = window.location.pathname;
-      const method = contactMethod(href);
-      if (method) {
-        track({ name: "contact_click", params: { method, location } });
-        return;
-      }
-      if (/^\/(tr\/)?book\/?$/.test(href) && !/\/book\/?$/.test(location)) {
-        track({ name: "cta_click", params: { target: "book", location } });
-      }
+      if (!href) return;
+      const clickEvent = clickEventFor(href, window.location.pathname);
+      if (clickEvent) track(clickEvent);
     };
     document.addEventListener("click", onClick, { capture: true });
     return () => document.removeEventListener("click", onClick, { capture: true });

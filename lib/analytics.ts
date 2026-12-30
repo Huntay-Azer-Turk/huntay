@@ -46,9 +46,21 @@ export type ConsentChoice = {
   v: number;
 };
 
+export type ContactMethod = "whatsapp" | "email" | "phone" | "linkedin";
+
 /** Sitede ölçülen olaylar. GA4'te "generate_lead" anahtar etkinlik (dönüşüm) olarak işaretli. */
 export type AnalyticsEvent =
   | { name: "generate_lead"; params: { method: "booking" | "booking_request"; source: string } }
-  | { name: "contact_click"; params: { method: "whatsapp" | "email" | "phone" | "linkedin"; location: string } }
+  | { name: "contact_click"; params: { method: ContactMethod; location: string } }
   | { name: "cta_click"; params: { target: string; location: string } }
   | { name: "assessment_complete"; params: { assessment: string; score: number; level: number } };
+
+/**
+ * Panellerde görünen olay adı. GA4 ve Clarity listeleri yalnızca adı gösterir; bu yüzden kanal ve hedef
+ * ada eklenir: contact_click_phone, contact_click_whatsapp, cta_click_book…
+ */
+export function reportedName(event: AnalyticsEvent): string {
+  if (event.name === "contact_click") return `${event.name}_${event.params.method}`;
+  if (event.name === "cta_click") return `${event.name}_${event.params.target}`;
+  return event.name;
+}

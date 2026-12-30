@@ -1,6 +1,6 @@
 "use client";
 
-import { analyticsConfig, type AnalyticsEvent } from "@/lib/analytics";
+import { analyticsConfig, reportedName, type AnalyticsEvent } from "@/lib/analytics";
 
 /**
  * Olay gönderimi. Etiketler yalnızca ziyaretçi izin verdiyse yüklenir; burada yalnızca yüklü olanlara
@@ -24,10 +24,11 @@ declare global {
 export function track(event: AnalyticsEvent) {
   if (typeof window === "undefined") return;
   const { gtag, fbq } = window;
-  gtag?.("event", event.name, event.params);
+  const name = reportedName(event);
+  gtag?.("event", name, event.params);
 
   // Clarity'de kayıtları bu olaylara göre süzebilmek için.
-  window.clarity?.("event", event.name);
+  window.clarity?.("event", name);
 
   if (event.name === "generate_lead" && event.params.method === "booking") {
     const { googleAdsId, googleAdsBookingLabel } = analyticsConfig;
