@@ -16,8 +16,8 @@ export const afterSalesGuide: Guide = {
     tr: "Satış Sonrası Servis Yükü Nasıl Azalır?",
   },
   metaDescription: {
-    en: "For manufacturers: why the service team keeps answering the same questions, what 392 company websites showed us, and four steps you can take this week for free.",
-    tr: "Üreticiler için: servis ekibi neden hep aynı soruyu yanıtlar, 392 firmanın sitesinde ne gördük ve bu hafta para harcamadan atılacak dört adım.",
+    en: "For manufacturers: why the service team keeps answering the same questions, what 356 company websites showed us, and four steps you can take this week for free.",
+    tr: "Üreticiler için: servis ekibi neden hep aynı soruyu yanıtlar, 356 firmanın sitesinde ne gördük ve bu hafta para harcamadan atılacak dört adım.",
   },
   answer: {
     en: "Most questions that reach the service team are not new: the same fault, the same part number, the same installation step. The real load is not the number of questions; it is that the answers live only in the heads of two or three technicians and in scattered PDFs. Write down every question for one week and put the ten most frequent answers in one place. Talk about hiring or AI after that.",
@@ -54,11 +54,11 @@ export const afterSalesGuide: Guide = {
     },
     {
       id: "what-we-saw",
-      title: { en: "What we saw on 392 manufacturers' websites", tr: "392 üreticinin sitesinde ne gördük?" },
+      title: { en: "What we saw on 356 manufacturers' websites", tr: "356 üreticinin sitesinde ne gördük?" },
       body: [
         {
-          en: "In November and December 2026 we went through the websites of 12,628 Turkish manufacturers. 392 of them clearly state that they service their own products. Only 83 of those showed a way to open a service request or report a fault. 199 had none of the three: no request form, no WhatsApp line, no live chat.",
-          tr: "Kasım ve aralık 2026'da 12.628 Türk üreticinin internet sitesini inceledik. 392'si kendi ürünlerine servis verdiğini açıkça yazıyordu. Bunların yalnız 83'ünde servis talebi açmanın ya da arıza bildirmenin bir yolunu gördük. 199'unda üçü de yoktu: ne talep formu, ne WhatsApp hattı, ne canlı destek.",
+          en: "In November and December 2026 we went through the websites of 10,643 Turkish manufacturers. 356 of them clearly state that they service their own products. Only 87 of those showed a way to open a service request or report a fault. 132 had none of the three: no request form, no WhatsApp line, no chat.",
+          tr: "Kasım ve aralık 2026'da 10.643 Türk üreticinin internet sitesini inceledik. 356'sı kendi ürünlerine servis verdiğini açıkça yazıyordu. Bunların yalnız 87'sinde servis talebi açmanın ya da arıza bildirmenin bir yolunu gördük. 132'sinde üçü de yoktu: ne talep formu, ne WhatsApp hattı, ne sohbet.",
         },
         {
           en: "So with half of them the customer is left with the phone or a general email address. A question that arrives by phone leaves no trace; nobody knows how many times it has been asked.",

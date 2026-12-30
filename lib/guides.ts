@@ -1,9 +1,14 @@
 import { currentPackages } from "@/data/packages/current";
 import { guides } from "@/data/guides";
-import type { Guide } from "@/data/guides/types";
+import type { Guide, GuideBars, GuideTable } from "@/data/guides/types";
+import { formatNumber, formatPercent } from "@/lib/number-format";
 import { priceText, toView, type PackageView } from "@/lib/package-view";
 
 type Lang = "en" | "tr";
+
+export function barValue(value: number, unit: GuideBars["unit"], lang: Lang): string {
+  return unit === "%" ? formatPercent(value, lang) : formatNumber(value, lang);
+}
 
 const PRICE_TOKEN = /\{price:([a-z0-9-]+)\}/g;
 
@@ -35,18 +40,39 @@ export function withPrices(guide: Guide, lang: Lang, packages: PackageView[] = d
   };
 }
 
+function barLines(bars: GuideBars, lang: Lang): string[] {
+  return ["", bars.caption[lang], "", ...bars.rows.map((row) => `- ${row.label[lang]}: ${barValue(row.value, bars.unit, lang)}`), ""];
+}
+
+function tableLines(table: GuideTable, lang: Lang): string[] {
+  const line = (cells: string[]) => `| ${cells.join(" | ")} |`;
+  return [
+    "",
+    table.caption[lang],
+    "",
+    line(table.columns.map((column) => column[lang])),
+    line(table.columns.map(() => "---")),
+    ...table.rows.map((row) => line(row.map((cell) => cell[lang]))),
+    "",
+  ];
+}
+
 /** Rehberin düz metni (MCP araması, Markdown sürümü ve /llms-full.txt). */
 export function guideText(source: Guide, lang: Lang, heading = "## "): string {
   const guide = withPrices(source, lang);
   return [
     guide.answer[lang],
     "",
+    ...(guide.highlights ?? []).map((item) => `- ${item.value[lang]}: ${item.label[lang]}`),
+    ...(guide.highlights?.length ? [""] : []),
     ...guide.sections.flatMap((section) => [
       `${heading}${section.title[lang]}`,
       "",
       ...section.body.flatMap((paragraph) => [paragraph[lang], ""]),
       ...(section.list ?? []).map((item, index) => `${section.ordered ? `${index + 1}.` : "-"} ${item[lang]}`),
       ...(section.list?.length ? [""] : []),
+      ...(section.bars ? barLines(section.bars, lang) : []),
+      ...(section.table ? tableLines(section.table, lang) : []),
     ]),
     ...guide.faq.flatMap((item) => [`${heading}${item.question[lang]}`, "", item.answer[lang], ""]),
     ...(guide.sources?.length

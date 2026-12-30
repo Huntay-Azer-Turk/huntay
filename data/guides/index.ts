@@ -3,13 +3,17 @@ import { aiTransformationGuide } from "./ai-transformation";
 import { aiTransformationCostGuide } from "./ai-transformation-cost";
 import { dealerSupportGuide } from "./dealer-support";
 import { exportSupportGuide } from "./export-customer-support";
+import { exportMarketsResearch } from "./where-turkish-manufacturers-export";
 import { fasterQuotesGuide } from "./faster-quotes";
+import { manufacturerWebsitesResearch } from "./turkish-manufacturer-websites-2026";
 import { orderStatusGuide } from "./order-status-questions";
 import { partTimeArchitectGuide } from "./part-time-software-architect";
 import type { Guide, GuideTopic } from "./types";
 
 /** Rehberler, gösterim sırasıyla. Yeni rehber: dosyasını ekleyin ve buraya yazın; menü, site haritası ve llms.txt buradan beslenir. */
 export const guides: Guide[] = [
+  manufacturerWebsitesResearch,
+  exportMarketsResearch,
   afterSalesGuide,
   dealerSupportGuide,
   fasterQuotesGuide,

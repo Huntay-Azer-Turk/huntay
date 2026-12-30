@@ -64,8 +64,8 @@ export const dealerSupportGuide: Guide = {
       title: { en: "What dealers can see today", tr: "Bayi bugün neyi görebiliyor?" },
       body: [
         {
-          en: "Among the manufacturers' websites we went through in late 2026, 361 clearly state that they have a dealer network. On 65 of them we saw a dealer or service login; on 296 we did not. Some of those may have a closed screen at a separate address that an outsider cannot see. If yours does too, one question remains: do your new dealers know where it is?",
-          tr: "2026 sonunda incelediğimiz üretici siteleri arasında bayi ağı olduğunu açıkça yazan 361 firma vardı. 65'inde bayi ya da servis girişi gördük, 296'sında görmedik. Bir kısmının ayrı bir adreste, dışarıdan görünmeyen kapalı bir ekranı olabilir. Sizinki de öyleyse geriye tek soru kalıyor: yeni bayiniz o adresi biliyor mu?",
+          en: "Among the manufacturers' websites we went through in late 2026, 307 clearly state that they have a dealer network. On 58 of them we saw a dealer or service login; on 249 we did not. Some of those may have a closed screen at a separate address that an outsider cannot see. If yours does too, one question remains: do your new dealers know where it is?",
+          tr: "2026 sonunda incelediğimiz üretici siteleri arasında bayi ağı olduğunu açıkça yazan 307 firma vardı. 58'inde bayi ya da servis girişi gördük, 249'unda görmedik. Bir kısmının ayrı bir adreste, dışarıdan görünmeyen kapalı bir ekranı olabilir. Sizinki de öyleyse geriye tek soru kalıyor: yeni bayiniz o adresi biliyor mu?",
         },
       ],
     },

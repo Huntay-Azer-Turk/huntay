@@ -1,0 +1,65 @@
+﻿sector_tr,sector_en,country_tr,country_en,manufacturers,share_pct
+Tümü,All,Almanya,Germany,815,27.8
+Tümü,All,ABD,United States,705,24.1
+Tümü,All,Rusya,Russia,538,18.4
+Tümü,All,Birleşik Krallık,United Kingdom,470,16.0
+Tümü,All,Irak,Iraq,427,14.6
+Tümü,All,Fransa,France,421,14.4
+Tümü,All,Azerbaycan,Azerbaijan,414,14.1
+Tümü,All,İtalya,Italy,363,12.4
+Tümü,All,Romanya,Romania,334,11.4
+Tümü,All,Birleşik Arap Emirlikleri,United Arab Emirates,326,11.1
+Tümü,All,Bulgaristan,Bulgaria,309,10.5
+Tümü,All,İspanya,Spain,288,9.8
+Tümü,All,Suudi Arabistan,Saudi Arabia,287,9.8
+Tümü,All,Hollanda,Netherlands,280,9.6
+Tümü,All,Mısır,Egypt,271,9.3
+Tümü,All,Kazakistan,Kazakhstan,260,8.9
+Tümü,All,Gürcistan,Georgia,258,8.8
+Tümü,All,Cezayir,Algeria,248,8.5
+Tümü,All,Yunanistan,Greece,226,7.7
+Tümü,All,Özbekistan,Uzbekistan,226,7.7
+Tümü,All,Ukrayna,Ukraine,220,7.5
+Tümü,All,Libya,Libya,211,7.2
+Tümü,All,İran,Iran,205,7.0
+Tümü,All,Polonya,Poland,204,7.0
+Tümü,All,Türkmenistan,Turkmenistan,196,6.7
+Makine ve ekipman,Machinery and equipment,Almanya,Germany,,27
+Makine ve ekipman,Machinery and equipment,Rusya,Russia,,22
+Makine ve ekipman,Machinery and equipment,ABD,United States,,20
+Gıda ve içecek,Food and drink,ABD,United States,,37
+Gıda ve içecek,Food and drink,Almanya,Germany,,23
+Gıda ve içecek,Food and drink,Rusya,Russia,,19
+"Ambalaj, kâğıt ve baskı","Packaging, paper and print",ABD,United States,,32
+"Ambalaj, kâğıt ve baskı","Packaging, paper and print",Almanya,Germany,,32
+"Ambalaj, kâğıt ve baskı","Packaging, paper and print",Birleşik Krallık,United Kingdom,,21
+Yapı malzemesi ve yapı elemanı,Building materials,Azerbaycan,Azerbaijan,,22
+Yapı malzemesi ve yapı elemanı,Building materials,Irak,Iraq,,22
+Yapı malzemesi ve yapı elemanı,Building materials,Almanya,Germany,,21
+"Tekstil, giyim ve deri","Textiles, clothing and leather",Almanya,Germany,,36
+"Tekstil, giyim ve deri","Textiles, clothing and leather",ABD,United States,,34
+"Tekstil, giyim ve deri","Textiles, clothing and leather",Birleşik Krallık,United Kingdom,,23
+Metal ve metal eşya,Metal and metal goods,Almanya,Germany,,42
+Metal ve metal eşya,Metal and metal goods,ABD,United States,,27
+Metal ve metal eşya,Metal and metal goods,Birleşik Krallık,United Kingdom,,18
+"Elektrik, elektronik ve enerji","Electrical, electronics and energy",Almanya,Germany,,23
+"Elektrik, elektronik ve enerji","Electrical, electronics and energy",Irak,Iraq,,19
+"Elektrik, elektronik ve enerji","Electrical, electronics and energy",Azerbaycan,Azerbaijan,,16
+Otomotiv ve araç üstü,Automotive and vehicle bodies,Almanya,Germany,,34
+Otomotiv ve araç üstü,Automotive and vehicle bodies,ABD,United States,,22
+Otomotiv ve araç üstü,Automotive and vehicle bodies,Fransa,France,,20
+Mobilya ve ağaç ürünleri,Furniture and wood,Almanya,Germany,,27
+Mobilya ve ağaç ürünleri,Furniture and wood,ABD,United States,,24
+Mobilya ve ağaç ürünleri,Furniture and wood,Irak,Iraq,,22
+Plastik ve kauçuk,Plastics and rubber,Almanya,Germany,,34
+Plastik ve kauçuk,Plastics and rubber,Rusya,Russia,,24
+Plastik ve kauçuk,Plastics and rubber,ABD,United States,,21
+Tıbbi ürün ve ilaç,Medical products and pharma,ABD,United States,,27
+Tıbbi ürün ve ilaç,Medical products and pharma,Almanya,Germany,,22
+Tıbbi ürün ve ilaç,Medical products and pharma,Azerbaycan,Azerbaijan,,18
+"Kimya, boya ve temizlik","Chemicals, paint and cleaning",ABD,United States,,23
+"Kimya, boya ve temizlik","Chemicals, paint and cleaning",Rusya,Russia,,22
+"Kimya, boya ve temizlik","Chemicals, paint and cleaning",Almanya,Germany,,21
+Tarım makinesi ve ekipmanı,Agricultural machinery,Rusya,Russia,,23
+Tarım makinesi ve ekipmanı,Agricultural machinery,Mısır,Egypt,,22
+Tarım makinesi ve ekipmanı,Agricultural machinery,Azerbaycan,Azerbaijan,,20

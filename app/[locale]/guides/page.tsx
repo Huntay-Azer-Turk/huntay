@@ -10,7 +10,7 @@ import { containerClass, h2Class, sectionClass } from "@/lib/ui";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
-const TOPICS: GuideTopic[] = ["manufacturing", "basics"];
+const TOPICS: GuideTopic[] = ["research", "manufacturing", "basics"];
 
 type Props = { params: Promise<{ locale: string }> };
 
