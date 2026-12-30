@@ -372,7 +372,9 @@
     "other": "Diğer rehberler",
     "read": "Rehberi oku",
     "sources": "Kaynaklar",
+    "downloadData": "Tabloyu indirin (CSV)",
     "topics": {
+      "research": "Üretici araştırmaları",
       "manufacturing": "Üreticiyi yavaşlatan işler",
       "basics": "Yapay zekâ ve yazılım mimarisi"
     }

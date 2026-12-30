@@ -1,5 +1,20 @@
 import type { FaqItem, Localized } from "../types";
 
+/** Tek ölçülü yatay çubuklar: her çubuğun adı ve değeri yanında yazar, renk anlam taşımaz. */
+export type GuideBars = {
+  caption: Localized;
+  /** Değerin arkasına yazılan birim; yüzde ise "%" */
+  unit?: "%";
+  rows: { label: Localized; value: number }[];
+};
+
+export type GuideTable = {
+  caption: Localized;
+  columns: Localized[];
+  /** İlk hücre satır başlığıdır */
+  rows: Localized[][];
+};
+
 export type GuideSection = {
   id: string;
   title: Localized;
@@ -8,9 +23,21 @@ export type GuideSection = {
   list?: Localized[];
   /** true: maddeler sıralı adımlardır */
   ordered?: boolean;
+  bars?: GuideBars;
+  table?: GuideTable;
 };
 
-export type GuideTopic = "manufacturing" | "basics";
+/** Araştırma sayfasının indirilebilir verisi (Google Dataset Search için schema.org/Dataset). */
+export type GuideDataset = {
+  name: Localized;
+  description: Localized;
+  /** public/ altındaki dosya, ör. /data/x.csv */
+  csv: string;
+  /** Verinin kapsadığı günler, ISO 8601 aralığı */
+  temporalCoverage: string;
+};
+
+export type GuideTopic = "research" | "manufacturing" | "basics";
 
 /** Kendi ölçümümüzün adresi yoktur. */
 export type GuideSource = { title: Localized; url?: string };
@@ -26,7 +53,10 @@ export type Guide = {
   metaDescription: Localized;
   /** İlk paragraf: soruyu 2–3 cümlede doğrudan cevaplar; AI asistanları bu bölümü alıntılar. */
   answer: Localized;
+  /** Cevap kutusunun altındaki büyük rakamlar */
+  highlights?: { value: Localized; label: Localized }[];
   sections: GuideSection[];
+  dataset?: GuideDataset;
   faq: FaqItem[];
   /** Metindeki sayıların ve kuralların dayanağı; sayfanın sonunda listelenir. */
   sources?: GuideSource[];

@@ -16,8 +16,8 @@ export const exportSupportGuide: Guide = {
     tr: "Yurt Dışı Müşteriye Zamanında Dönmek",
   },
   metaDescription: {
-    en: "For exporting manufacturers: how many shared working hours you have with each market, what 4,664 exporters' websites showed and how to start without a night shift.",
-    tr: "İhracat yapan üreticiler için: hangi pazarla kaç ortak mesai saatiniz var, 4.664 ihracatçının sitesinde ne gördük, gece vardiyası olmadan nasıl başlanır.",
+    en: "For exporting manufacturers: how many shared working hours you have with each market, what 4,077 exporters' websites showed and how to start without a night shift.",
+    tr: "İhracat yapan üreticiler için: hangi pazarla kaç ortak mesai saatiniz var, 4.077 ihracatçının sitesinde ne gördük, gece vardiyası olmadan nasıl başlanır.",
   },
   answer: {
     en: "A customer abroad does not wait for your working hours. A question that arrives at night and is answered the next afternoon costs a day; an exchange of three questions costs three. The cure is not a night shift. Keep the answers to the most frequent questions ready in the customer's language, and for everything else say at once when you will reply.",
@@ -55,11 +55,11 @@ export const exportSupportGuide: Guide = {
     },
     {
       id: "what-we-saw",
-      title: { en: "What 4,664 exporters offer today", tr: "4.664 ihracatçı bugün ne sunuyor?" },
+      title: { en: "What 4,077 exporters offer today", tr: "4.077 ihracatçı bugün ne sunuyor?" },
       body: [
         {
-          en: "Of the 12,628 Turkish manufacturers' websites we went through in late 2026, 4,664 say that they export. We saw a WhatsApp line on 1,345 of them and a live chat tool on 125. On 3,242 we saw neither. This does not mean those companies reply late; many buyers write straight to the export manager. It means that with seven out of ten, the website itself cannot answer anyone outside working hours.",
-          tr: "2026 sonunda sitesini incelediğimiz 12.628 Türk üreticinin 4.664'ü ihracat yaptığını yazıyordu. 1.345'inde WhatsApp hattı, 125'inde canlı destek aracı gördük. 3.242'sinde ikisi de yoktu. Bu, o firmaların geç döndüğünü göstermez; birçok alıcı doğrudan ihracat sorumlusuna yazar. Gösterdiği şu: on siteden yedisi, mesai dışında gelen kimseye cevap veremiyor.",
+          en: "Of the 10,643 Turkish manufacturers' websites we went through in late 2026, 4,077 say that they export. We saw a WhatsApp line on 1,585 of them and a chat on 141. On 2,407 we saw neither. This does not mean those companies reply late; many buyers write straight to the export manager. It means that with six out of ten, the website itself cannot answer anyone outside working hours.",
+          tr: "2026 sonunda sitesini incelediğimiz 10.643 Türk üreticinin 4.077'si ihracat yaptığını yazıyordu. 1.585'inde WhatsApp hattı, 141'inde sohbet penceresi gördük. 2.407'sinde ikisi de yoktu. Bu, o firmaların geç döndüğünü göstermez; birçok alıcı doğrudan ihracat sorumlusuna yazar. Gösterdiği şu: on siteden altısı, mesai dışında gelen kimseye cevap veremiyor.",
         },
       ],
     },

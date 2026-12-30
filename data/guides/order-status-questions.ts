@@ -76,8 +76,8 @@ export const orderStatusGuide: Guide = {
       title: { en: "Few manufacturers show it on their website", tr: "Sitesinde gösteren az" },
       body: [
         {
-          en: "In the last three days of our review we also looked for order tracking, on 3,039 manufacturers' websites. We saw it on 73. Others may offer it on a closed dealer screen that we cannot see. Even so, a customer who can look up the date without calling anyone will notice the difference.",
-          tr: "İncelememizin son üç gününde 3.039 üretici sitesinde sipariş takibini de aradık, 73'ünde gördük. Bunu dışarıdan görünmeyen kapalı bir bayi ekranında sunanlar olabilir. Yine de tarihi kimseyi aramadan görebilen müşteri, aradaki farkı hisseder.",
+          en: "In late 2026 we also looked for order tracking or an order login on 10,643 manufacturers' websites. We saw it on 586, about one in eighteen. Others may offer it on a closed dealer screen that we cannot see. Even so, a customer who can look up the date without calling anyone will notice the difference.",
+          tr: "2026 sonunda 10.643 üretici sitesinde sipariş takibini ya da sipariş girişini de aradık, 586'sında gördük; yaklaşık on sekizde bir. Bunu dışarıdan görünmeyen kapalı bir bayi ekranında sunanlar olabilir. Yine de tarihi kimseyi aramadan görebilen müşteri, aradaki farkı hisseder.",
         },
       ],
     },

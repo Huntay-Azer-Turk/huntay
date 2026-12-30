@@ -3,15 +3,29 @@ import type { GuideSource } from "./types";
 /**
  * Rehberlerin kaynakları. Yalnız açılıp okunan kaynak yazılır; sayı kaynağında yoksa rehbere girmez.
  *
- * `manufacturerSites` kendi ölçümümüzdür (12 Kasım – 30 Aralık 2026). Rehberlerdeki "12.628 üretici", "392 üretici" gibi sayılar oradan gelir;
- * ölçüm yenilenirse sayılar rehberlerde birlikte değişir.
+ * `manufacturerSites` kendi ölçümümüzdür (12 Kasım – 30 Aralık 2026); sayıların hepsi `data/research/manufacturer-websites-2026.json`'dadır.
+ * Ölçüm yenilenirse rehberlerin cümlelerindeki sayılar da birlikte değişir.
  */
 export const sources = {
   manufacturerSites: {
     title: {
-      en: "Huntay Soft, review of 12,628 Turkish manufacturers' websites, 12 November – 30 December 2026. Several pages of each site were read automatically; a feature we did not see may still exist in the company.",
-      tr: "Huntay Soft, 12.628 Türk üreticinin internet sitesinin incelenmesi, 12 Kasım – 30 Aralık 2026. Her siteden birkaç sayfa otomatik okundu; sitede görmediğimiz bir özellik firmada yine de olabilir.",
+      en: "Huntay Soft, review of 10,643 Turkish manufacturers' websites, 12 November – 30 December 2026. The pages were read automatically; a feature we did not see may still exist in the company.",
+      tr: "Huntay Soft, 10.643 Türk üreticinin internet sitesinin incelenmesi, 12 Kasım – 30 Aralık 2026. Sayfalar otomatik okundu; sitede görmediğimiz bir özellik firmada yine de olabilir.",
     },
+  },
+  turkstatAi: {
+    title: {
+      en: "TurkStat, Artificial Intelligence Statistics 2026, as reported by Bloomberg HT (in Turkish)",
+      tr: "TÜİK, Yapay Zekâ İstatistikleri 2026 (Bloomberg HT haberi)",
+    },
+    url: "https://bloomberght.com/turkiye-de-yapay-zeka-kullanimi-yaklasik-iki-kat-artti-3790100",
+  },
+  tradeMinistryNovember: {
+    title: {
+      en: "Turkish Ministry of Trade, foreign trade data for November 2026 (in Turkish)",
+      tr: "Ticaret Bakanlığı, 2026 yılı Kasım ayı dış ticaret verileri",
+    },
+    url: "https://ticaret.gov.tr/haberler/2026-yili-kasim-ayi-dis-ticaret-verileri",
   },
   generativeAiAtWork: {
     title: {

@@ -91,8 +91,8 @@ export const fasterQuotesGuide: Guide = {
       title: { en: "A PDF for the customer, a table for you", tr: "Müşteriye PDF, içeriye tablo" },
       body: [
         {
-          en: "Of the 12,628 manufacturers' websites we went through in late 2026, 3,546 had at least five catalogues or manuals as PDF files. A PDF is fine for the customer to look at. The person preparing the quote needs the same information in a table that can be searched and sorted. If you already have one that is up to date, skip this part; if everyone keeps their own Excel file, start with a single one for the ten best-selling products.",
-          tr: "2026 sonunda incelediğimiz 12.628 üretici sitesinin 3.546'sında en az beş PDF katalog ya da kılavuz vardı. PDF, müşterinin bakması için iyidir. Teklifi hazırlayana ise aynı bilginin aranıp sıralanabilen bir tablosu gerekir. İçeride güncel bir tablonuz varsa bu bölümü geçin; herkesin kendi Excel'i varsa en çok satan on ürünle tek bir tabloya başlayın.",
+          en: "Of the 10,643 manufacturers' websites we went through in late 2026, 3,127 had at least five catalogues or manuals as PDF files. A PDF is fine for the customer to look at. The person preparing the quote needs the same information in a table that can be searched and sorted. If you already have one that is up to date, skip this part; if everyone keeps their own Excel file, start with a single one for the ten best-selling products.",
+          tr: "2026 sonunda incelediğimiz 10.643 üretici sitesinin 3.127'sinde en az beş PDF katalog ya da kılavuz vardı. PDF, müşterinin bakması için iyidir. Teklifi hazırlayana ise aynı bilginin aranıp sıralanabilen bir tablosu gerekir. İçeride güncel bir tablonuz varsa bu bölümü geçin; herkesin kendi Excel'i varsa en çok satan on ürünle tek bir tabloya başlayın.",
         },
       ],
     },

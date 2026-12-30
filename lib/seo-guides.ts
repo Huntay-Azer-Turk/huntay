@@ -1,5 +1,5 @@
 import { guides } from "@/data/guides";
-import type { Guide } from "@/data/guides/types";
+import type { Guide, GuideDataset } from "@/data/guides/types";
 import { ogImagePath } from "./og-cards";
 import {
   absoluteUrl,
@@ -49,6 +49,24 @@ export function buildGuidesHubGraph(locale: AppLocale, page: PageInfo, labels: C
   ]);
 }
 
+/** İndirilebilir veri: Google Dataset Search ve yapay zekâ asistanları için. */
+function datasetNode(locale: AppLocale, pageUrl: string, dataset: GuideDataset) {
+  return {
+    "@type": "Dataset",
+    "@id": `${pageUrl}#dataset`,
+    name: dataset.name[locale],
+    description: dataset.description[locale],
+    url: pageUrl,
+    inLanguage: locale,
+    license: "https://creativecommons.org/licenses/by/4.0/",
+    isAccessibleForFree: true,
+    creator: { "@id": personId },
+    temporalCoverage: dataset.temporalCoverage,
+    spatialCoverage: { "@type": "Country", name: "Türkiye" },
+    distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: absoluteUrl(dataset.csv) },
+  };
+}
+
 /** /guides/<slug>: Article + BreadcrumbList + FAQPage. */
 export function buildGuideGraph(locale: AppLocale, guide: Guide, labels: CrumbLabels) {
   const pageUrl = guideUrl(locale, guide.slug);
@@ -83,6 +101,7 @@ export function buildGuideGraph(locale: AppLocale, guide: Guide, labels: CrumbLa
       { name: labels.guides, url: localeUrl(locale, "/guides") },
       { name: guide.title[locale], url: pageUrl },
     ]),
+    ...(guide.dataset ? [datasetNode(locale, pageUrl, guide.dataset)] : []),
     faqPageNode(locale, pageUrl, guide.faq),
   ]);
 }

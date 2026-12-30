@@ -1,11 +1,12 @@
 import { FaqList } from "@/components/faq-list";
+import { GuideBarChart, GuideDataTable } from "@/components/guides/guide-figures";
 import { GuideLinks } from "@/components/guides/guide-links";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Breadcrumbs } from "@/components/services/breadcrumbs";
 import { CtaBlock } from "@/components/services/cta-block";
 import { getService } from "@/data/services";
 import { getGuide, guides } from "@/data/guides";
-import type { GuideSection, GuideSource } from "@/data/guides/types";
+import type { Guide, GuideSection, GuideSource } from "@/data/guides/types";
 import { Link } from "@/i18n/navigation";
 import { withPrices } from "@/lib/guides";
 import { getPackages } from "@/lib/packages";
@@ -74,11 +75,19 @@ export default async function GuidePage({ params }: Props) {
           <p className="mt-8 rounded-2xl border border-border bg-card p-6 text-lg leading-relaxed text-foreground">
             {guide.answer[locale]}
           </p>
+          {guide.highlights?.length ? <GuideHighlights items={guide.highlights} locale={locale} /> : null}
           <div className="mt-12 space-y-12">
             {guide.sections.map((section) => (
               <GuideSectionBlock key={section.id} section={section} locale={locale} />
             ))}
           </div>
+          {guide.dataset ? (
+            <p className="mt-10">
+              <a href={guide.dataset.csv} download className="font-medium text-accent hover:underline">
+                {t("downloadData")}
+              </a>
+            </p>
+          ) : null}
           <h2 className="mt-14 text-2xl font-semibold text-foreground">{t("faq")}</h2>
           <div className="mt-6">
             <FaqList items={guide.faq} locale={locale} />
@@ -107,6 +116,19 @@ export default async function GuidePage({ params }: Props) {
         </div>
       </section>
     </>
+  );
+}
+
+function GuideHighlights({ items, locale }: { items: NonNullable<Guide["highlights"]>; locale: AppLocale }) {
+  return (
+    <dl className="mt-8 grid gap-4 sm:grid-cols-2">
+      {items.map((item) => (
+        <div key={item.label.en} className="flex flex-col-reverse justify-end rounded-2xl border border-border bg-card p-5">
+          <dt className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.label[locale]}</dt>
+          <dd className="text-3xl font-semibold tracking-tight text-foreground">{item.value[locale]}</dd>
+        </div>
+      ))}
+    </dl>
   );
 }
 
@@ -164,6 +186,8 @@ function GuideSectionBlock({ section, locale }: { section: GuideSection; locale:
           </List>
         ) : null}
       </div>
+      {section.bars ? <GuideBarChart bars={section.bars} locale={locale} /> : null}
+      {section.table ? <GuideDataTable table={section.table} locale={locale} /> : null}
     </section>
   );
 }
