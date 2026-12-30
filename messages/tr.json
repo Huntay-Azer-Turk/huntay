@@ -320,7 +320,8 @@
     "step3Text": "İşe yarayan çözüm sistemlerinize bağlanır, ekiplerinize yayılır.",
     "proof": "Benzer firmalarda süreçleri yapay zekâ, bulut ve altyapı değişiklikleriyle %30–60 iyileştirdik.",
     "book": "Tanışma görüşmesi planla",
-    "packages": "Paketler ve fiyatlar"
+    "packages": "Paketler ve fiyatlar",
+    "guidesTitle": "Sizi en çok hangisi yavaşlatıyor?"
   },
   "Expertise": {
     "eyebrow": "Uzmanlık",
@@ -360,16 +361,21 @@
     }
   },
   "GuidesPage": {
-    "metaTitle": "Yapay Zekâ ve Yazılım Mimarisi Rehberleri | Huntay AzerTürk",
-    "metaDescription": "Firma sahipleri için sade rehberler: yapay zekâ dönüşümü nedir, ne kadar tutar, yarı zamanlı yazılım mimarı ne zaman gerekir.",
+    "metaTitle": "Üreticiler İçin Rehberler | Huntay AzerTürk",
+    "metaDescription": "Servis, bayi, teklif, ihracat ve sipariş sorularının üreticiyi neden yavaşlattığını ve bu hafta ne yapılabileceğini anlatan sade rehberler.",
     "title": "Rehberler",
-    "intro": "Firma sahiplerinin en çok sorduğu sorulara kısa ve sade cevaplar.",
+    "intro": "Üretici firmaları yavaşlatan işler ve firma sahiplerinin en çok sorduğu sorular. Kısa, sade, denenebilir adımlarla.",
     "writtenBy": "Yazan:",
     "updated": "Güncelleme:",
     "faq": "Sık sorulan sorular",
     "relatedService": "{name} hizmetini inceleyin",
     "other": "Diğer rehberler",
-    "read": "Rehberi oku"
+    "read": "Rehberi oku",
+    "sources": "Kaynaklar",
+    "topics": {
+      "manufacturing": "Üreticiyi yavaşlatan işler",
+      "basics": "Yapay zekâ ve yazılım mimarisi"
+    }
   },
   "Assistants": {
     "eyebrow": "Kendi yapay zekâ uygulamamız",

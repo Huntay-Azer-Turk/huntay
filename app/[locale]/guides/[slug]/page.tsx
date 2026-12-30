@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/services/breadcrumbs";
 import { CtaBlock } from "@/components/services/cta-block";
 import { getService } from "@/data/services";
 import { getGuide, guides } from "@/data/guides";
-import type { GuideSection } from "@/data/guides/types";
+import type { GuideSection, GuideSource } from "@/data/guides/types";
 import { Link } from "@/i18n/navigation";
 import { withPrices } from "@/lib/guides";
 import { getPackages } from "@/lib/packages";
@@ -83,6 +83,7 @@ export default async function GuidePage({ params }: Props) {
           <div className="mt-6">
             <FaqList items={guide.faq} locale={locale} />
           </div>
+          {guide.sources?.length ? <GuideSources items={guide.sources} title={t("sources")} locale={locale} /> : null}
           {service ? (
             <p className="mt-10">
               <Link href={`/services/${service.slug}`} className="font-medium text-accent hover:underline">
@@ -122,6 +123,27 @@ function GuideByline({ locale, updatedAt, writtenBy, updated }: BylineProps) {
       {" · "}
       {updated} <time dateTime={updatedAt}>{date.format(new Date(updatedAt))}</time>
     </p>
+  );
+}
+
+function GuideSources({ items, title, locale }: { items: GuideSource[]; title: string; locale: AppLocale }) {
+  return (
+    <section id="sources" className="mt-14 scroll-mt-24">
+      <h2 className="text-lg font-semibold text-foreground">{title}</h2>
+      <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted-foreground">
+        {items.map((source) => (
+          <li key={source.title.en}>
+            {source.url ? (
+              <a href={source.url} target="_blank" rel="noopener noreferrer" className="hover:text-accent hover:underline">
+                {source.title[locale]}
+              </a>
+            ) : (
+              source.title[locale]
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

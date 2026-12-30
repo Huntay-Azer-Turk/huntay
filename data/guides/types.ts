@@ -10,6 +10,11 @@ export type GuideSection = {
   ordered?: boolean;
 };
 
+export type GuideTopic = "manufacturing" | "basics";
+
+/** Kendi ölçümümüzün adresi yoktur. */
+export type GuideSource = { title: Localized; url?: string };
+
 /**
  * Müşterinin aramada sorduğu tek bir soruya cevap veren rehber (/guides/<slug>).
  * Metinlerde `{price:<paket id>}` yazılırsa yerine paketin güncel fiyatı gelir (lib/guides.ts).
@@ -23,6 +28,10 @@ export type Guide = {
   answer: Localized;
   sections: GuideSection[];
   faq: FaqItem[];
+  /** Metindeki sayıların ve kuralların dayanağı; sayfanın sonunda listelenir. */
+  sources?: GuideSource[];
+  /** Hangi başlığın altında listelenir: üreticinin tek bir derdi ya da genel bir soru. */
+  topic: GuideTopic;
   /** İlgili hizmet sayfası */
   serviceSlug: string;
   /** YYYY-MM-DD */

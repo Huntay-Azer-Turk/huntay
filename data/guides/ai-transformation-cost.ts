@@ -2,6 +2,7 @@ import type { Guide } from "./types";
 
 export const aiTransformationCostGuide: Guide = {
   slug: "ai-transformation-cost",
+  topic: "basics",
   serviceSlug: "ai-agents",
   publishedAt: "2026-12-24",
   updatedAt: "2026-12-24",

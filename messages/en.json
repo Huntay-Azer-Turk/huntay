@@ -320,7 +320,8 @@
     "step3Text": "The solution that worked is connected to your systems and rolled out to your teams.",
     "proof": "In similar companies, we improved processes by 30–60% with AI, cloud and infrastructure changes.",
     "book": "Book an intro call",
-    "packages": "Packages and prices"
+    "packages": "Packages and prices",
+    "guidesTitle": "Which one slows you down most?"
   },
   "Expertise": {
     "eyebrow": "Expertise",
@@ -360,16 +361,21 @@
     }
   },
   "GuidesPage": {
-    "metaTitle": "AI and Software Architecture Guides | Huntay AzerTürk",
-    "metaDescription": "Plain guides for company owners: what AI transformation is, what it costs and when a part-time software architect makes sense.",
+    "metaTitle": "Guides for Manufacturers | Huntay AzerTürk",
+    "metaDescription": "Plain guides on why service, dealer, quote, export and order questions slow manufacturers down, and what you can do about each one this week.",
     "title": "Guides",
-    "intro": "Short, plain answers to the questions company owners ask most.",
+    "intro": "The work that slows manufacturers down, and the questions company owners ask most. Short, plain, with steps you can try.",
     "writtenBy": "By",
     "updated": "Updated",
     "faq": "Frequently asked questions",
     "relatedService": "See the service: {name}",
     "other": "Other guides",
-    "read": "Read the guide"
+    "read": "Read the guide",
+    "sources": "Sources",
+    "topics": {
+      "manufacturing": "Work that slows manufacturers down",
+      "basics": "AI and software architecture"
+    }
   },
   "Assistants": {
     "eyebrow": "Our own AI app",
