@@ -91,7 +91,7 @@ export function buildGuideGraph(locale: AppLocale, guide: Guide, labels: CrumbLa
             citation: guide.sources.map((source) => ({
               "@type": "CreativeWork",
               name: source.title[locale],
-              ...(source.url ? { url: source.url } : {}),
+              ...(source.url ? { url: source.url } : source.guideSlug ? { url: guideUrl(locale, source.guideSlug) } : {}),
             })),
           }
         : {}),

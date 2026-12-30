@@ -12,6 +12,7 @@ export const sources = {
       en: "Huntay Soft, review of 10,643 Turkish manufacturers' websites, 12 November – 30 December 2026. The pages were read automatically; a feature we did not see may still exist in the company.",
       tr: "Huntay Soft, 10.643 Türk üreticinin internet sitesinin incelenmesi, 12 Kasım – 30 Aralık 2026. Sayfalar otomatik okundu; sitede görmediğimiz bir özellik firmada yine de olabilir.",
     },
+    guideSlug: "turkish-manufacturer-websites-2026",
   },
   turkstatAi: {
     title: {

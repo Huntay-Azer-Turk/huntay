@@ -39,8 +39,8 @@ export type GuideDataset = {
 
 export type GuideTopic = "research" | "manufacturing" | "basics";
 
-/** Kendi ölçümümüzün adresi yoktur. */
-export type GuideSource = { title: Localized; url?: string };
+/** `url` dış kaynak, `guideSlug` kendi araştırma sayfamız (o sayfanın kendisinde bağlantısız yazılır). */
+export type GuideSource = { title: Localized; url?: string; guideSlug?: string };
 
 /**
  * Müşterinin aramada sorduğu tek bir soruya cevap veren rehber (/guides/<slug>).
