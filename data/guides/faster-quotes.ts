@@ -47,8 +47,8 @@ export const fasterQuotesGuide: Guide = {
           tr: "Gelen taleplerin bir kısmı bilinen ürün, bilinen fiyat aralığıdır. Bir kısmı çizim, mühendis ve tedarikçi cevabı ister. İkisi aynı sıradaysa beş dakikalık teklif, beş günlük teklifin arkasında bekler.",
         },
         {
-          en: "Separate them on the first day. Let sales send the standard ones without approval, within limits you set. Management looks only at the ones that really need a decision.",
-          tr: "Daha ilk gün ayırın. Standart olanları satış, sizin koyduğunuz sınırlar içinde onay beklemeden göndersin. Yönetim yalnız gerçekten karar isteyenlere baksın.",
+          en: "Separate them on the first day. Let sales send the standard ones without approval, within limits you set. Management deals only with the ones that really need a decision.",
+          tr: "Daha ilk gün ayırın. Standart olanları satış, sizin koyduğunuz sınırlar içinde onay beklemeden göndersin. Yönetim yalnız gerçekten karar gerektiren tekliflerle ilgilensin.",
         },
       ],
     },
@@ -57,12 +57,8 @@ export const fasterQuotesGuide: Guide = {
       title: { en: "The first reply does not have to be the quote", tr: "İlk dönüş teklifin kendisi olmak zorunda değil" },
       body: [
         {
-          en: "A well-known study looked at 1.25 million sales enquiries in the US. Companies that got back within an hour were nearly seven times as likely to have a real conversation with the decision-maker as those that waited one hour longer. The study is from 2011 and covers online enquiries, so do not take the ratio as your own.",
-          tr: "Bilinen bir araştırma ABD'de 1,25 milyon satış talebini inceledi. Bir saat içinde dönen firmaların karar vericiyle gerçek bir görüşme yapma ihtimali, bir saat daha bekleyenlerin yaklaşık yedi katıydı. Araştırma 2011'den ve internetten gelen taleplere ait; oranı kendi firmanız için doğru saymayın.",
-        },
-        {
-          en: "The lesson still holds: two lines saying “we have your request, the quote will be with you tomorrow by 3 pm” is also a reply. It costs nothing and tells the customer how long the wait will be.",
-          tr: "Yine de dersi basit: “Talebinizi aldık, teklif yarın 15.00'e kadar elinizde” diyen iki satır da dönüştür. Bedeli yoktur, müşteriye de ne kadar bekleyeceğini söyler.",
+          en: "The customer who asks you for a quote has usually asked two others as well, and does not know whether you have seen the message. Two lines are enough: “We have your request, the quote will be with you tomorrow by 3 pm.” They cost nothing, and the customer knows how long to wait. If you will need three days, say three days; a kept promise is worth more than a fast one.",
+          tr: "Sizden teklif isteyen müşteri çoğu zaman iki firmadan daha istemiştir ve mesajını görüp görmediğinizi bilmez. İki satır yeter: “Talebinizi aldık, teklif yarın 15.00'e kadar elinizde.” Maliyeti yoktur, müşteri de ne kadar bekleyeceğini bilir. Üç gün gerekiyorsa üç gün deyin; tutulan söz, hızlı sözden değerlidir.",
         },
       ],
     },
@@ -73,30 +69,30 @@ export const fasterQuotesGuide: Guide = {
       body: [],
       list: [
         {
-          en: "Take the last 20 quotes. Write down when the request came, when the quote left and where it waited longest.",
-          tr: "Son 20 teklifi önünüze alın. Talep ne zaman geldi, teklif ne zaman gitti, en uzun nerede bekledi: yazın.",
+          en: "Take the arrival and sending dates of the last 20 quotes from your emails. Where each one waited is probably not written anywhere; note that for the next ten.",
+          tr: "Son 20 teklifin geliş ve gidiş gününü e-postalardan çıkarın. Nerede beklediği büyük ihtimalle hiçbir yerde yazmıyordur; onu bundan sonraki on teklifte not edin.",
         },
         {
-          en: "Make a one-page list of what you need to know for a quote: dimensions, quantity, material, place and date of delivery. Send it to the customer with the first reply.",
-          tr: "Teklif için gereken bilgileri tek sayfada toplayın: ölçü, adet, malzeme, teslim yeri ve tarihi. Bu sayfayı ilk cevapla birlikte müşteriye gönderin.",
+          en: "Do not send the customer a form for missing information; call them. Keep five questions in front of the salesperson so that one call is enough: dimensions, quantity, material, place and date of delivery.",
+          tr: "Eksik bilgi için müşteriye form yollamayın, telefon edin. Tek telefon yetsin diye satışçının önünde beş soru dursun: ölçü, adet, malzeme, teslim yeri, tarih.",
         },
         {
-          en: "For your ten best-selling products, write the cost and the lowest price sales may give.",
-          tr: "En çok satan on ürün için maliyeti ve satışın inebileceği en düşük fiyatı yazın.",
+          en: "For your ten best-selling products, give sales a list price and a maximum discount. You do not have to share the real cost.",
+          tr: "En çok satan on ürün için satışa bir liste fiyatı ve en fazla iskonto verin. Gerçek maliyeti paylaşmanız gerekmez.",
         },
         {
-          en: "Choose an amount below which quotes leave without approval. Start low and raise it as you see it works.",
-          tr: "Altında onay istenmeyecek bir tutar belirleyin. Düşük başlayın, işlediğini gördükçe yükseltin.",
+          en: "Set the amount below which quotes leave without approval, and the day the price list expires. When the list expires, so does the permission.",
+          tr: "Onaysız gidebilecek tutarı ve fiyat listesinin son gününü belirleyin. Listenin süresi dolunca yetki de biter.",
         },
       ],
     },
     {
       id: "pdf",
-      title: { en: "The information exists, inside a PDF", tr: "Bilgi var, ama PDF'in içinde" },
+      title: { en: "A PDF for the customer, a table for you", tr: "Müşteriye PDF, içeriye tablo" },
       body: [
         {
-          en: "Of the 12,628 manufacturers' websites we read in late 2026, 3,546 had at least five catalogues or manuals as PDF files. The dimension the customer asks about is usually in there; so is the one your own salesperson is looking for. Moving the most requested products from the PDF into a simple table shortens the search for both.",
-          tr: "2026 sonunda okuduğumuz 12.628 üretici sitesinin 3.546'sında en az beş katalog ya da kılavuz PDF olarak duruyordu. Müşterinin sorduğu ölçü çoğu kez o dosyaların birinde; sizin satışçınızın aradığı da. En çok istenen ürünleri PDF'ten basit bir tabloya taşımak ikisinin de aramasını kısaltır.",
+          en: "Of the 12,628 manufacturers' websites we went through in late 2026, 3,546 had at least five catalogues or manuals as PDF files. A PDF is fine for the customer to look at. The person preparing the quote needs the same information in a table that can be searched and sorted. If you already have one that is up to date, skip this part; if everyone keeps their own Excel file, start with a single one for the ten best-selling products.",
+          tr: "2026 sonunda incelediğimiz 12.628 üretici sitesinin 3.546'sında en az beş PDF katalog ya da kılavuz vardı. PDF, müşterinin bakması için iyidir. Teklifi hazırlayana ise aynı bilginin aranıp sıralanabilen bir tablosu gerekir. İçeride güncel bir tablonuz varsa bu bölümü geçin; herkesin kendi Excel'i varsa en çok satan on ürünle tek bir tabloya başlayın.",
         },
       ],
     },
@@ -126,12 +122,12 @@ export const fasterQuotesGuide: Guide = {
     },
     {
       id: "guide-quotes-errors",
-      question: { en: "Does a faster quote mean more pricing mistakes?", tr: "Hızlı teklif, hatalı fiyat riskini artırır mı?" },
+      question: { en: "Exchange rates and raw materials keep moving. Won't quotes without approval lose us money?", tr: "Kur ve hammadde oynarken onaysız teklif zarar ettirmez mi?" },
       answer: {
-        en: "Not if the limits are written. The risk is in quotes calculated from memory, whether they leave in an hour or in a week. A written cost and a lowest price protect you in both cases.",
-        tr: "Sınırlar yazılıysa hayır. Risk, akıldan hesaplanan tekliftedir; bir saatte de gitse bir haftada da. Yazılı maliyet ve en düşük fiyat iki durumda da sizi korur.",
+        en: "It can, if the permission has no end date. Tie it to time as well as to the amount: the price list has a last day, every quote states how long it is valid, and if the exchange rate or the material moves more than the percentage you chose, sending without approval stops until there is a new list.",
+        tr: "Yetkinin bir sonu yoksa ettirebilir. Yetkiyi yalnız tutara değil süreye de bağlayın: fiyat listesinin bir son günü olsun, her teklifin üstünde geçerlilik süresi yazsın. Kur ya da hammadde sizin belirlediğiniz orandan fazla değişirse yeni liste çıkana kadar onaysız gönderim dursun.",
       },
     },
   ],
-  sources: [sources.salesLeads, sources.manufacturerSites],
+  sources: [sources.manufacturerSites],
 };

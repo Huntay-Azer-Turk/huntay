@@ -20,8 +20,8 @@ export const dealerSupportGuide: Guide = {
     tr: "Bayi ağı olan üreticiler için: bayinin sorduğu dört şey, iki farklı cevabın neden aramadan pahalı olduğu ve bayi portalı almadan önce yapılacaklar.",
   },
   answer: {
-    en: "A dealer calls when they cannot see the answer themselves: the current price, the stock, the delivery date or a technical detail. Calls do not drop by answering less; they drop when these four are in one place the dealer can look at without asking. The first step is not buying software. It is counting the calls by type for three days.",
-    tr: "Bayi, cevabı kendisi göremediği için arar: güncel fiyat, stok, teslim günü ya da teknik bir ayrıntı. Aramalar daha az cevap vererek azalmaz; bu dört bilgi bayinin sormadan bakabildiği tek bir yerde durduğunda azalır. İlk adım yazılım almak değil, üç gün boyunca aramaları türüne göre saymaktır.",
+    en: "A dealer calls when they cannot see the answer themselves: the current price, the stock, the delivery date or a technical detail. Keeping calls short does not reduce them; putting these four where the dealer can look them up does. The first step is not buying software. It is counting the calls by type for three days.",
+    tr: "Bayi, cevabı kendisi göremediği için arar: güncel fiyat, stok, teslim günü ya da teknik bir ayrıntı. Telefonu kısa kesmek aramaları azaltmaz; bu dört bilgiyi bayinin kendi bakabileceği tek bir yere koymak azaltır. İlk adım yazılım almak değil, üç gün boyunca aramaları türüne göre saymaktır.",
   },
   sections: [
     {
@@ -40,8 +40,8 @@ export const dealerSupportGuide: Guide = {
       title: { en: "Each one has a different cure", tr: "Her birinin ilacı ayrı" },
       body: [
         {
-          en: "A price question ends with a dated list, a stock question with a daily update, a technical question with a written answer, an order question with the stage of the order. When all four go to the same two people, head office turns into a switchboard and nobody has time for sales.",
-          tr: "Fiyat sorusu tarihli bir listeyle, stok sorusu her gün yenilenen bir bilgiyle, teknik soru yazılı bir cevapla, sipariş sorusu siparişin aşamasıyla biter. Dördü de aynı iki kişiye gidince merkez santrale döner, satışa kimsenin vakti kalmaz.",
+          en: "Price questions drop when dealers can see a dated list with their own discount, stock questions when the status is updated every day, technical questions when the answer is written, order questions when the promised date is visible. Bargaining for a special project will always need a call, and that is the call you want to have time for. When all four kinds go to the same two people, head office turns into a switchboard.",
+          tr: "Fiyat sorusunu bayinin kendi iskontosuyla gördüğü tarihli bir liste, stok sorusunu her gün yenilenen bir durum, teknik soruyu yazılı bir cevap, sipariş sorusunu görünen teslim tarihi azaltır. Projeye özel pazarlık için yine aranırsınız; vakit ayırmak isteyeceğiniz arama da odur. Dördü birden aynı iki kişiye gidince merkez santrale döner.",
         },
       ],
     },
@@ -54,8 +54,8 @@ export const dealerSupportGuide: Guide = {
           tr: "Bayi sabah satıştan bir fiyat, öğleden sonra muhasebeden başka bir fiyat duyar. O günden sonra her şey için iki kez arar: biri sormak, biri emin olmak için.",
         },
         {
-          en: "This is not only a matter of time. In a 2026 survey of nearly 4,000 business buyers in 13 countries, the first reason for changing suppliers was getting inconsistent information from different teams of the same company. The second was not being able to reach someone who knows.",
-          tr: "Bu yalnız bir zaman meselesi değil. 13 ülkede yaklaşık 4.000 kurumsal alıcıyla yapılan 2026 araştırmasında tedarikçi değiştirmenin ilk nedeni, aynı firmanın farklı ekiplerinden birbirini tutmayan bilgi almaktı. İkincisi, bilen birine ulaşamamaktı.",
+          en: "This is not only a matter of time. In a 2026 survey of nearly 4,000 business buyers in 13 countries, the first reason for changing suppliers was getting inconsistent information from different teams of the same company. The second was not being able to reach someone who knows. The survey covers business buying in general, not dealers in particular, but a dealer is also a buyer who can choose another brand.",
+          tr: "Bu yalnız bir zaman meselesi değil. 13 ülkede yaklaşık 4.000 kurumsal alıcıyla yapılan 2026 araştırmasında tedarikçi değiştirmenin ilk nedeni, aynı firmanın farklı ekiplerinden birbirini tutmayan bilgi almaktı. İkincisi, bilen birine ulaşamamaktı. Araştırma genel olarak kurumsal alımı ölçüyor, bayiyi ayrıca değil; ama bayi de başka bir markayı seçebilen bir alıcıdır.",
         },
       ],
     },
@@ -64,8 +64,8 @@ export const dealerSupportGuide: Guide = {
       title: { en: "What dealers can see today", tr: "Bayi bugün neyi görebiliyor?" },
       body: [
         {
-          en: "While reading manufacturers' websites in late 2026 we looked at 361 companies that clearly state they have a dealer network. We saw a dealer or service login on 65 of them. On the other 296 we saw no screen a dealer could open; what is left is the phone and WhatsApp.",
-          tr: "2026 sonunda üretici sitelerini okurken bayi ağı olduğunu açıkça yazan 361 firmaya baktık. 65'inde bayi ya da servis girişi gördük. Kalan 296'sında bayinin açıp bakabileceği bir ekran görmedik; geriye telefon ve WhatsApp kalıyor.",
+          en: "Among the manufacturers' websites we went through in late 2026, 361 clearly state that they have a dealer network. On 65 of them we saw a dealer or service login; on 296 we did not. Some of those may have a closed screen at a separate address that an outsider cannot see. If yours does too, one question remains: do your new dealers know where it is?",
+          tr: "2026 sonunda incelediğimiz üretici siteleri arasında bayi ağı olduğunu açıkça yazan 361 firma vardı. 65'inde bayi ya da servis girişi gördük, 296'sında görmedik. Bir kısmının ayrı bir adreste, dışarıdan görünmeyen kapalı bir ekranı olabilir. Sizinki de öyleyse geriye tek soru kalıyor: yeni bayiniz o adresi biliyor mu?",
         },
       ],
     },
@@ -75,30 +75,30 @@ export const dealerSupportGuide: Guide = {
       ordered: true,
       body: [
         {
-          en: "What keeps a portal alive is not the screen but the information behind it. If the stock record does not match the warehouse, the dealer is back on the phone after the second wrong answer. So first put the information in order:",
-          tr: "Portalı yaşatan ekranı değil, arkasındaki bilgidir. Stok kaydı depoyla tutmuyorsa bayi ikinci yanlışta yine telefona döner. Bu yüzden önce bilgiyi düzene sokun:",
+          en: "A dealer portal is useful because its information is up to date, not because of its design. If the stock record does not match the warehouse, the dealer is back on the phone after the second wrong answer. So first put the information in order:",
+          tr: "Bir bayi portalını işe yarar kılan tasarımı değil, içindeki bilginin güncelliğidir. Stok kaydı depoyla tutmuyorsa bayi ikinci yanlışta yine telefona döner. Bu yüzden önce bilgiyi düzene sokun:",
         },
       ],
       list: [
         {
-          en: "For three days, tick every call in one of four boxes: price, stock, technical, order.",
-          tr: "Üç gün boyunca her aramayı dört kutudan birine işaretleyin: fiyat, stok, teknik, sipariş.",
+          en: "For three days, tick the subjects of every call: price, stock, technical, order. If one call covers three of them, tick all three.",
+          tr: "Üç gün boyunca her aramanın konusunu işaretleyin: fiyat, stok, teknik, sipariş. Tek aramada üçü birden varsa üçünü de işaretleyin.",
         },
         {
-          en: "Put the 20 most requested products on one page with price, unit and fitting models. Write the date at the top.",
-          tr: "En çok sorulan 20 ürünü fiyatı, birimi ve uyduğu modellerle tek sayfaya koyun. Tarihi en üste yazın.",
+          en: "For the 20 most requested products, prepare one dated page per discount group, with the price, the unit and the models it fits. Each dealer gets only their own page.",
+          tr: "En çok sorulan 20 ürün için her iskonto grubuna ayrı, tarihli bir sayfa hazırlayın: fiyat, birim, uyduğu modeller. Her bayi yalnız kendi sayfasını alsın.",
         },
         {
-          en: "Send the stock status to all dealers in one message at the same hour every morning.",
-          tr: "Stok durumunu her sabah aynı saatte, bütün bayilere tek mesajla gönderin.",
+          en: "Do not send stock quantities to everyone. “Available, running low, out until the 15th” is enough; update it in the morning and once more in the afternoon.",
+          tr: "Stok adedini herkese yazmayın. “Var, azaldı, yok, 15'inde geliyor” yeter; sabah gönderin, öğleden sonra bir kez daha yenileyin.",
         },
         {
           en: "Let one person change prices and have everyone else read from the same file.",
           tr: "Fiyatı tek bir kişi değiştirsin, geri kalan herkes aynı dosyadan okusun.",
         },
         {
-          en: "Two weeks later count again. Whatever has not dropped is the job for software.",
-          tr: "İki hafta sonra yeniden sayın. Hangisi azalmadıysa yazılımın işi odur.",
+          en: "Two weeks later count again. If you need software, get it only for the subject that has not dropped.",
+          tr: "İki hafta sonra yeniden sayın. Yazılım gerekiyorsa yalnız hâlâ azalmayan konu için alın.",
         },
       ],
     },
@@ -119,6 +119,14 @@ export const dealerSupportGuide: Guide = {
   ],
   faq: [
     {
+      id: "guide-dealer-secrets",
+      question: { en: "Will one dealer see another dealer's price or our real stock?", tr: "Bir bayi ötekinin fiyatını ya da gerçek stoğumuzu görür mü?" },
+      answer: {
+        en: "They must not. Each dealer signs in separately and sees only their own price, payment terms and orders; stock is shown as a status, not a quantity. If a system cannot guarantee this, do not open it to dealers, however easy it looks.",
+        tr: "Görmemeli. Her bayi kendi girişiyle yalnız kendi fiyatını, vadesini ve siparişini görür; stok adet olarak değil durum olarak yazar. Bunu sağlayamayan bir sistemi, ne kadar kolay görünürse görünsün, bayiye açmayın.",
+      },
+    },
+    {
       id: "guide-dealer-how-many",
       question: { en: "How many dealers justify a portal?", tr: "Kaç bayiden sonra portal gerekir?" },
       answer: {
@@ -130,8 +138,8 @@ export const dealerSupportGuide: Guide = {
       id: "guide-dealer-adoption",
       question: { en: "What if dealers do not want to use a new system?", tr: "Bayiler yeni sisteme geçmek istemezse?" },
       answer: {
-        en: "Start where they already are. If they write on WhatsApp, let the answer come on WhatsApp. A dealer changes habits for a faster answer, not for a new screen.",
-        tr: "Zaten oldukları yerden başlayın. WhatsApp'tan yazıyorlarsa cevap da oradan gelsin. Bayi alışkanlığını yeni bir ekran için değil, daha hızlı cevap için değiştirir.",
+        en: "Start with the channel they already use. If they write on WhatsApp, let the answer come on WhatsApp. A dealer changes habits for a faster answer, not for a new screen.",
+        tr: "Bugün kullandıkları kanaldan başlayın. WhatsApp'tan yazıyorlarsa cevap da oradan gelsin. Bayi alışkanlığını yeni bir ekran için değil, daha hızlı cevap için değiştirir.",
       },
     },
   ],

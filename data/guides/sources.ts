@@ -9,8 +9,8 @@ import type { GuideSource } from "./types";
 export const sources = {
   manufacturerSites: {
     title: {
-      en: "Huntay Soft, reading of 12,628 Turkish manufacturers' websites, 12 November – 30 December 2026. Several pages of each site were read automatically; a feature we did not see may still exist in the company.",
-      tr: "Huntay Soft, 12.628 Türk üreticinin sitesinin okunması, 12 Kasım – 30 Aralık 2026. Her siteden birkaç sayfa otomatik okundu; sitede görmediğimiz bir özellik firmada yine de olabilir.",
+      en: "Huntay Soft, review of 12,628 Turkish manufacturers' websites, 12 November – 30 December 2026. Several pages of each site were read automatically; a feature we did not see may still exist in the company.",
+      tr: "Huntay Soft, 12.628 Türk üreticinin internet sitesinin incelenmesi, 12 Kasım – 30 Aralık 2026. Her siteden birkaç sayfa otomatik okundu; sitede görmediğimiz bir özellik firmada yine de olabilir.",
     },
   },
   generativeAiAtWork: {
@@ -33,13 +33,6 @@ export const sources = {
       tr: "McKinsey, Global B2B Pulse araştırması, Mayıs 2026 (yaklaşık 4.000 karar verici, 13 ülke)",
     },
     url: "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-surprising-economics-of-b2B-growth-the-new-survival-threshold-and-what-it-takes-to-thrive",
-  },
-  salesLeads: {
-    title: {
-      en: "Oldroyd, McElheran, Elkington, “The Short Life of Online Sales Leads”, Harvard Business Review, March 2011",
-      tr: "Oldroyd, McElheran, Elkington, “The Short Life of Online Sales Leads”, Harvard Business Review, Mart 2011",
-    },
-    url: "https://scholarsarchive.byu.edu/facpub/9711",
   },
   ownLanguage: {
     title: {

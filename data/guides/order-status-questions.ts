@@ -16,42 +16,41 @@ export const orderStatusGuide: Guide = {
     tr: "“Siparişim Nerede?” Aramaları Nasıl Azalır?",
   },
   metaDescription: {
-    en: "For manufacturers: why one order question stops four people, why four stages are enough and how to tell the customer about a delay before they call.",
-    tr: "Üreticiler için: tek bir sipariş sorusu neden dört kişiyi durdurur, neden dört aşama yeter ve gecikme müşteri aramadan nasıl haber verilir.",
+    en: "For manufacturers: why one order question interrupts four people, why the date matters more than the stage, and how to announce a delay before the customer calls.",
+    tr: "Üreticiler için: tek bir sipariş sorusu neden dört kişiyi böler, tarih neden aşamadan önemlidir ve gecikme müşteri aramadan nasıl haber verilir.",
   },
   answer: {
-    en: "Customers call because they have heard nothing, not because they are impatient. Write the stage of every open order in one table once a day, and tell the customer about a delay before they ask. That removes most of the reason to call, and you do not need new production software to begin.",
-    tr: "Müşteri sabırsız olduğu için değil, haber alamadığı için arar. Açık siparişlerin aşamasını günde bir kez tek tabloya yazın, gecikmeyi müşteri sormadan siz haber verin. Aramanın nedeni büyük ölçüde ortadan kalkar; başlamak için yeni bir üretim programına da gerek yoktur.",
+    en: "Most customers call because they have heard nothing. Keep the promised date and the state of the orders due soon in one table, and tell the customer about a delay before they ask. You do not need to buy new software to begin.",
+    tr: "Müşteri çoğu zaman haber alamadığı için arar. Yakında çıkacak siparişlerin söz verilen tarihini ve durumunu tek tabloda tutun, gecikmeyi müşteri sormadan siz haber verin. Başlamak için yeni bir yazılım almanız gerekmez.",
   },
   sections: [
     {
       id: "four-people",
-      title: { en: "One question stops four people", tr: "Bir soru dört kişiyi durdurur" },
+      title: { en: "One question interrupts four people", tr: "Bir soru dört kişinin işini böler" },
       body: [
         {
           en: "The customer asks sales. Sales calls the production manager. He walks to the line and asks the operator. The answer comes back the same way: “It ships on Friday.” If it does not ship on Friday, the tour starts again from the beginning.",
           tr: "Müşteri satışa sorar. Satış üretim şefini arar. Şef hattın başına gidip operatöre sorar. Cevap aynı yoldan geri döner: “Cuma çıkar.” Cuma çıkmazsa tur baştan başlar.",
         },
         {
-          en: "None of these four people produced anything in that quarter of an hour, and the information was in the factory all along.",
-          tr: "O on beş dakikada bu dört kişinin hiçbiri bir şey üretmedi. Üstelik bilgi baştan beri fabrikanın içindeydi.",
+          en: "Each of them loses only a few minutes, but in the middle of something else. And the information was in the factory all along.",
+          tr: "Her biri yalnız birkaç dakika kaybeder, ama başka bir işin ortasında. Üstelik bilgi baştan beri fabrikanın içindeydi.",
         },
       ],
     },
     {
-      id: "four-stages",
-      title: { en: "Four stages are enough", tr: "Dört aşama yeter" },
+      id: "date-first",
+      title: { en: "The date comes before the stage", tr: "Aşamadan önce tarih" },
       body: [
         {
-          en: "The customer does not need to know which machine the part is on. The more stages you define, the fewer of them will be kept up to date. These four answer nearly every question:",
-          tr: "Müşterinin parçanın hangi tezgâhta olduğunu bilmesi gerekmez. Ne kadar çok aşama tanımlarsanız o kadar azı güncel kalır. Şu dördü sorunun büyük kısmını yanıtlar:",
+          en: "If a job takes three weeks, “in production” tells the customer nothing for three weeks. What they really ask is whether it will leave on the day you promised. So keep three things next to every order:",
+          tr: "Üretimi üç hafta süren bir işte “üretimde” yazısı, müşteriye üç hafta boyunca hiçbir şey söylemez. Asıl sorusu, söz verdiğiniz gün çıkıp çıkmayacağıdır. Bu yüzden her siparişin yanında üç bilgi dursun:",
         },
       ],
       list: [
-        { en: "Planned: the material is ready or on its way, the start date is set", tr: "Planlandı: malzeme hazır ya da yolda, başlama günü belli" },
-        { en: "In production", tr: "Üretimde" },
-        { en: "In inspection and packing", tr: "Kontrolde ve paketlemede" },
-        { en: "Shipped: date and transport company", tr: "Sevk edildi: tarih ve nakliye firması" },
+        { en: "The promised date", tr: "Söz verilen tarih" },
+        { en: "Its state: on time, at risk or late", tr: "Durumu: zamanında, riskli ya da gecikti" },
+        { en: "A rough stage: planned, in production, in inspection and packing, shipped", tr: "Kabaca aşaması: planlandı, üretimde, kontrolde ve paketlemede, sevk edildi" },
       ],
     },
     {
@@ -59,28 +58,32 @@ export const orderStatusGuide: Guide = {
       title: { en: "Give the bad news first", tr: "Kötü haberi önce siz verin" },
       body: [
         {
-          en: "A delay the customer learns from you is a plan change. The same delay learned by calling is a broken promise. The number of days is the same; what remains in the customer's mind is not.",
-          tr: "Müşterinin sizden duyduğu gecikme bir plan değişikliğidir. Arayıp öğrendiği aynı gecikme, tutulmamış bir sözdür. Gün sayısı aynıdır, akılda kalan aynı değildir.",
+          en: "A delay the customer hears from you is a plan change. The same delay they find out by calling is a broken promise.",
+          tr: "Müşterinin sizden duyduğu gecikme bir plan değişikliğidir. Arayıp öğrendiği aynı gecikme, tutulmamış bir sözdür.",
         },
         {
-          en: "So make one rule: on the day the date moves, the customer hears it that same day, with the new date.",
-          tr: "Bu yüzden tek bir kural koyun: teslim günü değiştiyse müşteri bunu aynı gün, yeni tarihiyle birlikte duyar.",
+          en: "The new date is often not clear on the day a machine breaks down. Do not invent one; that breaks the promise twice. Write what you know: “It will not leave on Friday. We will send you the new date by noon on Wednesday.”",
+          tr: "Makine arızalandığı gün yeni tarih çoğu zaman belli değildir. Uydurmayın; söz ikinci kez bozulur. Bildiğinizi yazın: “Cuma çıkmıyor. Yeni tarihi çarşamba 12.00'ye kadar yazacağız.”",
+        },
+        {
+          en: "Some customers will still call, to move their order forward. No table prevents that, and it does not need to.",
+          tr: "İşini öne aldırmak için arayan yine olur. Onu hiçbir tablo önlemez, önlemesi de gerekmez.",
         },
       ],
     },
     {
       id: "what-we-saw",
-      title: { en: "Almost nobody shows it", tr: "Bunu gösteren neredeyse yok" },
+      title: { en: "Few manufacturers show it on their website", tr: "Sitesinde gösteren az" },
       body: [
         {
-          en: "In the last days of 2026 we looked for order tracking on the websites of 3,039 Turkish manufacturers. We saw it on 73 of them, about two in a hundred. A customer who can look for themselves is still a small but noticeable difference.",
-          tr: "2026'nın son günlerinde 3.039 Türk üreticinin sitesinde sipariş takibi aradık. 73'ünde gördük; yüzde iki kadar. Yani müşterinin kendi bakabilmesi, bugün hâlâ sizi ayıran küçük bir fark.",
+          en: "In the last three days of our review we also looked for order tracking, on 3,039 manufacturers' websites. We saw it on 73. Others may offer it on a closed dealer screen that we cannot see. Even so, a customer who can look up the date without calling anyone will notice the difference.",
+          tr: "İncelememizin son üç gününde 3.039 üretici sitesinde sipariş takibini de aradık, 73'ünde gördük. Bunu dışarıdan görünmeyen kapalı bir bayi ekranında sunanlar olabilir. Yine de tarihi kimseyi aramadan görebilen müşteri, aradaki farkı hisseder.",
         },
       ],
     },
     {
       id: "this-week",
-      title: { en: "Begin with a table", tr: "Bir tabloyla başlayın" },
+      title: { en: "Begin with a short table", tr: "Kısa bir tabloyla başlayın" },
       ordered: true,
       body: [],
       list: [
@@ -89,16 +92,16 @@ export const orderStatusGuide: Guide = {
           tr: "Beş gün boyunca satışın sipariş sormak için üretimi kaç kez aradığını sayın.",
         },
         {
-          en: "List the open orders in one shared table: customer, product, promised date, stage.",
-          tr: "Açık siparişleri tek bir ortak tabloya yazın: müşteri, ürün, söz verilen tarih, aşama.",
+          en: "Do not write down all the open orders, only the ones due in the next two weeks: customer, product, promised date, state.",
+          tr: "Bütün açık siparişleri değil, yalnız önümüzdeki iki haftada çıkacakları yazın: müşteri, ürün, söz verilen tarih, durum.",
         },
         {
-          en: "Give one person ten minutes at the end of every day to update the stages.",
-          tr: "Her günün sonunda aşamaları güncellemek için bir kişiye on dakika ayırın.",
+          en: "Do not send one person around the shop floor at the end of the day. In a five-minute morning meeting, let each supervisor say only what has changed, and one person write it down.",
+          tr: "Gün sonunda bir kişiye sahayı dolaştırmayın. Sabah beş dakikalık ayakta toplantıda her bölüm sorumlusu yalnız değişeni söylesin, bir kişi yazsın.",
         },
         {
-          en: "Every morning, write to the customers whose date has moved. Only to them.",
-          tr: "Her sabah tarihi değişen müşterilere yazın. Yalnız onlara.",
+          en: "Straight after the meeting, write to the customers whose order has become “at risk” or “late”. Only to them.",
+          tr: "Toplantıdan hemen sonra, siparişi “riskli” ya da “gecikti” olan müşterilere yazın. Yalnız onlara.",
         },
       ],
     },
@@ -107,23 +110,31 @@ export const orderStatusGuide: Guide = {
       title: { en: "You may not need AI here", tr: "Burada yapay zekâya gerek olmayabilir" },
       body: [
         {
-          en: "If the table is correct, a simple automatic message is enough: the stage changes, the customer gets a line. AI becomes useful when customers write in their own way, for example “what happened to that job from last month?”, and someone has to work out which order they mean.",
-          tr: "Tablo doğruysa basit bir otomatik mesaj yeter: aşama değişir, müşteriye bir satır gider. Yapay zekâ, müşteri kendi bildiği gibi yazdığında işe yarar: “Bizim geçen ayki iş ne oldu?” Hangi siparişi kastettiğini bulmak gerekir.",
+          en: "If the table is correct, a simple automatic message is enough: the state changes, the customer gets a line. AI becomes useful when customers write in their own way, for example “what happened to that job from last month?”, and someone has to work out which order they mean.",
+          tr: "Tablo doğruysa basit bir otomatik mesaj yeter: durum değişir, müşteriye bir satır gider. Yapay zekâ, müşteri kendi bildiği gibi yazdığında işe yarar: “Bizim geçen ayki iş ne oldu?” Hangi siparişi kastettiğini bulmak gerekir.",
         },
         {
-          en: "If nobody writes the stage on the shop floor, no system can give the right answer.",
-          tr: "Sahada kimse aşamayı yazmıyorsa hiçbir sistem doğru cevap veremez.",
+          en: "If what happens on the shop floor is not written anywhere, no system can give the right answer.",
+          tr: "Sahada olan biten hiçbir yere yazılmıyorsa hiçbir sistem doğru cevap veremez.",
         },
       ],
     },
   ],
   faq: [
     {
+      id: "guide-order-foreman",
+      question: { en: "Our supervisors do not enter data. How do we get them to?", tr: "Ustabaşılarımız veri girmiyor, nasıl alıştırırız?" },
+      answer: {
+        en: "Do not ask them to enter data; ask them two questions every morning: what was finished yesterday, what is stuck today? They answer aloud and someone else writes. They will keep doing it if they gain something too, and the gain is fewer phone calls. If the calls have not dropped in two weeks, make the list shorter.",
+        tr: "Veri girmelerini istemeyin, her sabah iki soru sorun: dün ne bitti, bugün ne takıldı? Onlar söylesin, başkası yazsın. Kendileri de kazanırsa sürdürürler; kazançları daha az telefonla bölünmektir. İki haftada aramalar azalmadıysa listeyi kısaltın.",
+      },
+    },
+    {
       id: "guide-order-erp",
       question: { en: "We have an ERP. Why does sales still call production?", tr: "ERP'miz var, satış neden hâlâ üretimi arıyor?" },
       answer: {
-        en: "Look at when the stage is entered. If it is typed in at the end of the week, or only when the invoice is issued, the ERP shows last week. Fix the moment of entry before changing the software.",
-        tr: "Aşamanın ne zaman girildiğine bakın. Hafta sonunda ya da ancak fatura kesilirken giriliyorsa ERP geçen haftayı gösterir. Programı değiştirmeden önce giriş anını düzeltin.",
+        en: "Look at when the information is entered. If it is typed in at the end of the week, or only when the invoice is issued, the ERP shows last week. Fix that before changing the software.",
+        tr: "Bilginin sisteme ne zaman girildiğine bakın. Haftanın sonunda ya da ancak fatura kesilirken giriliyorsa ERP geçen haftayı gösterir. Yazılımı değiştirmeden önce bunu düzeltin.",
       },
     },
     {
