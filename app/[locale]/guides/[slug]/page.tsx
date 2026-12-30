@@ -92,7 +92,7 @@ export default async function GuidePage({ params }: Props) {
           <div className="mt-6">
             <FaqList items={guide.faq} locale={locale} />
           </div>
-          {guide.sources?.length ? <GuideSources items={guide.sources} title={t("sources")} locale={locale} /> : null}
+          {guide.sources?.length ? <GuideSources items={guide.sources} title={t("sources")} locale={locale} currentSlug={guide.slug} /> : null}
           {service ? (
             <p className="mt-10">
               <Link href={`/services/${service.slug}`} className="font-medium text-accent hover:underline">
@@ -148,7 +148,9 @@ function GuideByline({ locale, updatedAt, writtenBy, updated }: BylineProps) {
   );
 }
 
-function GuideSources({ items, title, locale }: { items: GuideSource[]; title: string; locale: AppLocale }) {
+type GuideSourcesProps = { items: GuideSource[]; title: string; locale: AppLocale; currentSlug: string };
+
+function GuideSources({ items, title, locale, currentSlug }: GuideSourcesProps) {
   return (
     <section id="sources" className="mt-14 scroll-mt-24">
       <h2 className="text-lg font-semibold text-foreground">{title}</h2>
@@ -159,6 +161,10 @@ function GuideSources({ items, title, locale }: { items: GuideSource[]; title: s
               <a href={source.url} target="_blank" rel="noopener noreferrer" className="hover:text-accent hover:underline">
                 {source.title[locale]}
               </a>
+            ) : source.guideSlug && source.guideSlug !== currentSlug ? (
+              <Link href={`/guides/${source.guideSlug}`} className="hover:text-accent hover:underline">
+                {source.title[locale]}
+              </Link>
             ) : (
               source.title[locale]
             )}
