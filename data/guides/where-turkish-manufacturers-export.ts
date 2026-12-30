@@ -17,16 +17,16 @@ export const exportMarketsResearch: Guide = {
     tr: "Türk Üreticilerin İhracat Pazarları, 2026",
   },
   metaDescription: {
-    en: "Germany, the US, Russia: the export markets that 2,929 Turkish manufacturers name on their own websites, by sector, next to the official trade figures.",
-    tr: "Almanya, ABD, Rusya: 2.929 Türk üreticinin kendi sitesinde adını yazdığı ihracat pazarları, sektör tablosu ve resmî ihracat rakamlarıyla farkı.",
+    en: "Germany, the US, Russia: the export markets that 1,733 Turkish manufacturers name on their own websites, by sector, next to the official trade figures.",
+    tr: "Almanya, ABD, Rusya: 1.733 Türk üreticinin kendi sitesinde adını yazdığı ihracat pazarları, sektör tablosu ve resmî ihracat rakamlarıyla farkı.",
   },
   answer: {
-    en: "Of the 4,077 Turkish manufacturers who say on their website that they export, 2,929 name the countries. Germany comes first (28%), then the United States (24%), Russia (18%), the United Kingdom (16%) and Iraq (15%). A typical manufacturer names three countries. This is a count of the markets companies choose to mention, not a trade statistic.",
-    tr: "Sitesinde ihracat yaptığını yazan 4.077 Türk üreticinin 2.929'u ülke adı da veriyor. İlk sırada Almanya var (%28), ardından ABD (%24), Rusya (%18), Birleşik Krallık (%16) ve Irak (%15) geliyor. Tipik bir üretici üç ülke sayıyor. Bu bir ihracat istatistiği değil, firmaların kendi sitesinde öne çıkardığı pazarların sayımıdır.",
+    en: "Of the 4,077 Turkish manufacturers who say on their website that they export, 1,733 also name the countries. Germany comes first (36% of them), then the United States (32%), Russia (23%), the United Kingdom (21%) and France (19%). On more than half of the exporters' sites we found no country at all. This is a count of the markets companies choose to mention, not a trade statistic.",
+    tr: "Sitesinde ihracat yaptığını yazan 4.077 Türk üreticinin 1.733'ü ülkeleri de adıyla sayıyor. İlk sırada Almanya var (sayanların %36'sı), ardından ABD (%32), Rusya (%23), Birleşik Krallık (%21) ve Fransa (%19) geliyor. İhracatçıların yarısından fazlasının sitesinde ise tek bir ülke adı bulamadık. Bu bir ihracat istatistiği değil, firmaların kendi sitesinde öne çıkardığı pazarların sayımıdır.",
   },
   highlights: [
-    { value: { en: "28%", tr: "%28" }, label: { en: "name Germany as an export market", tr: "ihracat pazarı olarak Almanya'yı yazıyor" } },
-    { value: { en: "3", tr: "3" }, label: { en: "countries on a typical manufacturer's site", tr: "ülke adı var, tipik bir üreticinin sitesinde" } },
+    { value: { en: "36%", tr: "%36" }, label: { en: "of those who name countries name Germany", tr: "ülke adı verenlerden Almanya'yı yazanlar" } },
+    { value: { en: "2,161", tr: "2.161" }, label: { en: "exporters' sites on which we found no country name", tr: "ihracatçının sitesinde tek bir ülke adı bulamadık" } },
   ],
   sections: [
     {
@@ -54,8 +54,8 @@ export const exportMarketsResearch: Guide = {
       title: { en: "Every sector has its own map", tr: "Her sektörün haritası ayrı" },
       body: [
         {
-          en: "Food makers name the United States first, metal and textile makers Germany. In building materials Azerbaijan and Iraq come before Germany, and in agricultural machinery Russia, Egypt and Azerbaijan lead. The smaller groups are based on 60 to 170 companies, so read them as a direction rather than an exact share.",
-          tr: "Gıdacılar önce ABD'yi, metalciler ve tekstilciler Almanya'yı yazıyor. Yapı malzemesinde Azerbaycan ve Irak, Almanya'nın önünde; tarım makinesinde ilk üç Rusya, Mısır ve Azerbaycan. Küçük gruplar 60 ile 170 firmaya dayanıyor; onları kesin oran değil, yön olarak okuyun.",
+          en: "Germany leads in most sectors; among metal and automotive companies about half name it. Food and medical product makers put the United States first. Russia is second for machinery and plastics, Iraq for electrical goods. In building materials Germany, the United States and Azerbaijan are almost level. Most groups are based on 70 to 180 companies, so read them as a direction rather than an exact share. Sectors with fewer than 50 companies are left out.",
+          tr: "Sektörlerin çoğunda Almanya önde; metal ve otomotivde ülke sayan firmaların yaklaşık yarısı onu yazıyor. Gıda ve tıbbi üründe ise ilk sıra ABD'nin. Makinede ve plastikte ikinci Rusya, elektrikte ikinci Irak. Yapı malzemesinde Almanya, ABD ve Azerbaycan neredeyse eşit. Grupların çoğu 70 ile 180 firmaya dayanıyor; kesin oran değil, yön olarak okuyun. 50'den az firması olan sektörler tabloda yok.",
         },
       ],
       table: marketsBySectorTable,
@@ -65,8 +65,8 @@ export const exportMarketsResearch: Guide = {
       title: { en: "Is the website ready for the country it names?", tr: "Site, adını yazdığı ülkeye hazır mı?" },
       body: [
         {
-          en: "973 manufacturers name the United States or the United Kingdom. On 118 of those sites we saw no English page and no translation button. And 1,148 exporters say that they export but do not say where; a buyer looking for a supplier who already ships to their country cannot tell.",
-          tr: "973 üretici ABD'yi ya da Birleşik Krallık'ı yazıyor. Bunların 118'inin sitesinde ne İngilizce sayfa ne de çeviri düğmesi gördük. 1.148 ihracatçı da ihracat yaptığını söylüyor ama nereye yaptığını yazmıyor; ülkesine zaten mal gönderen bir tedarikçi arayan alıcı bunu anlayamaz.",
+          en: "757 manufacturers name the United States or the United Kingdom. On 99 of those sites we saw no English page and no translation button. And 2,161 say that they export without naming a single country that we could find; a buyer looking for a supplier who already ships to their country cannot tell.",
+          tr: "757 üretici ABD'yi ya da Birleşik Krallık'ı yazıyor. Bunların 99'unun sitesinde ne İngilizce sayfa ne de çeviri düğmesi gördük. 2.161 üretici de ihracat yaptığını söylüyor, ama sitesinde tek bir ülke adı bulamadık; ülkesine zaten mal gönderen bir tedarikçi arayan alıcı bunu anlayamaz.",
         },
       ],
       list: [
@@ -89,8 +89,8 @@ export const exportMarketsResearch: Guide = {
       title: { en: "How we counted", tr: "Nasıl saydık?" },
       body: [
         {
-          en: "The names come from the companies' own pages, read between 12 November and 30 December 2026. We counted a country once per company, however often it appears, and left out companies that only write “Europe” or “the Middle East”. A company that names a country may have shipped there once or every week; the site does not tell.",
-          tr: "Ülke adları firmaların kendi sayfalarından, 12 Kasım – 30 Aralık 2026 arasındaki okumalardan. Bir ülke bir firmada kaç kez geçerse geçsin bir kez sayıldı; yalnız “Avrupa” ya da “Orta Doğu” yazanlar dışarıda kaldı. Ülkeyi yazan firma oraya bir kez de göndermiş olabilir, her hafta da; site bunu söylemiyor.",
+          en: "The names come from the companies' own pages, read between 12 November and 30 December 2026. We counted a country once per company, however often it appears, and left out companies that only write “Europe” or “the Middle East”. Another 183 name only a city or a country that rarely comes up; they are in neither figure. A company that names a country may have shipped there once or every week; the site does not tell.",
+          tr: "Ülke adları firmaların kendi sayfalarından, 12 Kasım – 30 Aralık 2026 arasındaki okumalardan. Bir ülke bir firmada kaç kez geçerse geçsin bir kez sayıldı; yalnız “Avrupa” ya da “Orta Doğu” yazanlar dışarıda kaldı. 183 firma da yalnız bir şehir ya da çok seyrek geçen bir ülke yazıyordu; onları iki sayıya da katmadık. Ülkeyi yazan firma oraya bir kez de göndermiş olabilir, her hafta da; site bunu söylemiyor.",
         },
       ],
     },
@@ -98,8 +98,8 @@ export const exportMarketsResearch: Guide = {
   dataset: {
     name: { en: "Export markets named by Turkish manufacturers, 2026", tr: "Türk üreticilerin adını yazdığı ihracat pazarları, 2026" },
     description: {
-      en: "Countries that 2,929 Turkish manufacturers name as export markets on their websites, in total and by sector. Totals only, no company names.",
-      tr: "2.929 Türk üreticinin internet sitesinde ihracat pazarı olarak yazdığı ülkeler; toplam ve sektöre göre. Yalnız toplamlar, firma adı yok.",
+      en: "Countries that 1,733 Turkish manufacturers name as export markets on their websites, in total and by sector. Totals only, no company names.",
+      tr: "1.733 Türk üreticinin internet sitesinde ihracat pazarı olarak yazdığı ülkeler; toplam ve sektöre göre. Yalnız toplamlar, firma adı yok.",
     },
     csv: "/data/turkish-manufacturer-export-markets-2026.csv",
     temporalCoverage: "2026-11-12/2026-12-30",

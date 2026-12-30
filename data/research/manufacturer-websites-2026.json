@@ -429,275 +429,211 @@
     }
   ],
   "markets": {
-    "sites": 2929,
+    "exporterSites": 4077,
+    "sites": 1733,
+    "withoutCountrySites": 2161,
     "median": 3,
     "countries": [
       {
         "tr": "Almanya",
         "en": "Germany",
-        "sites": 815,
-        "share": 27.8
+        "sites": 616,
+        "share": 35.5
       },
       {
         "tr": "ABD",
         "en": "United States",
-        "sites": 705,
-        "share": 24.1
+        "sites": 550,
+        "share": 31.7
       },
       {
         "tr": "Rusya",
         "en": "Russia",
-        "sites": 538,
-        "share": 18.4
+        "sites": 398,
+        "share": 23.0
       },
       {
         "tr": "Birleşik Krallık",
         "en": "United Kingdom",
-        "sites": 470,
-        "share": 16.0
-      },
-      {
-        "tr": "Irak",
-        "en": "Iraq",
-        "sites": 427,
-        "share": 14.6
+        "sites": 362,
+        "share": 20.9
       },
       {
         "tr": "Fransa",
         "en": "France",
-        "sites": 421,
-        "share": 14.4
+        "sites": 330,
+        "share": 19.0
+      },
+      {
+        "tr": "Irak",
+        "en": "Iraq",
+        "sites": 312,
+        "share": 18.0
       },
       {
         "tr": "Azerbaycan",
         "en": "Azerbaijan",
-        "sites": 414,
-        "share": 14.1
+        "sites": 293,
+        "share": 16.9
       },
       {
         "tr": "İtalya",
         "en": "Italy",
-        "sites": 363,
-        "share": 12.4
+        "sites": 277,
+        "share": 16.0
       },
       {
         "tr": "Romanya",
         "en": "Romania",
-        "sites": 334,
-        "share": 11.4
+        "sites": 254,
+        "share": 14.7
       },
       {
         "tr": "Birleşik Arap Emirlikleri",
         "en": "United Arab Emirates",
-        "sites": 326,
-        "share": 11.1
+        "sites": 241,
+        "share": 13.9
       },
       {
         "tr": "Bulgaristan",
         "en": "Bulgaria",
-        "sites": 309,
-        "share": 10.5
-      },
-      {
-        "tr": "İspanya",
-        "en": "Spain",
-        "sites": 288,
-        "share": 9.8
-      },
-      {
-        "tr": "Suudi Arabistan",
-        "en": "Saudi Arabia",
-        "sites": 287,
-        "share": 9.8
+        "sites": 237,
+        "share": 13.7
       },
       {
         "tr": "Hollanda",
         "en": "Netherlands",
-        "sites": 280,
-        "share": 9.6
+        "sites": 219,
+        "share": 12.6
+      },
+      {
+        "tr": "İspanya",
+        "en": "Spain",
+        "sites": 210,
+        "share": 12.1
       },
       {
         "tr": "Mısır",
         "en": "Egypt",
-        "sites": 271,
-        "share": 9.3
+        "sites": 208,
+        "share": 12.0
       },
       {
-        "tr": "Kazakistan",
-        "en": "Kazakhstan",
-        "sites": 260,
-        "share": 8.9
-      },
-      {
-        "tr": "Gürcistan",
-        "en": "Georgia",
-        "sites": 258,
-        "share": 8.8
+        "tr": "Suudi Arabistan",
+        "en": "Saudi Arabia",
+        "sites": 207,
+        "share": 11.9
       },
       {
         "tr": "Cezayir",
         "en": "Algeria",
-        "sites": 248,
-        "share": 8.5
+        "sites": 197,
+        "share": 11.4
       },
       {
         "tr": "Yunanistan",
         "en": "Greece",
-        "sites": 226,
-        "share": 7.7
+        "sites": 186,
+        "share": 10.7
       },
       {
-        "tr": "Özbekistan",
-        "en": "Uzbekistan",
-        "sites": 226,
-        "share": 7.7
+        "tr": "Kazakistan",
+        "en": "Kazakhstan",
+        "sites": 180,
+        "share": 10.4
+      },
+      {
+        "tr": "Gürcistan",
+        "en": "Georgia",
+        "sites": 178,
+        "share": 10.3
       },
       {
         "tr": "Ukrayna",
         "en": "Ukraine",
-        "sites": 220,
-        "share": 7.5
-      },
-      {
-        "tr": "Libya",
-        "en": "Libya",
-        "sites": 211,
-        "share": 7.2
-      },
-      {
-        "tr": "İran",
-        "en": "Iran",
-        "sites": 205,
-        "share": 7.0
+        "sites": 169,
+        "share": 9.8
       },
       {
         "tr": "Polonya",
         "en": "Poland",
-        "sites": 204,
-        "share": 7.0
+        "sites": 158,
+        "share": 9.1
       },
       {
-        "tr": "Türkmenistan",
-        "en": "Turkmenistan",
-        "sites": 196,
-        "share": 6.7
+        "tr": "İran",
+        "en": "Iran",
+        "sites": 157,
+        "share": 9.1
+      },
+      {
+        "tr": "Libya",
+        "en": "Libya",
+        "sites": 149,
+        "share": 8.6
+      },
+      {
+        "tr": "Kanada",
+        "en": "Canada",
+        "sites": 149,
+        "share": 8.6
+      },
+      {
+        "tr": "Özbekistan",
+        "en": "Uzbekistan",
+        "sites": 148,
+        "share": 8.5
       }
     ],
     "bySector": [
       {
         "tr": "Makine ve ekipman",
         "en": "Machinery and equipment",
-        "sites": 832,
+        "sites": 450,
         "top": [
           {
             "tr": "Almanya",
             "en": "Germany",
-            "share": 27
+            "share": 34
           },
           {
             "tr": "Rusya",
             "en": "Russia",
-            "share": 22
+            "share": 29
           },
           {
             "tr": "ABD",
             "en": "United States",
-            "share": 20
+            "share": 26
           }
         ]
       },
       {
         "tr": "Gıda ve içecek",
         "en": "Food and drink",
-        "sites": 236,
+        "sites": 173,
         "top": [
           {
             "tr": "ABD",
             "en": "United States",
-            "share": 37
+            "share": 45
           },
           {
             "tr": "Almanya",
             "en": "Germany",
-            "share": 23
+            "share": 26
           },
           {
             "tr": "Rusya",
             "en": "Russia",
-            "share": 19
+            "share": 23
           }
         ]
       },
       {
         "tr": "Ambalaj, kâğıt ve baskı",
         "en": "Packaging, paper and print",
-        "sites": 191,
-        "top": [
-          {
-            "tr": "ABD",
-            "en": "United States",
-            "share": 32
-          },
-          {
-            "tr": "Almanya",
-            "en": "Germany",
-            "share": 32
-          },
-          {
-            "tr": "Birleşik Krallık",
-            "en": "United Kingdom",
-            "share": 21
-          }
-        ]
-      },
-      {
-        "tr": "Yapı malzemesi ve yapı elemanı",
-        "en": "Building materials",
-        "sites": 283,
-        "top": [
-          {
-            "tr": "Azerbaycan",
-            "en": "Azerbaijan",
-            "share": 22
-          },
-          {
-            "tr": "Irak",
-            "en": "Iraq",
-            "share": 22
-          },
-          {
-            "tr": "Almanya",
-            "en": "Germany",
-            "share": 21
-          }
-        ]
-      },
-      {
-        "tr": "Tekstil, giyim ve deri",
-        "en": "Textiles, clothing and leather",
-        "sites": 262,
-        "top": [
-          {
-            "tr": "Almanya",
-            "en": "Germany",
-            "share": 36
-          },
-          {
-            "tr": "ABD",
-            "en": "United States",
-            "share": 34
-          },
-          {
-            "tr": "Birleşik Krallık",
-            "en": "United Kingdom",
-            "share": 23
-          }
-        ]
-      },
-      {
-        "tr": "Metal ve metal eşya",
-        "en": "Metal and metal goods",
-        "sites": 166,
+        "sites": 118,
         "top": [
           {
             "tr": "Almanya",
@@ -707,173 +643,195 @@
           {
             "tr": "ABD",
             "en": "United States",
-            "share": 27
+            "share": 38
           },
           {
             "tr": "Birleşik Krallık",
             "en": "United Kingdom",
-            "share": 18
+            "share": 29
+          }
+        ]
+      },
+      {
+        "tr": "Yapı malzemesi ve yapı elemanı",
+        "en": "Building materials",
+        "sites": 173,
+        "top": [
+          {
+            "tr": "Almanya",
+            "en": "Germany",
+            "share": 27
+          },
+          {
+            "tr": "ABD",
+            "en": "United States",
+            "share": 26
+          },
+          {
+            "tr": "Azerbaycan",
+            "en": "Azerbaijan",
+            "share": 26
+          }
+        ]
+      },
+      {
+        "tr": "Tekstil, giyim ve deri",
+        "en": "Textiles, clothing and leather",
+        "sites": 175,
+        "top": [
+          {
+            "tr": "Almanya",
+            "en": "Germany",
+            "share": 43
+          },
+          {
+            "tr": "ABD",
+            "en": "United States",
+            "share": 42
+          },
+          {
+            "tr": "Birleşik Krallık",
+            "en": "United Kingdom",
+            "share": 29
+          }
+        ]
+      },
+      {
+        "tr": "Metal ve metal eşya",
+        "en": "Metal and metal goods",
+        "sites": 105,
+        "top": [
+          {
+            "tr": "Almanya",
+            "en": "Germany",
+            "share": 52
+          },
+          {
+            "tr": "ABD",
+            "en": "United States",
+            "share": 35
+          },
+          {
+            "tr": "Birleşik Krallık",
+            "en": "United Kingdom",
+            "share": 25
           }
         ]
       },
       {
         "tr": "Elektrik, elektronik ve enerji",
         "en": "Electrical, electronics and energy",
-        "sites": 188,
+        "sites": 81,
         "top": [
           {
             "tr": "Almanya",
             "en": "Germany",
-            "share": 23
+            "share": 35
           },
           {
             "tr": "Irak",
             "en": "Iraq",
-            "share": 19
+            "share": 30
           },
           {
-            "tr": "Azerbaycan",
-            "en": "Azerbaijan",
-            "share": 16
+            "tr": "Birleşik Arap Emirlikleri",
+            "en": "United Arab Emirates",
+            "share": 25
           }
         ]
       },
       {
         "tr": "Otomotiv ve araç üstü",
         "en": "Automotive and vehicle bodies",
-        "sites": 147,
+        "sites": 82,
         "top": [
           {
             "tr": "Almanya",
             "en": "Germany",
-            "share": 34
+            "share": 50
           },
           {
             "tr": "ABD",
             "en": "United States",
-            "share": 22
+            "share": 33
           },
           {
             "tr": "Fransa",
             "en": "France",
-            "share": 20
+            "share": 28
           }
         ]
       },
       {
         "tr": "Mobilya ve ağaç ürünleri",
         "en": "Furniture and wood",
-        "sites": 157,
+        "sites": 88,
         "top": [
           {
             "tr": "Almanya",
             "en": "Germany",
-            "share": 27
+            "share": 38
           },
           {
             "tr": "ABD",
             "en": "United States",
-            "share": 24
+            "share": 31
           },
           {
             "tr": "Irak",
             "en": "Iraq",
-            "share": 22
+            "share": 28
           }
         ]
       },
       {
         "tr": "Plastik ve kauçuk",
         "en": "Plastics and rubber",
-        "sites": 120,
+        "sites": 78,
         "top": [
           {
             "tr": "Almanya",
             "en": "Germany",
-            "share": 34
+            "share": 42
           },
           {
             "tr": "Rusya",
             "en": "Russia",
-            "share": 24
+            "share": 29
           },
           {
-            "tr": "ABD",
-            "en": "United States",
-            "share": 21
+            "tr": "İtalya",
+            "en": "Italy",
+            "share": 27
           }
         ]
       },
       {
         "tr": "Tıbbi ürün ve ilaç",
         "en": "Medical products and pharma",
-        "sites": 105,
+        "sites": 70,
         "top": [
           {
             "tr": "ABD",
             "en": "United States",
-            "share": 27
+            "share": 34
           },
           {
             "tr": "Almanya",
             "en": "Germany",
-            "share": 22
+            "share": 26
           },
           {
             "tr": "Azerbaycan",
             "en": "Azerbaijan",
-            "share": 18
-          }
-        ]
-      },
-      {
-        "tr": "Kimya, boya ve temizlik",
-        "en": "Chemicals, paint and cleaning",
-        "sites": 82,
-        "top": [
-          {
-            "tr": "ABD",
-            "en": "United States",
             "share": 23
-          },
-          {
-            "tr": "Rusya",
-            "en": "Russia",
-            "share": 22
-          },
-          {
-            "tr": "Almanya",
-            "en": "Germany",
-            "share": 21
-          }
-        ]
-      },
-      {
-        "tr": "Tarım makinesi ve ekipmanı",
-        "en": "Agricultural machinery",
-        "sites": 64,
-        "top": [
-          {
-            "tr": "Rusya",
-            "en": "Russia",
-            "share": 23
-          },
-          {
-            "tr": "Mısır",
-            "en": "Egypt",
-            "share": 22
-          },
-          {
-            "tr": "Azerbaycan",
-            "en": "Azerbaijan",
-            "share": 20
           }
         ]
       }
     ],
     "usUk": {
-      "sites": 973,
-      "noEnglishSites": 118
+      "sites": 757,
+      "noEnglishSites": 99
     }
   },
   "service": {
