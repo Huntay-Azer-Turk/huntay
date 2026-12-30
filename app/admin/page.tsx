@@ -1,4 +1,5 @@
 import { deletePackageAction, savePackageAction, toggleActiveAction } from "./actions";
+import { DeviceMeasurement } from "@/components/admin/device-measurement";
 import { resolveServiceSlug } from "@/data/catalog";
 import { services } from "@/data/services";
 import { checkAdmin } from "@/lib/admin-auth";
@@ -58,6 +59,8 @@ export default async function AdminPage({ searchParams }: Props) {
           <Link href="/admin?new=1" className={btnPrimary}>+ Yeni paket</Link>
         </div>
       </header>
+
+      <DeviceMeasurement />
 
       {params.saved ? (
         <p className="mt-6 rounded-lg border border-accent/40 bg-accent/10 px-4 py-3 text-sm">
