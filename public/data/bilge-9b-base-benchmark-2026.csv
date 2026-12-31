@@ -1,0 +1,7 @@
+﻿model,publisher,parameters_billion,tokens_per_turkish_word,tokens_per_english_word,turkish_to_english_token_ratio,closed_book_f1_tr,closed_book_f1_en,open_ended_score_tr,open_ended_score_en,gsm8k_accuracy_tr,gsm8k_accuracy_en,context_qa_f1_tr,context_qa_f1_en,rag_f1_turkish_question,rag_f1_english_question,parallel_benchmarks_accuracy_tr,parallel_benchmarks_accuracy_en,tokens_per_second_32_requests,turkish_words_per_second_32_requests
+Bilge-9B-base,TÜBİTAK BİLGEM,9.0,1.463,1.282,0.934,27.9,29.6,3.47,3.27,56.4,48.4,69.3,80.6,57.3,46.3,56.5,57.1,1352,924
+Qwen3-8B-Base,Alibaba Cloud,8.2,2.572,1.36,1.548,32.5,43.7,2.73,3.97,74.4,84.8,73.7,83.7,62.4,52.0,59.6,71.6,1463,569
+Qwen3.5-9B-Base,Alibaba Cloud,9.2,2.285,1.354,1.381,31.0,38.4,3.43,4.2,75.4,87.5,74.5,80.2,65.0,64.0,62.7,72.9,995,435
+Gemma-4-E4B,Google DeepMind,7.5,2.166,1.327,1.336,36.1,42.8,2.63,3.37,48.1,54.0,68.0,83.3,58.4,58.9,55.1,65.5,2163,999
+Ministral-3-8B-Base-2512,Mistral AI,8.5,2.335,1.357,1.408,37.1,44.9,2.9,3.9,70.2,78.8,71.5,83.6,59.9,59.1,61.9,72.3,1442,618
+Granite-4.1-8B-base,IBM,8.4,2.951,1.315,1.837,33.1,54.0,1.83,4.07,58.1,75.5,68.1,86.7,56.2,51.3,48.0,63.9,1320,447

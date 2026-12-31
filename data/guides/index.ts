@@ -1,6 +1,7 @@
 import { afterSalesGuide } from "./after-sales-service-questions";
 import { aiTransformationGuide } from "./ai-transformation";
 import { aiTransformationCostGuide } from "./ai-transformation-cost";
+import { bilgeBenchmarkResearch } from "./bilge-9b-base-benchmark-2026";
 import { dealerSupportGuide } from "./dealer-support";
 import { exportSupportGuide } from "./export-customer-support";
 import { exportMarketsResearch } from "./where-turkish-manufacturers-export";
@@ -22,6 +23,7 @@ export const guides: Guide[] = [
   aiTransformationGuide,
   aiTransformationCostGuide,
   partTimeArchitectGuide,
+  bilgeBenchmarkResearch,
 ];
 
 /** Rehberler sayfasındaki ve ana sayfadaki gruplar. */
