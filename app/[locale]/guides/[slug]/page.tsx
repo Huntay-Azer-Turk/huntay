@@ -180,7 +180,7 @@ function GuideSectionBlock({ section, locale }: { section: GuideSection; locale:
   return (
     <section id={section.id} className="scroll-mt-24">
       <h2 className="text-2xl font-semibold text-foreground">{section.title[locale]}</h2>
-      <div className="mt-4 space-y-4 leading-relaxed text-muted-foreground">
+      <div className="mt-4 space-y-4 leading-relaxed text-foreground/80">
         {section.body.map((paragraph) => (
           <p key={paragraph[locale]}>{paragraph[locale]}</p>
         ))}

@@ -5,7 +5,8 @@ export type GuideBars = {
   caption: Localized;
   /** Değerin arkasına yazılan birim; yüzde ise "%" */
   unit?: "%";
-  rows: { label: Localized; value: number }[];
+  /** `emphasis`: yazının konusu olan satır. Biri işaretliyse yalnız o vurgu renginde, ötekiler gri çizilir. */
+  rows: { label: Localized; value: number; emphasis?: boolean }[];
 };
 
 export type GuideTable = {
@@ -13,6 +14,12 @@ export type GuideTable = {
   columns: Localized[];
   /** İlk hücre satır başlığıdır */
   rows: Localized[][];
+  /** Sayı değil metin taşıyan sütunların sırası (0 = ilk sütun); bunlar sola hizalanır. */
+  textColumns?: number[];
+  /** Hafifçe vurgulanacak satırın ilk hücresi (İngilizce metni), ör. yazının konusu olan model. */
+  emphasisRow?: string;
+  /** true: satır başlıkları (ör. model adları) tireden bölünmez, tek satırda kalır. */
+  rowTitlesOnOneLine?: boolean;
 };
 
 export type GuideSection = {

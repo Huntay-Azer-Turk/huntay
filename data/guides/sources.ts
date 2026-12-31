@@ -56,4 +56,32 @@ export const sources = {
     },
     url: "https://csa-research.com/l/media/Consumers-Prefer-their-Own-Language",
   },
+  bilgeBenchmarkRepo: {
+    title: {
+      en: "Huntay AzerTürk, bilge-llm-benchmark: code, model answers, judge verdicts and scores (GitHub), 30–31 December 2026",
+      tr: "Huntay AzerTürk, bilge-llm-benchmark: kod, model cevapları, hakem kararları ve puanlar (GitHub), 30–31 Aralık 2026",
+    },
+    url: "https://github.com/Huntay-Azer-Turk/bilge-llm-benchmark",
+  },
+  bilgeModelCard: {
+    title: {
+      en: "TÜBİTAK BİLGEM, Bilge-9B-base model card (Hugging Face)",
+      tr: "TÜBİTAK BİLGEM, Bilge-9B-base model kartı (Hugging Face)",
+    },
+    url: "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+  },
+  lmEvaluationHarness: {
+    title: {
+      en: "EleutherAI, lm-evaluation-harness 0.4.13, used for the standard benchmarks",
+      tr: "EleutherAI, lm-evaluation-harness 0.4.13; standart testler bu araçla koşturuldu",
+    },
+    url: "https://github.com/EleutherAI/lm-evaluation-harness",
+  },
+  vllm: {
+    title: {
+      en: "vLLM 0.36.0, the inference server all six models ran on",
+      tr: "vLLM 0.36.0; altı modelin de çalıştırıldığı çıkarım sunucusu",
+    },
+    url: "https://github.com/vllm-project/vllm",
+  },
 } satisfies Record<string, GuideSource>;
