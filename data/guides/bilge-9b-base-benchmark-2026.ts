@@ -340,6 +340,24 @@ export const bilgeBenchmarkResearch: Guide = {
       ],
     },
     {
+      id: "external-replication",
+      title: { en: "An outside test: Bilge does not say “contradicted”", tr: "Dışarıdan bir test: Bilge “çelişiyor” demiyor" },
+      body: [
+        {
+          en: "After publication Murat Güney Larranaga of KODA AI Research sent us a Turkish set of his own: 48 statements, each read against a short passage and answered with one of three labels (supported, contradicted, not enough evidence). He had tried it on a 4-bit build of Bilge. We ran it on the published weights of all six models.",
+          tr: "Yayından sonra KODA AI Research'ten Murat Güney Larranaga kendi hazırladığı Türkçe bir seti gönderdi: her biri kısa bir metne göre okunan ve üç etiketten biriyle yanıtlanan 48 önerme (destekleniyor, çelişiyor, kanıt yetersiz). Seti Bilge'nin 4 bitlik bir sürümünde denemişti. Biz altı modelin de yayımlanan ağırlıklarında koşturduk.",
+        },
+        {
+          en: "Bilge did not answer “contradicted” on any of the 16 statements that contradict their passage; it called all of them “not enough evidence”. It also never claimed support that was not in the text. Qwen3 recognised 12 of the 16. Bilge gave no “contradicted” answer on the 4-bit build either, so compression alone does not explain it.",
+          tr: "Bilge, metniyle çelişen 16 önermenin hiçbirine “çelişiyor” demedi; hepsine “kanıt yetersiz” dedi. Metinde olmayan bir desteği de hiç öne sürmedi. Qwen3 16 çelişkinin 12'sini tanıdı. Bilge 4 bitlik sürümde de hiç “çelişiyor” dememişti; yani bunu yalnızca sıkıştırma açıklamıyor.",
+        },
+        {
+          en: "The set is small and its items are not public, so it stays out of the tables above. Four of the six models did not stop at a one-label answer and cannot be scored under the set's strict rule. The scores, the method and the limits are on a separate page of the repository (linked under Sources).",
+          tr: "Set küçük ve maddeleri herkese açık değil; bu yüzden yukarıdaki tablolara girmiyor. Altı modelin dördü tek etiketlik bir yanıtla durmadı; setin sıkı kuralıyla puanlanamıyorlar. Puanlar, yöntem ve sınırlar depoda ayrı bir sayfada (bağlantısı Kaynaklar'da).",
+        },
+      ],
+    },
+    {
       id: "open-data",
       title: { en: "Everything is open", tr: "Her şey açık" },
       body: [
@@ -397,5 +415,12 @@ export const bilgeBenchmarkResearch: Guide = {
       },
     },
   ],
-  sources: [sources.bilgeBenchmarkRepo, sources.bilgeModelCard, sources.lmEvaluationHarness, sources.vllm],
+  sources: [
+    sources.bilgeBenchmarkRepo,
+    sources.bilgeBenchmarkKodaReplication,
+    sources.kodaBilgeReport,
+    sources.bilgeModelCard,
+    sources.lmEvaluationHarness,
+    sources.vllm,
+  ],
 };
