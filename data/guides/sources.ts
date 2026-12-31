@@ -63,6 +63,20 @@ export const sources = {
     },
     url: "https://github.com/Huntay-Azer-Turk/bilge-llm-benchmark",
   },
+  bilgeBenchmarkKodaReplication: {
+    title: {
+      en: "Huntay AzerTürk, External replication: the KODA R01 evidence-labelling set (GitHub), 31 December 2026",
+      tr: "Huntay AzerTürk, Dış tekrar: KODA R01 kanıt etiketleme seti (GitHub), 31 Aralık 2026",
+    },
+    url: "https://github.com/Huntay-Azer-Turk/bilge-llm-benchmark/tree/main/external/koda-r01",
+  },
+  kodaBilgeReport: {
+    title: {
+      en: "Murat Güney Larranaga (KODA AI Research), Bilge-9B Ecosystem: Comparative Semantic Reliability Evaluation (Zenodo), December 2026",
+      tr: "Murat Güney Larranaga (KODA AI Research), Bilge-9B Ecosystem: Comparative Semantic Reliability Evaluation (Zenodo), Aralık 2026",
+    },
+    url: "https://doi.org/10.5281/zenodo.25818711",
+  },
   bilgeModelCard: {
     title: {
       en: "TÜBİTAK BİLGEM, Bilge-9B-base model card (Hugging Face)",
