@@ -63,6 +63,13 @@ export const sources = {
     },
     url: "https://github.com/Huntay-Azer-Turk/bilge-llm-benchmark",
   },
+  bilgeBenchmarkZenodo: {
+    title: {
+      en: "Huntay AzerTürk, Bilge-9B-base against comparable 8–9B base models: a Turkish–English evaluation, v1.0.0 (Zenodo), 31 December 2026",
+      tr: "Huntay AzerTürk, Bilge-9B-base against comparable 8–9B base models: a Turkish–English evaluation, v1.0.0 (Zenodo), 31 Aralık 2026",
+    },
+    url: "https://doi.org/10.5281/zenodo.25836110",
+  },
   bilgeBenchmarkKodaReplication: {
     title: {
       en: "Huntay AzerTürk, External replication: the KODA R01 evidence-labelling set (GitHub), 31 December 2026",
@@ -72,8 +79,8 @@ export const sources = {
   },
   kodaBilgeReport: {
     title: {
-      en: "Murat Güney Larranaga (KODA AI Research), Bilge-9B Ecosystem: Comparative Semantic Reliability Evaluation (Zenodo), December 2026",
-      tr: "Murat Güney Larranaga (KODA AI Research), Bilge-9B Ecosystem: Comparative Semantic Reliability Evaluation (Zenodo), Aralık 2026",
+      en: "Murat Güney Larranaga, KODA AI CORE: Semantic Reliability in the Bilge-9B Ecosystem, A Comparative Technical Evaluation (R02) (Zenodo), December 2026",
+      tr: "Murat Güney Larranaga, KODA AI CORE: Semantic Reliability in the Bilge-9B Ecosystem, A Comparative Technical Evaluation (R02) (Zenodo), Aralık 2026",
     },
     url: "https://doi.org/10.5281/zenodo.25818711",
   },
