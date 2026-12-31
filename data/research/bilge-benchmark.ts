@@ -32,7 +32,7 @@ type ModelResult = {
   parallelBenchmarks: Pair;
   /** Aynı altı görevde Türkçe eksi İngilizce; yuvarlanmamış puanlardan hesaplanmıştır */
   parallelGap: number;
-  /** 32 eşzamanlı istekte token/sn ve Türkçe kelime/sn */
+  /** 32 eş zamanlı istekte token/sn ve Türkçe kelime/sn */
   tokensPerSecond: number;
   turkishWordsPerSecond: number;
 };
@@ -277,7 +277,7 @@ export const languageGapTable: GuideTable = {
 export const turkishSpeedBars: GuideBars = {
   caption: {
     en: "Turkish words written per second, 32 requests at once on one RTX 6000 Ada",
-    tr: "Saniyede yazılan Türkçe kelime, tek RTX 6000 Ada üzerinde 32 eşzamanlı istek",
+    tr: "Saniyede yazılan Türkçe kelime, tek RTX 6000 Ada üzerinde 32 eş zamanlı istek",
   },
   rows: sortedBy((model) => model.turkishWordsPerSecond).map((model) => ({
     label: same(model.name),
@@ -287,7 +287,7 @@ export const turkishSpeedBars: GuideBars = {
 };
 
 export const speedTable: GuideTable = {
-  caption: { en: "Speed at 32 requests at once", tr: "32 eşzamanlı istekte hız" },
+  caption: { en: "Speed at 32 requests at once", tr: "32 eş zamanlı istekte hız" },
   columns: [MODEL_COLUMN, { en: "Tokens per second", tr: "Token/saniye" }, { en: "Turkish words per second", tr: "Türkçe kelime/saniye" }],
   rows: sortedBy((model) => model.turkishWordsPerSecond).map((model) => [
     same(model.name),
