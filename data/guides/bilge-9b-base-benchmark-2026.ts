@@ -362,8 +362,8 @@ export const bilgeBenchmarkResearch: Guide = {
       title: { en: "Everything is open", tr: "Her şey açık" },
       body: [
         {
-          en: "The code, every answer the models gave, the judge's verdicts and the scores are on GitHub (Huntay-Azer-Turk/bilge-llm-benchmark, linked under Sources). A fresh copy of the repository reproduces the summary file byte for byte. If you find an error, open an issue with the file name and the item number.",
-          tr: "Kodun tamamı, modellerin verdiği bütün cevaplar, hakem kararları ve puanlar GitHub'da (Huntay-Azer-Turk/bilge-llm-benchmark; bağlantısı Kaynaklar'da). Depo sıfırdan indirildiğinde özet dosyası bayt bayt aynı üretiliyor. Hata bulursanız dosya adı ve madde numarasıyla bir kayıt açmanız yeterli.",
+          en: "The code, every answer the models gave, the judge's verdicts and the scores are on GitHub (Huntay-Azer-Turk/bilge-llm-benchmark, linked under Sources). A fresh copy of the repository reproduces the summary file byte for byte. A fixed copy of the version behind this article is archived on Zenodo (DOI 10.5281/zenodo.25836110). If you find an error, open an issue with the file name and the item number.",
+          tr: "Kodun tamamı, modellerin verdiği bütün cevaplar, hakem kararları ve puanlar GitHub'da (Huntay-Azer-Turk/bilge-llm-benchmark; bağlantısı Kaynaklar'da). Depo sıfırdan indirildiğinde özet dosyası bayt bayt aynı üretiliyor. Bu yazının dayandığı sürümün değişmeyen bir kopyası Zenodo'da arşivli (DOI 10.5281/zenodo.25836110). Hata bulursanız dosya adı ve madde numarasıyla bir kayıt açmanız yeterli.",
         },
       ],
     },
@@ -417,6 +417,7 @@ export const bilgeBenchmarkResearch: Guide = {
   ],
   sources: [
     sources.bilgeBenchmarkRepo,
+    sources.bilgeBenchmarkZenodo,
     sources.bilgeBenchmarkKodaReplication,
     sources.kodaBilgeReport,
     sources.bilgeModelCard,
