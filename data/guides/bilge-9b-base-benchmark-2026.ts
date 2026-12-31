@@ -290,8 +290,8 @@ export const bilgeBenchmarkResearch: Guide = {
           tr: "Hesabı modele bırakmayın. Türkçe matematik problemlerinin %56'sını çözdü. Sayının önemli olduğu işte hesabı modelin dışında yapın ya da matematikte daha güçlü bir model seçin.",
         },
         {
-          en: "Put a ceiling on answer length. In 6.7% of the open-ended Turkish answers Bilge kept repeating a sentence until it hit our 512-token limit.",
-          tr: "Cevap uzunluğuna üst sınır koyun. Açık uçlu Türkçe cevapların %6,7'sinde Bilge aynı cümleyi yineleyerek 512 tokenlık sınırımıza kadar yazdı.",
+          en: "Put a ceiling on answer length. In 6.7% of the open-ended Turkish answers Bilge kept repeating a sentence until it hit our 512-token limit. We ran every model without a repetition penalty; Bilge's own default settings include one (1.1), and with it this share may be different.",
+          tr: "Cevap uzunluğuna üst sınır koyun. Açık uçlu Türkçe cevapların %6,7'sinde Bilge aynı cümleyi yineleyerek 512 tokenlık sınırımıza kadar yazdı. Biz bütün modelleri tekrar cezası olmadan çalıştırdık; Bilge'nin kendi varsayılan ayarında tekrar cezası (1,1) var ve o ayarla bu oran farklı olabilir.",
         },
         {
           en: "Choose another model for English work. Bilge was last on most of the English tests.",
@@ -316,6 +316,10 @@ export const bilgeBenchmarkResearch: Guide = {
         {
           en: "One run per model with a fixed seed. A repeated run moved one score by about half a point.",
           tr: "Her model sabit tohumla bir kez koşturuldu. Tekrarlanan bir koşuda bir puan yaklaşık yarım puan oynadı.",
+        },
+        {
+          en: "The same decoding for all six: the most likely word at every step, with each model's own default sampling settings switched off. A model may do better with the settings its publisher recommends.",
+          tr: "Altı modelde de aynı kod çözme: her adımda en olası kelime; modellerin kendi varsayılan örnekleme ayarları kapalı. Bir model, yayıncısının önerdiği ayarlarla daha iyi sonuç verebilir.",
         },
         {
           en: "Several Turkish test sets are translations from English, which can pull Turkish scores down for every model.",
