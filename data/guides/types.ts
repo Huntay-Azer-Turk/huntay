@@ -42,6 +42,8 @@ export type GuideDataset = {
   csv: string;
   /** Verinin kapsadığı günler, ISO 8601 aralığı */
   temporalCoverage: string;
+  /** Verinin kapsadığı ülke. Verilmezse Türkiye; `null` ise ülke yazılmaz (ör. dil modeli ölçümü). */
+  country?: string | null;
 };
 
 export type GuideTopic = "research" | "manufacturing" | "basics";

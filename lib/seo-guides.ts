@@ -62,7 +62,7 @@ function datasetNode(locale: AppLocale, pageUrl: string, dataset: GuideDataset) 
     isAccessibleForFree: true,
     creator: { "@id": personId },
     temporalCoverage: dataset.temporalCoverage,
-    spatialCoverage: { "@type": "Country", name: "Türkiye" },
+    ...(dataset.country === null ? {} : { spatialCoverage: { "@type": "Country", name: dataset.country ?? "Türkiye" } }),
     distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: absoluteUrl(dataset.csv) },
   };
 }

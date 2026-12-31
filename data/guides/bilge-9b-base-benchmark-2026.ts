@@ -357,6 +357,7 @@ export const bilgeBenchmarkResearch: Guide = {
     },
     csv: "/data/bilge-9b-base-benchmark-2026.csv",
     temporalCoverage: "2026-12-30/2026-12-31",
+    country: null,
   },
   faq: [
     {
