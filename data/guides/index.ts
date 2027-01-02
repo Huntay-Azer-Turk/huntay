@@ -6,6 +6,7 @@ import { dealerSupportGuide } from "./dealer-support";
 import { exportSupportGuide } from "./export-customer-support";
 import { exportMarketsResearch } from "./where-turkish-manufacturers-export";
 import { fasterQuotesGuide } from "./faster-quotes";
+import { groundingVerifierResearch } from "./turkish-grounding-verifier-4b";
 import { manufacturerWebsitesResearch } from "./turkish-manufacturer-websites-2026";
 import { orderStatusGuide } from "./order-status-questions";
 import { partTimeArchitectGuide } from "./part-time-software-architect";
@@ -23,6 +24,7 @@ export const guides: Guide[] = [
   aiTransformationGuide,
   aiTransformationCostGuide,
   partTimeArchitectGuide,
+  groundingVerifierResearch,
   bilgeBenchmarkResearch,
 ];
 

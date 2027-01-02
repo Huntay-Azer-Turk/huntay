@@ -105,4 +105,39 @@ export const sources = {
     },
     url: "https://github.com/vllm-project/vllm",
   },
+  groundingVerifierRepo: {
+    title: {
+      en: "Huntay AzerTürk, tr-grounding-verifier: code, every model's answers on the blind sets, report and work log (GitHub), January 2027",
+      tr: "Huntay AzerTürk, tr-grounding-verifier: kod, her modelin kör setlerdeki cevapları, rapor ve süreç belgesi (GitHub), Ocak 2027",
+    },
+    url: "https://github.com/Huntay-Azer-Turk/tr-grounding-verifier",
+  },
+  groundingVerifierModel: {
+    title: {
+      en: "tr-grounding-verifier-4b, the model and its model card (Hugging Face)",
+      tr: "tr-grounding-verifier-4b, model ve model kartı (Hugging Face)",
+    },
+    url: "https://huggingface.co/huntay/tr-grounding-verifier-4b",
+  },
+  groundingVerifierGguf: {
+    title: {
+      en: "tr-grounding-verifier-4b-gguf, 4-bit and 8-bit files for llama.cpp (Hugging Face)",
+      tr: "tr-grounding-verifier-4b-gguf, llama.cpp için 4-bit ve 8-bit dosyalar (Hugging Face)",
+    },
+    url: "https://huggingface.co/huntay/tr-grounding-verifier-4b-gguf",
+  },
+  groundingVerifierData: {
+    title: {
+      en: "tr-grounding-data, the Wikipedia-based training, development and blind-test data (Hugging Face)",
+      tr: "tr-grounding-data, Vikipedi tabanlı eğitim, geliştirme ve kör test verisi (Hugging Face)",
+    },
+    url: "https://huggingface.co/datasets/huntay/tr-grounding-data",
+  },
+  groundingVerifierZenodo: {
+    title: {
+      en: "Huntay AzerTürk, tr-grounding-verifier v1.0, archived copy (Zenodo), 2 January 2027",
+      tr: "Huntay AzerTürk, tr-grounding-verifier v1.0, arşiv kopyası (Zenodo), 2 Ocak 2027",
+    },
+    url: "https://doi.org/10.5281/zenodo.25897648",
+  },
 } satisfies Record<string, GuideSource>;
